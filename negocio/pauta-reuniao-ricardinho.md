@@ -1,6 +1,6 @@
 # Pauta da reunião com o Ricardinho
 
-Versão de 05/12/2026. Consolida as perguntas de todas as frentes do projeto (modelo de negócio, sociedade, sistemas, time, licenças, compras e financeiro) numa pauta única. Leve impressa ou no celular e marque as respostas.
+Versão de 05/12/2026. Consolida as perguntas de todas as frentes, incluindo a lista `plano/perguntas-para-ricardinho.md` da frente financeira (PR #8), que fica coberta por esta pauta. Junta as frentes do projeto (modelo de negócio, sociedade, sistemas, time, licenças, compras e financeiro) numa pauta única. Leve impressa ou no celular e marque as respostas.
 
 **Objetivo da reunião:** sair com os números de como o restaurante funciona hoje (para calibrar o plano financeiro), com o inventário do time e dos equipamentos, e com o alinhamento sobre a sociedade e sobre como sair da Oca sem herdar o passivo dela.
 
@@ -35,12 +35,15 @@ Isso calibra o plano financeiro, hoje montado só com premissas de mercado.
 
 1. 📎 Faturamento mensal dos últimos 12 a 24 meses, separado em buffet, café e bebidas.
 2. Quantas refeições por dia: média, dia mais forte e dia mais fraco da semana. Quais são os meses fracos (janeiro? julho?).
-3. Preço do quilo hoje, peso médio do prato e tíquete médio do almoço.
+3. Preço do quilo hoje e quando foi o último reajuste; se há preço fixo além do quilo; peso médio do prato (relatório da balança) e tíquete médio do almoço. Qual o recorde de refeições num dia?
 4. Quanto o café vende e qual o tíquete, de manhã (7h às 11h30) e à tarde (14h às 18h).
-5. Qual parte do público é da Aldeia, do Centro Cívico (servidores, escritórios) e de passagem?
+5. Qual parte do público é da Aldeia, do Centro Cívico (servidores, escritórios) e de passagem? Existe convênio com empresas ou órgãos?
+5a. Qual porcentagem das refeições leva bebida, sobremesa ou café depois do almoço?
 6. Vende para viagem ou por delivery hoje? Em qual aplicativo, quanto representa e em qual plano?
 7. Já fez eventos, coffee breaks ou encomendas? Quanto faturou e o que deu errado no Dia dos Namorados?
-8. Quais pratos vendem mais, quais dão mais sobra e quanto se joga fora por dia?
+8. Quais pratos vendem mais, quais dão mais sobra, quanto se joga fora por dia e o que é feito com a sobra?
+8a. Como é o buffet hoje: quantas cubas, saladas, proteínas e sobremesas por dia? Tem ficha técnica? Quem define o cardápio?
+8b. Como funciona o caixa no pico (balança, comanda, caixa), quanto tempo de fila e onde está o gargalo (cozinha, reposição, caixa, mesas)?
 9. Quais são os itens mais rentáveis do café (cappuccino, bolos e banoffee aparecem como destaques no Google)?
 
 ## Bloco 2. Custos
@@ -50,13 +53,16 @@ Isso calibra o plano financeiro, hoje montado só com premissas de mercado.
 3. 📎 Contas de energia, gás e água dos últimos 3 meses. O gás é GLP (botijão ou central) ou gás natural?
 4. Taxas de cartão, adquirente, vouchers (VR, Alelo etc.) e quanto cada um representa.
 5. Regime tributário da Oca e alíquota efetiva que paga hoje.
-6. Mensalidade dos sistemas (PDV, balança, financeiro) e de outros serviços (contador, dedetização, manutenção, internet, música).
+6. Mensalidade dos sistemas (PDV, balança, financeiro) e de outros serviços (contador, dedetização, manutenção, limpeza de coifa, uniformes, internet, música, seguros).
+7. Quanto investe em marketing e onde (Instagram, Google, iFood)?
+8. Como é feito o controle de estoque e as compras (quem, quando, com que ferramenta)?
 
 ## Bloco 3. Time
 
 1. Preencher juntos a tabela de quem fica: **nome, função, tempo de casa, desempenho (1 a 5), assiduidade (1 a 5), fica?, função na Comuna**.
 2. A chef (citada nas avaliações) continua? Se não, ele tem indicação de chef?
 3. Como está a escala hoje: quantas pessoas por turno, quem abre às 7h e quem fecha às 18h.
+3a. Rotatividade: quantas pessoas saíram no último ano e por quê? Quais funções faltam ou estão sobrecarregadas?
 4. Limpeza é própria ou terceirizada? Faz sentido compartilhar com a Aldeia?
 5. O que ele acha de abrir aos sábados na fase 1 (a proposta é não abrir).
 6. Abertura dele a contratar pela rede de imigrantes venezuelanos e como ele vê o treinamento de atendimento (ponto fraco nas avaliações).
@@ -66,7 +72,8 @@ Isso calibra o plano financeiro, hoje montado só com premissas de mercado.
 1. Lista do que **sai** com a Oca e do que **fica** (mesas, cadeiras, louças, balanças, máquina de café, freezers, ar-condicionado, luminárias). A planilha de compras tem todos os itens para marcar.
 2. Algo da Oca será comprado? Se sim, só itens avulsos com nota fiscal, nunca o "fundo de comércio" (risco de sucessão; confirmar com o Dr. Alberto).
 3. Estado da coifa e da exaustão, das câmaras frias (se ficarem), da caixa de gordura, da rede de gás e da parte elétrica. Algum problema conhecido?
-4. Onde estão os pontos de água, esgoto e elétrica na frente (para o café na praça)?
+4. Onde estão os pontos de água, esgoto e elétrica na frente (para o café na praça)? Qual a capacidade elétrica e de gás disponível para a cozinha nova?
+4a. Onde ficam hoje estoque seco, câmara fria, vestiário e área de funcionários?
 5. Contatos dele para o garimpo: fornecedores, técnicos de refrigeração e restaurantes que estão fechando.
 6. Alçada de compras: ele fecha sozinho até R$ 3 mil por item e acima disso com aval do Ricardo? (proposta da frente de compras)
 
@@ -126,6 +133,8 @@ Alinhar expectativas antes de levar ao Dr. Alberto:
 2. Café na praça, marmitas, marmitas fit, congeladas, dark kitchen: qual ele acha que vende mais rápido aqui?
 3. Eventos à noite e no fim de semana: ele quer operar? Com qual equipe? O condomínio e o proprietário permitem?
 4. Novos pratos: o que os clientes pedem e a Oca não oferece?
+5. Já fez marmitas, congelados ou fit? Tem receitas e demanda conhecida?
+6. Quais metas ele considera realistas para os 6 primeiros meses?
 
 ---
 
