@@ -93,7 +93,7 @@ Base: avental do [painel de identidade](../referencias/concept-book/imagens/01_i
 
 - **Placa bandeira** de ferro e chapa pintada, perpendicular à fachada, como no painel de identidade. R$ 800 a R$ 1.500.
 - **Sinalização dos ambientes:** Praça, Varanda, Cantina e Mesa Grande (Casa entra quando a sala for ativada), em placas de madeira com letra pintada ou gravada a laser. R$ 400 a R$ 900.
-- **Café da Praça:** identidade do balcão externo (azulejo verde oliva, lousa, logo "Café da Praça por Comuna"), copo de papel kraft com carimbo, guardanapo e saquinho de pão com carimbo. Carimbo de borracha com o selo: R$ 80 a R$ 150. Copos e saquinhos lisos carimbados à mão custam muito menos que impressos.
+- **Café da Praça** (só quando o café for para a área externa; a [frente de licenças](https://github.com/riacrdodoria/comuna/pull/6) recomenda deixar isso para a fase 2, então este item pode passar para P2): identidade do balcão externo (azulejo verde oliva, lousa, logo "Café da Praça por Comuna"), copo de papel kraft com carimbo, guardanapo e saquinho de pão com carimbo. Carimbo de borracha com o selo: R$ 80 a R$ 150. Copos e saquinhos lisos carimbados à mão custam muito menos que impressos.
 - **Material de eventos para a Aldeia:** PDF de uma página com cardápio de coffee break e almoço para grupos. A sinalização e o material da Casa e da Mercearia ficam para depois, porque o [modelo de negócio](https://github.com/riacrdodoria/comuna/pull/1) tira essas duas linhas do escopo de 01/02.
 
 ## 6. Itens P2 (fevereiro em diante)
