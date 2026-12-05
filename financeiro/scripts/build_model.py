@@ -272,12 +272,12 @@ ir = 5
 section(I, ir, "1. Cozinha, buffet e salão (orçamento de R$ 100 mil revisado)", 3); ir += 1
 b1_start = ir
 for item, v, obs in [
-    ("Cozinha completa (usados): fogões, forno, refrigeração, coifa, bancadas", 88000, "Cozinha NÃO fica no ponto (Ricardo, 05/12). Meio da faixa de usados da lista de compras (R$ 48–128 mil)."),
-    ("Buffet completo (usados): balcões térmico e refrigerado, réchauds, balanças", 32000, "Buffet NÃO fica no ponto. Meio da faixa de usados (R$ 22–41 mil)."),
-    ("Mobiliário do salão e do pátio (garimpo OLX e fechamentos)", 36000, "Meio das faixas de usados: salão R$ 13–38 mil + pátio R$ 5–15 mil."),
-    ("Louças, talheres e utensílios", 8000, ""),
-    ("Iluminação", 7000, ""),
-    ("Identidade visual e comunicação (fachada, placas, cardápios)", 5000, ""),
+    ("Cozinha completa (usados): fogões, forno, refrigeração, bancadas", 52000, "Cozinha NÃO fica no ponto (Ricardo, 05/12). Bloco alinhado ao P0 da frente de compras: pior caso ≈ R$ 109 mil, enxuto R$ 65–70 mil; teto do Ricardo R$ 60–100 mil."),
+    ("Buffet completo (usados): balcões térmico e refrigerado, réchauds, balanças", 24000, "Buffet NÃO fica no ponto."),
+    ("Mobiliário do salão (garimpo OLX e lotes)", 18000, "Pátio fica como está na fase 1."),
+    ("Louças, talheres e utensílios", 7000, ""),
+    ("Iluminação", 4000, ""),
+    ("Identidade visual e comunicação (fachada, placas, cardápios)", 9000, "Frente de identidade estima ~R$ 9 mil."),
     ("Instalações, fretes e imprevistos", 12000, ""),
 ]:
     I.cell(ir, 1, item).font = BLACK
@@ -290,7 +290,7 @@ b1_tot = ir; ir += 2
 section(I, ir, "2. Itens fora do orçamento preliminar", 3); ir += 1
 b2_start = ir
 for item, v, obs, ka in [
-    ("Café na área externa (balcão, refrigeração, pontos)", 20000, "Máquina e moedores em comodato com torrefação. Sem comodato a faixa vai a R$ 50 mil. Licenças sugerem deixar para a fase 2.", True),
+    ("Café na área externa (balcão, refrigeração, pontos)", 0, "Fase 2 (licenças e compras recomendam). Estimativa R$ 20 mil com máquina em comodato.", True),
     ("Pequenas alterações de layout (obra civil, elétrica, hidráulica)", 15000, "Depende da revisão da planta R02.", True),
     ("Totens de autoatendimento e PDV (hardware)", 12000, "Alternativa: locação mensal, que tira daqui e soma em Sistemas.", False),
     ("Licenças, contador, jurídico e abertura da empresa", 8000, "Alvará, Vigilância Sanitária, Bombeiros, contrato social, acordo de sócios.", False),
