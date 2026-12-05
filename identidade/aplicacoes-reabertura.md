@@ -9,7 +9,7 @@ Versão de 05/12/2026. Complementa o [manual de marca](manual-de-marca.md) e seg
 | Prioridade | Quando precisa estar pronto | O que entra |
 |---|---|---|
 | **P0** | Soft opening, 18/01 | Arquivos da marca, fachada, tapume "em breve", buffet e lousas, cartaz do pagamento, aventais e camisetas, Instagram, Google e WhatsApp |
-| **P1** | Inauguração, 01/02 | Placa bandeira, sinalização dos ambientes, identidade do Café da Praça, copos e saquinhos, material da Casa para empresas e Aldeia |
+| **P1** | Inauguração, 01/02 | Placa bandeira, sinalização dos ambientes, identidade do Café da Praça, copos e saquinhos, material de eventos para a Aldeia |
 | **P2** | Fevereiro em diante | Rótulos e etiquetas das marmitas, adesivo do freezer, perfil do iFood, sacola de delivery, site simples |
 | **P3** | Quando a dark kitchen começar | Marcas virtuais próprias, fora da marca Comuna (ver manual, seção 9) |
 
@@ -30,7 +30,7 @@ A fachada precisa dizer duas coisas para quem passa: **é a Comuna** e **está a
 
 | Peça | Especificação | Prazo | Estimativa |
 |---|---|---|---|
-| Tapume ou faixa "em breve" | Lona 3 × 1 m, fundo carvão, logo creme: "Mesmo almoço, casa nova. Reabrimos em 18 de janeiro." | Instalar até 20/12 | R$ 200 a R$ 400 |
+| Tapume ou faixa "em breve" | Lona 3 × 1 m, fundo carvão, logo creme: "Mesmo almoço, casa nova. A cozinha da antiga Oca agora é Comuna. Reabrimos em 18 de janeiro." | Instalar até 20/12 | R$ 200 a R$ 400 |
 | Letreiro principal | COMUNA + traço + COZINHA URBANA na faixa superior, como no [painel da fachada](../referencias/concept-book/imagens/04_fachada.png). Recomendado: **pintura à mão por letrista** sobre a faixa existente, mais barata e coerente com a textura de carimbo. Alternativa: chapa ou ACM com letras recortadas | Medir na entrega; pedir até 23/12; instalar 04–08/01 | R$ 1.500 a R$ 3.500 |
 | Lousas de calçada (2 cavaletes) | Lousa preta com moldura de madeira, logo em adesivo ou pintado no topo, texto a giz: "Aberto. Vem almoçar, tomar um café ou trabalhar por aqui." | Até 15/01 (ver no garimpo) | R$ 300 a R$ 600 cada |
 | Horário e redes na porta | Adesivo de vinil creme no vidro: horário, Instagram, WhatsApp, "acesso pela Aldeia" | Até 15/01 | R$ 150 a R$ 300 |
@@ -71,7 +71,7 @@ Base: avental do [painel de identidade](../referencias/concept-book/imagens/01_i
 | Instagram | Criar o perfil (sugestões: `@comuna.cozinhaurbana`, `@comunacwb`; verificar disponibilidade). Bio: "Restaurante, café e vendinha no Centro Cívico. Almoço por quilo, café na praça. Embaixo da Aldeia · Av. Cândido de Abreu, 381". Destaques: Cardápio, Horário, Casa e eventos, Como pagar | Semana de 07/12 |
 | Google (Perfil da Empresa) | Ver se existe perfil do restaurante anterior no endereço. Se existir, negociar a transferência com os donos atuais (mantém as avaliações) e renomear; se não, criar novo com fotos, horário e cardápio | Semana de 07/12; finalizar após a entrega |
 | WhatsApp Business | Número da Comuna, catálogo com cardápio do café e, depois, marmitas. Mensagem automática com horário e preço do quilo | Até 11/01 |
-| Perfil do restaurante anterior | Pedir um post de passagem de bastão no Instagram antigo apontando para o novo perfil | Na entrega do ponto |
+| Perfis da Oca | Pedir um post de passagem de bastão no Instagram antigo apontando para o novo perfil | Na entrega do ponto |
 
 **Calendário de pré-abertura**
 
@@ -83,7 +83,7 @@ Base: avental do [painel de identidade](../referencias/concept-book/imagens/01_i
 | 04–15/01 | Apresentação do time, um por post ("gente da casa"); teste de pratos; convite para membros da Aldeia no friends & family |
 | 18/01 | Soft opening: "Mesmo almoço, casa nova. Hoje a gente reabre." |
 | 18–31/01 | Prato do dia todo dia nos stories; pedido de avaliação no Google |
-| 01/02 | Inauguração: Café da Praça, Casa e evento de lançamento |
+| 01/02 | Inauguração: Café da Praça e evento de lançamento |
 
 **Ritmo depois da abertura:** stories diários com o buffet do dia até as 11h; 3 posts por semana divididos entre comida, gente da casa e a praça e eventos.
 
@@ -92,9 +92,9 @@ Base: avental do [painel de identidade](../referencias/concept-book/imagens/01_i
 ## 5. Itens P1 (inauguração, 01/02)
 
 - **Placa bandeira** de ferro e chapa pintada, perpendicular à fachada, como no painel de identidade. R$ 800 a R$ 1.500.
-- **Sinalização dos ambientes:** Praça, Varanda, Cantina, Mesa Grande e Casa, em placas de madeira com letra pintada ou gravada a laser. R$ 400 a R$ 900.
+- **Sinalização dos ambientes:** Praça, Varanda, Cantina e Mesa Grande (Casa entra quando a sala for ativada), em placas de madeira com letra pintada ou gravada a laser. R$ 400 a R$ 900.
 - **Café da Praça:** identidade do balcão externo (azulejo verde oliva, lousa, logo "Café da Praça por Comuna"), copo de papel kraft com carimbo, guardanapo e saquinho de pão com carimbo. Carimbo de borracha com o selo: R$ 80 a R$ 150. Copos e saquinhos lisos carimbados à mão custam muito menos que impressos.
-- **Material da Casa e eventos:** PDF de uma página com fotos, capacidade e cardápio de coffee break, para empresas e para a Aldeia.
+- **Material de eventos para a Aldeia:** PDF de uma página com cardápio de coffee break e almoço para grupos. A sinalização e o material da Casa e da Mercearia ficam para depois, porque o [modelo de negócio](https://github.com/riacrdodoria/comuna/pull/1) tira essas duas linhas do escopo de 01/02.
 
 ## 6. Itens P2 (fevereiro em diante)
 
