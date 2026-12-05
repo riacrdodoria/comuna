@@ -10,6 +10,7 @@ Meta atual: soft opening em 18/01/2027 e inauguração oficial em 01/02/2027 (ve
 | Pasta | Conteúdo |
 |---|---|
 | [`plano/`](plano/) | Plano do projeto, frentes de trabalho e cronograma de implantação |
+| [`societario/`](societario/) | Estrutura societária, acordo de sócios e riscos de sucessão |
 | [`financeiro/`](financeiro/) | Modelagem financeira, CAPEX, DRE e fluxo de caixa |
 | [`identidade/`](identidade/) | Marca, manual de identidade e aplicações |
 | [`operacao/`](operacao/) | Cardápio, time, processos, checklists e fornecedores |
@@ -19,3 +20,4 @@ Meta atual: soft opening em 18/01/2027 e inauguração oficial em 01/02/2027 (ve
 ## Documentos principais
 
 - [Plano do projeto e cronograma](plano/plano-e-cronograma.md)
+- [Estrutura societária (rascunho)](societario/estrutura-societaria.md)
