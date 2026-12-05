@@ -26,6 +26,8 @@ Arquivos desta pasta:
 | **P1** | Inauguração (01/02) | Melhorias: forno combinado, lava-louças, Mesa Grande, Varanda, Mercearia, iluminação, guarda-sóis, máquina de gelo |
 | **P2** | Depois da estabilização (fev/mar) | Dark kitchen e marmitas congeladas: ultracongelador, seladora, freezers de estoque, etiquetadora, embaladora a vácuo |
 
+**Café externo: P0 ou fase 2?** A frente de licenças ([PR #6](https://github.com/riacrdodoria/comuna/pull/6)) recomenda reabrir com o layout que já era licenciado e levar o café para a frente só na fase 2, para não abrir projeto novo na Vigilância nem mexer no projeto de incêndio. Se essa recomendação for aceita, os itens K01 a K09 da planilha passam para P1, e o P0 do cenário provável cai para cerca de R$ 20 mil a R$ 54 mil. Nesse caso, ainda vale garimpar o balcão e a vitrine do café com calma, sem pressa de 23/12.
+
 P2 não precisa ser pedido até 23/12. Mas, se aparecer um ultracongelador bom em leilão ou fechamento de restaurante antes disso, vale comprar: é o item mais caro da lista e o que mais varia de preço.
 
 ## 3. Orçamento estimado
