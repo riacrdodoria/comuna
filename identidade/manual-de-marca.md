@@ -8,10 +8,11 @@ Versão de 05/12/2026. Ponto de partida: o [concept book](../referencias/concept
 
 ## 1. Ponto de partida: reabrir, não reinventar
 
-A Comuna não nasce do zero. O restaurante já operava, o buffet do almoço tinha clientela, e o Ricardinho, que administrava a casa, entra na nova sociedade. Por isso a identidade tem duas tarefas, nesta ordem:
+A Comuna não nasce do zero. O restaurante já operava como **Oca Cozinha e Café**, o buffet do almoço tinha clientela e boa fama pela comida, e o Ricardinho, que administrava a casa, entra na nova sociedade. Por isso a identidade tem três tarefas, nesta ordem:
 
 1. **Não perder quem já almoçava aqui.** A primeira mensagem é de continuidade: o mesmo almoço, com casa nova. Nada de mudança de nome sem explicação, nada de visual que pareça "restaurante caro" e afaste o público do quilo.
-2. **Abrir espaço para as camadas novas.** Café de rua virado para a praça, marmitas (congeladas e fit), pratos novos e, mais adiante, a dark kitchen. A marca precisa aguentar tudo isso sem virar uma colcha de retalhos.
+2. **Corrigir o que incomodava.** As avaliações da Oca elogiam a comida e reclamam do atendimento. Por isso "gente da casa" e "rapidez" são pilares, e não só a comida.
+3. **Abrir espaço para as camadas novas.** Café de rua virado para a praça, marmitas (congeladas e fit), pratos novos e, mais adiante, a dark kitchen. A marca precisa aguentar tudo isso sem virar uma colcha de retalhos.
 
 O conceito do concept book, **"um bairro dentro da cidade"**, resolve as duas coisas: um bairro tem o lugar de sempre para almoçar, a esquina do café e a vendinha onde se compra a comida da semana.
 
@@ -29,7 +30,7 @@ O conceito do concept book, **"um bairro dentro da cidade"**, resolve as duas co
 
 | Público | O que procura | Mensagem |
 |---|---|---|
-| Clientes do restaurante anterior | O almoço de sempre, sem surpresa no preço | "O almoço que você conhece, com casa nova." |
+| Clientes da antiga Oca | O almoço de sempre, sem surpresa no preço | "O almoço que você conhece, com casa nova." |
 | Membros e equipes da Aldeia | Praticidade, um lugar para encontros e reuniões | "Desce, almoça, volta. E quando precisar, a Casa é sua." |
 | Servidores e escritórios do Centro Cívico | Almoço rápido e confiável, café bom | "Almoço por quilo, café na praça." |
 | Quem passa na praça | Um café, um doce, um lugar para sentar | "Café de rua, aberto para a praça." |
@@ -169,6 +170,6 @@ A Comuna é a marca-mãe. Tudo que o cliente vê no local leva o nome Comuna. As
 
 ## 10. Questões em aberto
 
-1. **Nome e perfis do restaurante anterior.** Qual era o nome? Vale negociar, junto com a entrega do ponto, a transferência do perfil do Google e do Instagram (avaliações e seguidores), ou ao menos um post de passagem de bastão. Como o Ricardinho entra na sociedade, a conversa fica mais fácil.
+1. **Perfis da Oca.** O restaurante anterior era a **Oca Cozinha e Café** (Google Maps com nota 4,2 e 116 avaliações em 05/12/2026; elogios à comida e ao buffet, críticas ao atendimento). Vale negociar, junto com a entrega do ponto, a transferência do perfil do Google e do Instagram, ou ao menos um post de passagem de bastão. Como o Ricardinho entra na sociedade, a conversa fica mais fácil. Decidir também se a comunicação de transição cita a Oca (recomendado nos primeiros 2 meses: "a cozinha da antiga Oca agora é Comuna").
 2. **Designer.** Quem redesenha o logo em vetor e fecha este manual? Freelancer local ou estúdio? (Ver orçamento nas aplicações.)
 3. **Logo final.** Seguimos com o estudo do concept book como base (recomendado, para ganhar tempo) ou abrimos uma rodada de alternativas?
