@@ -115,4 +115,4 @@ São três fluxos diferentes, e vale mantê-los separados no papel:
 | Contador abre o CNPJ da OpCo e pede o Simples | Até 15/12 |
 | Due diligence da Oca e plano de rescisão e readmissão | Até 16/12 |
 | Consentimento do proprietário para a sublocação | Até a entrega do ponto |
-| Assinatura dos contratos da seção 6 | Antes do soft opening |
+| Assinatura dos contratos da seção 7 | Antes do soft opening |
