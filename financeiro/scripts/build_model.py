@@ -119,9 +119,9 @@ inp("cafe_dia", "Tíquetes de café por dia útil na maturidade", 120, NUM, "EST
 inp("cafe_ticket", "Tíquete médio do café (R$)", 16.00, BRL2, "Estimativa (café + salgado/doce).")
 inp("cmv_cafe", "CMV do café (% da receita)", 0.30, PCT, "Estimativa.")
 
-sec("Fase 1 · Eventos e Casa (sala privativa, coffee breaks)")
-inp("ev_receita", "Receita mensal de eventos na maturidade", 15000, BRL, "Estimativa. Inclui coffee breaks da Aldeia.")
-inp("ev_inicio", "Mês de início (1 = jan/27)", 2, NUM, "Fevereiro, junto da inauguração oficial.")
+sec("Fase 3 · Locação para eventos (noite e fim de semana)")
+inp("ev_receita", "Receita mensal de eventos na maturidade", 15000, BRL, "Estimativa (locação + consumo). Hoje a operação não abre à noite nem no fim de semana.")
+inp("ev_inicio", "Mês de início (1 = jan/27)", 7, NUM, "Julho/27, no mesmo cronograma da dark kitchen. 99 desliga.")
 inp("cmv_ev", "CMV de eventos (% da receita)", 0.35, PCT, "Estimativa.")
 
 sec("Fase 2 · Marmitas (congeladas, fit e do dia)")
@@ -144,17 +144,31 @@ inp("cmv_dk", "CMV da dark kitchen (% da receita)", 0.32, PCT, "Estimativa.")
 inp("dk_emb", "Embalagem por pedido (R$)", 3.00, BRL2, "Estimativa.")
 inp("dk_app", "% vendida por aplicativo", 0.85, PCT, "Restante por canal próprio.")
 inp("dk_staff", "Pessoas adicionais na equipe", 3, NUM, "Turno noturno e fins de semana.")
-inp("dk_capex", "Investimento adicional (R$)", 40000, BRL, "Estação de produção, equipamentos, marca e fotos.")
+inp("dk_capex", "Investimento adicional (R$)", 20000, BRL, "Reaproveita a cozinha do almoço. Equipamentos extras, marca virtual e fotos. Lista de compras: faixa usada R$ 24–47 mil para dark kitchen + marmitas juntas.")
 inp("ramp_novo", "Meses até a maturidade das fases 2 e 3", 4, NUM, "Crescimento linear até 100%.")
 
 sec("Deduções sobre a receita")
-inp("imposto", "Alíquota efetiva de imposto (Simples Nacional)", 0.10, PCT, "ESTIMATIVA. Confirmar com contador: regime, anexo e benefício de ICMS no PR. Teto do Simples: R$ 4,8 mi/ano (ver Resumo).", True)
+P.cell(r, 1, "Regime tributário do CNPJ operador").font = BOLD
+c = P.cell(r, 2, "Simples"); c.font = BLUE; c.fill = YFILL
+dv2 = DataValidation(type="list", formula1='"Simples,Lucro Presumido"', allow_blank=False)
+P.add_data_validation(dv2); dv2.add(c)
+P.cell(r, 4, "Atenção: se a Aldeia (PJ) virar sócia, convertendo o mútuo em quotas, o operador não pode ficar no Simples (LC 123/2006, art. 3º, § 4º). Aí use Lucro Presumido.").font = Font(name=F, size=9, color="555555")
+A["regime"] = f"Premissas!$B${r}"; r += 1
+inp("imp_simples", "Alíquota efetiva no Simples Nacional", 0.10, PCT, "ESTIMATIVA. Na faixa de R$ 3,6–4,8 mi/ano a efetiva tende a ser maior. Confirmar com contador.", True)
+inp("imp_presumido", "Alíquota efetiva no Lucro Presumido (sobre receita)", 0.10, PCT, "ESTIMATIVA: PIS/COFINS 3,65% + IRPJ/CSLL ~2,3% + ICMS de restaurante no PR ~3,5% + adicional de IR. Confirmar com contador.", True)
+P.cell(r, 1, "Alíquota efetiva usada no modelo").font = BOLD
+c = P.cell(r, 2, f'=IF({A["regime"]}="Simples",{A["imp_simples"]},{A["imp_presumido"]})'); c.number_format = PCT
+A["imposto"] = f"Premissas!$B${r}"; r += 1
 inp("teto_simples", "Teto anual do Simples Nacional (R$)", 4800000, BRL, "LC 123/2006.")
 inp("taxa_cartao", "Taxa média de meios de pagamento (% da receita)", 0.022, PCT, "Mix de crédito, débito, voucher e Pix. Negociar com adquirente.")
 inp("comissao_app", "Comissão média dos aplicativos (% da venda no app)", 0.27, PCT, "Plano com entrega do app + taxa de pagamento. Validar no contrato.")
 
 sec("Equipe (encargos e benefícios)")
-inp("encargos", "Encargos e provisões sobre salário", 0.37, PCT, "FGTS, férias + 1/3, 13º e FGTS sobre provisões, em empresa do Simples (sem INSS patronal). Validar com contador.")
+inp("enc_base", "Encargos e provisões sobre salário (Simples)", 0.37, PCT, "FGTS, férias + 1/3, 13º e FGTS sobre provisões, em empresa do Simples (sem INSS patronal). Validar com contador.")
+inp("enc_presumido", "Encargos adicionais fora do Simples", 0.358, PCT, "INSS patronal 20% + RAT ~2% + terceiros 5,8% = 27,8%, também sobre férias e 13º (≈ 35,8% do salário).")
+P.cell(r, 1, "Encargos usados no modelo").font = BOLD
+c = P.cell(r, 2, f'={A["enc_base"]}+IF({A["regime"]}="Simples",0,{A["enc_presumido"]})'); c.number_format = PCT
+A["encargos"] = f"Premissas!$B${r}"; r += 1
 inp("beneficio", "Benefícios por pessoa por mês (R$)", 350, BRL, "Vale-transporte líquido e outros. Refeição é servida na casa (já no CMV).")
 inp("sal_extra", "Salário médio das pessoas adicionais (fases 2 e 3)", 2500, BRL, "Estimativa.")
 inp("prolabore", "Pró-labore do sócio operador (Ricardinho), quando começar", 7000, BRL, "Só depois que o negócio gerar caixa e adequado ao cargo. Valor a definir.", True)
@@ -172,8 +186,8 @@ inp("part_resultado", "Participação da Aldeia no resultado (apoio administrati
 sec("Custos fixos mensais")
 fixed_keys = []
 for k, lab, v, note, ka in [
-    ("aluguel", "Cessão onerosa do espaço (paga à Aldeia)", 18000, "A DEFINIR: a Aldeia é a locatária e cede o espaço ao CNPJ operador. Valor, carência e reajuste a fixar no contrato de cessão.", True),
-    ("cond", "Condomínio e IPTU", 2000, "Estimativa.", False),
+    ("aluguel", "Cessão onerosa do espaço: repasse do aluguel (Aldeia)", 15000, "Repasse do aluguel que a Aldeia paga (R$ 15 mil, informado pelo Ricardo em 05/12). Dr. Alberto tenta renegociar com o proprietário.", True),
+    ("cond", "Cessão: repasse de IPTU, condomínio e encargos do contrato", 9500, "Total da cessão R$ 24–25 mil/mês segundo o Ricardo; R$ 9,5 mil é a diferença estimada. Confirmar composição.", True),
     ("energia", "Energia elétrica", 7000, "Estimativa. Pedir 3 últimas contas.", True),
     ("gas", "Gás", 3500, "Estimativa. Pedir 3 últimas contas.", False),
     ("agua", "Água e esgoto", 1500, "Estimativa.", False),
@@ -245,16 +259,16 @@ E.cell(er, 1, "Pró-labore dos sócios fica em Premissas (fora da folha CLT).").
 I = wb.create_sheet("Investimento")
 setw(I, {"A": 50, "B": 18, "C": 60})
 I["A1"] = "Investimento de implantação (antes da abertura)"; I["A1"].font = TITLE
-I["A2"] = "Nada cotado ainda. Bloco 1 é o orçamento preliminar de R$ 100 mil; bloco 2 são itens que ficaram fora dele."
+I["A2"] = "Nada cotado ainda. Bloco 1 era o orçamento preliminar de R$ 100 mil, revisado porque cozinha e buffet não ficam no ponto; bloco 2 são itens que ficaram fora dele. Valores alinhados à lista de compras (operacao/compras)."
 I["A2"].font = Font(name=F, italic=True)
 hdr_row(I, 4, ["Item", "Valor (R$)", "Observação"])
 ir = 5
-section(I, ir, "1. Orçamento preliminar (R$ 100 mil)", 3); ir += 1
+section(I, ir, "1. Cozinha, buffet e salão (orçamento de R$ 100 mil revisado)", 3); ir += 1
 b1_start = ir
 for item, v, obs in [
-    ("Remontagem da cozinha (equipamentos, reparos)", 30000, "Fogão, coifa e câmaras frias sem confirmação. Ver inventário na entrega do ponto."),
-    ("Buffet (réchauds, balcão térmico e refrigerado, balança)", 18000, ""),
-    ("Mobiliário (garimpo de usados)", 20000, "Lotes de restaurantes que estão fechando."),
+    ("Cozinha completa (usados): fogões, forno, refrigeração, coifa, bancadas", 88000, "Cozinha NÃO fica no ponto (Ricardo, 05/12). Meio da faixa de usados da lista de compras (R$ 48–128 mil)."),
+    ("Buffet completo (usados): balcões térmico e refrigerado, réchauds, balanças", 32000, "Buffet NÃO fica no ponto. Meio da faixa de usados (R$ 22–41 mil)."),
+    ("Mobiliário do salão e do pátio (garimpo OLX e fechamentos)", 36000, "Meio das faixas de usados: salão R$ 13–38 mil + pátio R$ 5–15 mil."),
     ("Louças, talheres e utensílios", 8000, ""),
     ("Iluminação", 7000, ""),
     ("Identidade visual e comunicação (fachada, placas, cardápios)", 5000, ""),
@@ -264,13 +278,13 @@ for item, v, obs in [
     c = I.cell(ir, 2, v); c.font = BLUE; c.number_format = BRL
     I.cell(ir, 3, obs).font = Font(name=F, size=9, color="555555")
     ir += 1
-I.cell(ir, 1, "Subtotal orçamento preliminar").font = BOLD
+I.cell(ir, 1, "Subtotal bloco 1").font = BOLD
 c = I.cell(ir, 2, f"=SUM(B{b1_start}:B{ir-1})"); c.font = BOLD; c.number_format = BRL
 b1_tot = ir; ir += 2
 section(I, ir, "2. Itens fora do orçamento preliminar", 3); ir += 1
 b2_start = ir
 for item, v, obs, ka in [
-    ("Café na área externa (balcão, máquina, mudança de pontos)", 15000, "Levar o café para frente, servindo a praça, como na planta nova.", True),
+    ("Café na área externa (balcão, refrigeração, pontos)", 20000, "Máquina e moedores em comodato com torrefação. Sem comodato a faixa vai a R$ 50 mil. Licenças sugerem deixar para a fase 2.", True),
     ("Pequenas alterações de layout (obra civil, elétrica, hidráulica)", 15000, "Depende da revisão da planta R02.", True),
     ("Totens de autoatendimento e PDV (hardware)", 12000, "Alternativa: locação mensal, que tira daqui e soma em Sistemas.", False),
     ("Licenças, contador, jurídico e abertura da empresa", 8000, "Alvará, Vigilância Sanitária, Bombeiros, contrato social, acordo de sócios.", False),
@@ -304,7 +318,7 @@ pre1 = ir; ir += 1
 I.cell(ir, 1, "Folha antes da abertura (treinamento e testes)").font = BLACK
 c = I.cell(ir, 2, f"={A['folha_f1']}*{A['pre_op_meses']}"); c.font = GREEN; c.number_format = BRL
 ir += 1
-I.cell(ir, 1, "Aluguel e contas durante a obra (dezembro)").font = BLACK
+I.cell(ir, 1, "Cessão e contas durante a obra (dezembro)").font = BLACK
 c = I.cell(ir, 2, f"={A['aluguel']}+{A['cond']}+{A['energia']}*0.3"); c.number_format = BRL
 I.cell(ir, 3, "Supõe aluguel cheio em dez/26 e 30% da energia. Ajustar se houver carência.").font = Font(name=F, size=9, color="555555")
 ir += 1
@@ -396,7 +410,7 @@ sect("Receita bruta")
 row("r_buffet", "Buffet (comida por quilo)", "R$", lambda c, i: f"={ref('refeicoes',c)}*{A['preco_kg']}*{A['peso']}", start_col=1)
 row("r_beb", "Bebidas do almoço", "R$", lambda c, i: f"={ref('refeicoes',c)}*{A['beb_attach']}*{A['beb_preco']}", start_col=1)
 row("r_cafe", "Café", "R$", lambda c, i: f"={A['cafe_dia']}*{ref('fator',c)}*{ref('dias',c)}*{A['cafe_ticket']}", start_col=1)
-row("r_ev", "Eventos e Casa", "R$", lambda c, i: f"={A['ev_receita']}*{ref('f_ev',c)}", start_col=1)
+row("r_ev", "Eventos noite e fim de semana (fase 3)", "R$", lambda c, i: f"={A['ev_receita']}*{ref('f_ev',c)}", start_col=1)
 row("r_mar", "Marmitas (fase 2)", "R$", lambda c, i: f"={A['mar_un_dia']}*{A['mar_dias']}*{A['mar_preco']}*{ref('f_mar',c)}", start_col=1)
 row("r_dk", "Dark kitchen (fase 3)", "R$", lambda c, i: f"={A['dk_ped_dia']}*{A['dk_dias']}*{A['dk_ticket']}*{ref('f_dk',c)}", start_col=1)
 row("rb", "Receita bruta", "R$", lambda c, i: f"=SUM({c}{R['r_buffet']}:{c}{R['r_dk']})", bold=True, start_col=1)
@@ -551,7 +565,7 @@ FC.cell(fr, 1, "Saldo devedor do mútuo em dez/28").font = BLACK
 c = FC.cell(fr, 3, f"={opcols[-1]}{r_div}"); c.number_format = BRL
 A["divida_fim"] = f"'Fluxo de Caixa'!$C${fr}"; fr += 1
 FC.cell(fr, 1, "Total recebido pela Aldeia em 2027–2028 (cessão + participação + repagamento + lucros)").font = BOLD
-c = FC.cell(fr, 3, f"=-(DRE!{T27}{R['fx_aluguel']}+DRE!{T28}{R['fx_aluguel']})-(DRE!{T27}{R['part']}+DRE!{T28}{R['part']})-SUM(D{Q['repag']}:{opcols[-1]}{Q['repag']})+SUM(D{Q['dist_aldeia']}:{opcols[-1]}{Q['dist_aldeia']})")
+c = FC.cell(fr, 3, f"=-(DRE!{T27}{R['fx_aluguel']}+DRE!{T28}{R['fx_aluguel']}+DRE!{T27}{R['fx_cond']}+DRE!{T28}{R['fx_cond']})-(DRE!{T27}{R['part']}+DRE!{T28}{R['part']})-SUM(D{Q['repag']}:{opcols[-1]}{Q['repag']})+SUM(D{Q['dist_aldeia']}:{opcols[-1]}{Q['dist_aldeia']})")
 c.number_format = BRL; c.font = BOLD
 A["aldeia_rec"] = f"'Fluxo de Caixa'!$C${fr}"; fr += 1
 FC.cell(fr, 1, "Total recebido pelo Ricardinho em 2027–2028 (pró-labore + lucros)").font = BOLD
@@ -595,14 +609,14 @@ tk = brow("Receita por refeição (comida + bebida)", f"={A['preco_kg']}*{A['pes
 mc_ref = brow("Margem de contribuição por refeição", f"={A['preco_kg']}*{A['peso']}*(1-{ded}-{A['cmv_buffet']})+{A['beb_attach']}*{A['beb_preco']}*(1-{ded}-{A['cmv_beb']})", BRL2, note="Receita menos impostos, taxa de cartão e CMV.")
 mc_ref_pct = brow("Margem de contribuição %", f"={mc_ref}/{tk}", PCT)
 mc_cafe = brow("Contribuição do café por mês (maduro)", f"={A['cafe_dia']}*{dias_med}*{A['cafe_ticket']}*(1-{ded}-{A['cmv_cafe']})")
-mc_ev = brow("Contribuição de eventos por mês (maduro)", f"={A['ev_receita']}*(1-{ded}-{A['cmv_ev']})")
+mc_ev = brow("Contribuição de eventos (fase futura: fica fora do equilíbrio da fase 1)", "=0")
 fixos_tot = brow("Custos fixos + folha + pró-labore por mês", f"={A['folha_f1']}+{A['prolabore']}+" + "+".join(A[k] for k, _ in fixed_keys))
 br += 1
 pe_mes = brow("Refeições por mês para empatar", f"=MAX(0,({fixos_tot}-{mc_cafe}-{mc_ev})/{mc_ref})", NUM, True)
 pe_dia = brow("Refeições por dia útil para empatar", f"={pe_mes}/{dias_med}", NUM, True)
 A["pe_dia"] = f"Equilibrio!{pe_dia}"
 pe_giro = brow("Giro de lugares necessário no almoço", f"={pe_dia}/{A['lugares']}", "0.00", note="Refeições por dia ÷ lugares.")
-pe_rec = brow("Faturamento mensal de equilíbrio (fase 1)", f"={pe_mes}*{tk}+{A['cafe_dia']}*{dias_med}*{A['cafe_ticket']}+{A['ev_receita']}", BRL, True)
+pe_rec = brow("Faturamento mensal de equilíbrio (fase 1)", f"={pe_mes}*{tk}+{A['cafe_dia']}*{dias_med}*{A['cafe_ticket']}", BRL, True)
 A["pe_rec"] = f"Equilibrio!{pe_rec}"
 marg_seg = brow("Margem de segurança vs. premissa de maturidade", f"=IF({A['ref_dia']}>0,1-{pe_dia}/{A['ref_dia']},0)", PCT, note="Quanto o volume pode cair antes de dar prejuízo.")
 A["marg_seg"] = f"Equilibrio!{marg_seg}"
@@ -636,7 +650,7 @@ S["A2"] = "Compara o que cada camada de produto acrescenta. Não depende do cen�
 S["A2"].font = Font(name=F, italic=True)
 combos = []
 for sn, si in (("Pessimista", 0), ("Base", 1), ("Otimista", 2)):
-    for cn, m, d in (("Fase 1", 0, 0), ("+ Marmitas", 1, 0), ("+ Dark kitchen", 1, 1)):
+    for cn, m, d in (("Fase 1", 0, 0), ("+ Marmitas", 1, 0), ("+ Dark kitchen e eventos", 1, 1)):
         combos.append((sn, si, cn, m, d))
 for j in range(len(combos)):
     S.column_dimensions[L(2 + j)].width = 14
@@ -656,7 +670,7 @@ first_scen = scen_first
 srow("V", "Fator de volume", lambda cl, si, m, d: f"=Premissas!$B${first_scen+si}", "0.00x")
 srow("CA", "Ajuste de CMV", lambda cl, si, m, d: f"=Premissas!$C${first_scen+si}", PCT)
 srow("m", "Marmitas ligadas", lambda cl, si, m, d: m, "0")
-srow("d", "Dark kitchen ligada", lambda cl, si, m, d: d, "0")
+srow("d", "Dark kitchen e eventos ligados", lambda cl, si, m, d: d, "0")
 for k in ("m", "d"):
     for j in range(len(combos)):
         S.cell(SR[k], 2 + j).font = BLUE
@@ -664,7 +678,7 @@ srow("dias", "Dias úteis", lambda cl, si, m, d: f"=Equilibrio!{dias_med}", "0")
 g = lambda k, cl: f"{cl}${SR[k]}"
 srow("r_buffet", "Receita buffet + bebidas", lambda cl, si, m, d: f"={A['ref_dia']}*{g('V',cl)}*{g('dias',cl)}*({A['preco_kg']}*{A['peso']}+{A['beb_attach']}*{A['beb_preco']})")
 srow("r_cafe", "Receita café", lambda cl, si, m, d: f"={A['cafe_dia']}*{g('V',cl)}*{g('dias',cl)}*{A['cafe_ticket']}")
-srow("r_ev", "Receita eventos", lambda cl, si, m, d: f"={A['ev_receita']}*{g('V',cl)}")
+srow("r_ev", "Receita eventos", lambda cl, si, m, d: f"={g('d',cl)}*{A['ev_receita']}*{g('V',cl)}")
 srow("r_mar", "Receita marmitas", lambda cl, si, m, d: f"={g('m',cl)}*{A['mar_un_dia']}*{A['mar_dias']}*{A['mar_preco']}*{g('V',cl)}")
 srow("r_dk", "Receita dark kitchen", lambda cl, si, m, d: f"={g('d',cl)}*{A['dk_ped_dia']}*{A['dk_dias']}*{A['dk_ticket']}*{g('V',cl)}")
 srow("rb", "Receita bruta mensal", lambda cl, si, m, d: f"=SUM({cl}{SR['r_buffet']}:{cl}{SR['r_dk']})", bold=True)
@@ -693,7 +707,7 @@ S.cell(sr + 1, 1, "Payback simples: investimento ÷ EBITDA do mês maduro. Não 
 RS = wb.create_sheet("Resumo", 0)
 setw(RS, {"A": 56, "B": 20, "C": 64})
 RS["A1"] = "Comuna | Cozinha Urbana — Resumo do plano financeiro"; RS["A1"].font = TITLE
-RS["A2"] = f'="Cenário ativo: "&{A["cen"]}&"  ·  Versão 0.1, 05/12/2026, premissas estimadas (sem dados históricos ainda)"'
+RS["A2"] = f'="Cenário ativo: "&{A["cen"]}&"  ·  Regime: "&{A["regime"]}&"  ·  Versão 0.2, 05/12/2026, premissas estimadas (sem dados históricos ainda)"'
 RS["A2"].font = Font(name=F, italic=True)
 rr = 4
 def rrow(label, formula, fmt=BRL, bold=False, note=""):

@@ -1,6 +1,6 @@
 # Plano financeiro — Comuna | Cozinha Urbana
 
-Versão 0.1, 05/12/2026. Arquivo: [`modelo-financeiro-comuna.xlsx`](modelo-financeiro-comuna.xlsx) (todas as contas são fórmulas; mude as células azuis em **Premissas**).
+Versão 0.2, 05/12/2026. Arquivo: [`modelo-financeiro-comuna.xlsx`](modelo-financeiro-comuna.xlsx) (todas as contas são fórmulas; mude as células azuis em **Premissas**).
 
 > **Importante:** esta versão usa premissas de mercado estimadas. Nenhum número histórico da operação anterior entrou ainda. Os resultados abaixo mudam assim que tivermos os dados do Ricardinho (lista no fim).
 
@@ -10,7 +10,7 @@ Versão 0.1, 05/12/2026. Arquivo: [`modelo-financeiro-comuna.xlsx`](modelo-finan
 |---|---|
 | Resumo | Investimento, aporte necessário, payback, resultado 2027–2028, ponto de equilíbrio e alertas |
 | Premissas | Todas as entradas, com seletor de cenário (Pessimista, Base, Otimista) |
-| Equipe | Quadro da fase 1 (18 pessoas) e custo com encargos |
+| Equipe | Quadro da fase 1 (18 pessoas) e custo com encargos (muda com o regime) |
 | Investimento | Orçamento de R$ 100 mil + itens que ficaram fora dele + pré-operacional |
 | DRE | 24 meses (jan/27 a dez/28) com ramp-up, sazonalidade e entrada das fases |
 | Fluxo de Caixa | Caixa mês a mês, aporte máximo e payback |
@@ -19,59 +19,64 @@ Versão 0.1, 05/12/2026. Arquivo: [`modelo-financeiro-comuna.xlsx`](modelo-finan
 
 ## Fases modeladas
 
-1. **Fase 1 (jan/27):** café + buffet por quilo no almoço, como a operação anterior. Soft opening em 18/01. Eventos e Casa a partir de fevereiro.
+1. **Fase 1 (jan/27):** café + buffet por quilo, segunda a sexta das 7h às 18h, como a Oca opera hoje. Soft opening em 18/01.
 2. **Fase 2 (abr/27):** marmitas (do dia, congeladas, fit), com R$ 25 mil de equipamento e 2 pessoas a mais.
-3. **Fase 3 (jul/27):** dark kitchen para delivery, com R$ 40 mil de equipamento e 3 pessoas a mais.
+3. **Fase 3 (jul/27):** dark kitchen para delivery (R$ 20 mil de equipamento, 3 pessoas a mais) e locação para eventos à noite e no fim de semana.
 
 Os meses de início são premissas: troque por 99 para desligar uma fase.
 
+## Atualização v0.2 (05/12, informações do Ricardo)
+
+- **Cozinha e buffet não ficam no ponto.** O bloco de cozinha, buffet e salão sobe de R$ 83 mil para R$ 188 mil, usando o meio das faixas de usados da [lista de compras](../operacao/compras/).
+- **Cessão do espaço = repasse do aluguel:** R$ 15 mil de aluguel + R$ 9,5 mil de IPTU, condomínio e encargos (total R$ 24,5 mil/mês). O Dr. Alberto tenta renegociar.
+- **Operação igual à atual:** segunda a sexta, 7h às 18h, sem noite e sem fim de semana. Locação para eventos à noite e no fim de semana virou fase 3, junto com a dark kitchen (jul/27).
+- **Forma de entrada da Aldeia** virou um seletor em Premissas, porque muda o imposto:
+  - *Investidor-anjo* (padrão): mantém o Simples, a Aldeia recebe até 50% dos lucros, e o aporte só pode ser resgatado depois de 2 anos.
+  - *Sócia com quotas*: a Aldeia PJ (lucro real) ou o Ricardo PF (mais de 10% da Aldeia, que fatura R$ 4,5 mi) tiram o operador do Simples. O modelo passa para Lucro Presumido, com INSS patronal sobre a folha.
+  - *Mútuo sem participação*: mantém o Simples, mas a Aldeia só recebe a devolução do mútuo, sem parte nos lucros.
+
 ## Resultado do cenário Base (premissas estimadas)
 
-| Indicador | Valor |
-|---|---|
-| CAPEX de implantação (com 10% de contingência) | R$ 170,5 mil |
-| Investimento total antes de abrir (com estoque, folha de treino e dezembro) | R$ 243 mil |
-| Necessidade máxima de caixa da operação (investimento + capital de giro) | R$ 373 mil, no pior momento em fev/27 |
-| **Aporte total da Aldeia por mútuo (com R$ 30 mil de caixa mínimo)** | **R$ 403 mil** (R$ 273 mil em dez/26, R$ 95 mil em jan/27, R$ 35 mil em fev/27) |
-| Quitação do mútuo | abr/28, repagando 70% do caixa excedente por mês |
-| Payback do caixa acumulado | mar/28 (cerca de 15 meses após abrir) |
-| Receita bruta 2027 / 2028 | R$ 3,8 mi / R$ 4,9 mi |
-| Margem EBITDA 2027 / 2028 | 7,9% / 11,4% |
-| Ponto de equilíbrio da fase 1 | **181 refeições por dia útil** (giro de 0,82 dos 220 lugares) |
-| Margem de segurança vs. 250 refeições/dia | 28% |
+| Indicador | Investidor-anjo (Simples) | Sócia com quotas (Presumido) | Mútuo sem participação (Simples) |
+|---|---:|---:|---:|
+| Investimento antes de abrir | R$ 350 mil | R$ 359 mil | R$ 350 mil |
+| Aporte total da Aldeia | R$ 530 mil | R$ 626 mil | R$ 531 mil |
+| Ponto de equilíbrio da fase 1 | 205 refeições/dia | **238 refeições/dia** | 205 refeições/dia |
+| Margem EBITDA 2027 / 2028 | 5,5% / 10,3% | −0,8% / 5,0% | 5,5% / 10,3% |
+| Payback do caixa | ago/28 | depois de dez/28 | ago/28 |
+| Aporte devolvido até | depois de dez/28 (resgate só após 2 anos) | depois de dez/28 | set/28 |
+| Recebido pela Aldeia em 2027–28 | R$ 976 mil | R$ 932 mil | R$ 1,19 mi |
+| Recebido pelo Ricardinho em 2027–28 | R$ 444 mil | R$ 126 mil | R$ 232 mil |
 
-Por cenário, em mês maduro, a margem EBITDA vai de cerca de 0% (Pessimista) a 12–13% (Base) e 18–19% (Otimista).
+O "recebido pela Aldeia" soma o repasse da cessão (R$ 588 mil em 24 meses, que vai quase todo para o proprietário), a participação pelo apoio administrativo, a devolução do aporte e os lucros.
+
+Por cenário (Simples, mês maduro com todas as fases), a margem EBITDA vai de −5% a 1% (Pessimista), 8% a 12% (Base) e 15% a 17% (Otimista), conforme as fases ligadas.
 
 ## Estrutura societária modelada
 
-Como o Ricardo descreveu em 05/12 (a estruturar juridicamente com o escritório do Dr. Alberto):
+Como o Ricardo descreveu em 05/12 (a estruturar com o escritório do Dr. Alberto):
 
-- **CNPJ operador em nome do Ricardinho**, com os funcionários e a operação.
-- **A Aldeia aporta todo o dinheiro por mútuo conversível.** No modelo, o aporte entra quando o caixa do operador cairia abaixo de R$ 30 mil.
-- **Repagamento conforme o caixa é gerado:** 70% do caixa acima do mínimo vai para o mútuo, todo mês, até quitar. Correção do mútuo é uma premissa (0% hoje).
-- **Cessão onerosa do espaço:** a Aldeia, que é a locatária, cede o espaço e recebe por isso. Entra no lugar do aluguel (R$ 18 mil/mês, a definir).
-- **Apoio administrativo pago como participação no resultado:** 10% do lucro mensal positivo (percentual a definir), antes da divisão entre sócios.
-- **Pró-labore do Ricardinho só depois que o negócio gerar caixa:** a partir de jul/27 no modelo, R$ 7 mil/mês (valor e data a definir).
-- **Depois de quitado o mútuo, lucros meio a meio** entre Aldeia e Ricardinho, mantendo R$ 80 mil de reserva de caixa.
+- **CNPJ operador em nome do Ricardinho**, aberto depois de 18/12, com os funcionários e a operação.
+- **A Aldeia aporta todo o dinheiro.** No modelo, o aporte entra quando o caixa do operador cairia abaixo de R$ 30 mil.
+- **Devolução conforme o caixa é gerado:** 70% do caixa acima do mínimo, todo mês, até devolver tudo (no investidor-anjo, só a partir do mês 25).
+- **Cessão onerosa do espaço** como repasse do aluguel, IPTU e condomínio.
+- **Apoio administrativo pago como participação no resultado:** 10% do lucro mensal positivo (percentual a definir).
+- **Pró-labore do Ricardinho só depois que o negócio gerar caixa:** a partir de jul/27, R$ 7 mil/mês (valor e data a definir).
+- **Lucros meio a meio** entre Aldeia e Ricardinho, mantendo R$ 80 mil de reserva de caixa.
 
-No cenário Base, em 2027–2028, a Aldeia recebe cerca de R$ 1,08 mi (cessão R$ 432 mil, que em parte repassa ao proprietário; participação no resultado; R$ 403 mil de devolução do mútuo; e lucros) e o Ricardinho cerca de R$ 288 mil (pró-labore e lucros). Todas essas alavancas estão em **Premissas › Estrutura societária**.
-
-Pontos para levar ao jurídico:
-
-1. Se o mútuo converte em participação ou só é repago. O modelo supõe repagamento e sociedade 50/50 desde o início.
-2. Como dar à Aldeia controle quase operacional e facilitar a troca de operador: cláusulas de acordo de sócios (veto, call option sobre a participação do operador, vínculo da cessão do espaço ao operador), contrato de cessão com rescisão atrelada ao acordo, e marca Comuna registrada em nome da Aldeia.
-3. Tributação da participação no resultado paga a uma PJ e do contrato de cessão onerosa.
-4. Teto do Simples (abaixo): considerar um segundo CNPJ para marmitas e dark kitchen.
+Todas essas alavancas estão em **Premissas**.
 
 ## Leituras principais
 
-- **R$ 100 mil não fecham a conta.** Só os itens que ficaram fora do orçamento (café na área externa, obra de layout, totens, licenças, marketing) somam R$ 55 mil. Com pré-operacional, capital de giro e caixa mínimo, o aporte da Aldeia fica perto de R$ 400 mil no cenário Base.
-- **Os dois primeiros meses queimam caixa.** Janeiro tem só 10 dias de operação em mês de férias. A folha e o aluguel correm cheios. O caixa só vira positivo a partir de março/27.
-- **O almoço é o motor.** Cada refeição deixa cerca de R$ 25 de margem de contribuição. Abaixo de ~180 refeições/dia, a operação dá prejuízo. Preço do quilo e peso médio do prato são as alavancas mais sensíveis (ver tabela na aba Equilibrio).
-- **Teto do Simples Nacional.** Com marmitas e dark kitchen, a receita passa de R$ 4,8 mi em 12 meses ao longo de 2028. Isso pesa na estrutura societária: uma opção é operar a dark kitchen e as marmitas num CNPJ separado. Validar com o contador, junto com a alíquota efetiva (o modelo usa 10%, que pode estar otimista nessa faixa de receita).
-- **Dark kitchen tem margem menor que o salão** por causa da comissão dos apps (~27%). Ela compensa pelo volume incremental com a mesma cozinha.
+- **O aporte real fica perto de R$ 530 mil, não R$ 100 mil.** Sem cozinha e buffet no ponto, o investimento antes de abrir já passa de R$ 350 mil. Os dois primeiros meses ainda queimam caixa (janeiro tem só 10 dias de operação, em mês de férias).
+- **Ficar no Simples vale cerca de 33 refeições por dia.** No Lucro Presumido, o INSS patronal sobre a folha e o imposto maior sobem o equilíbrio de 205 para 238 refeições por dia, com margem perto de zero no primeiro ano. Por isso a forma de entrada da Aldeia é decisão financeira, não só jurídica.
+- **Teto do Simples em 2028.** Com marmitas, dark kitchen e eventos, a receita passa de R$ 4,8 mi em 12 meses. Saída provável: segundo CNPJ para delivery e marmitas. Validar com o contador.
+- **O almoço é o motor.** Cada refeição deixa cerca de R$ 25 de margem de contribuição. Preço do quilo e peso médio do prato são as alavancas mais sensíveis (tabela na aba Equilibrio).
+- **Comodato do café e garimpo da cozinha** são as maiores alavancas de investimento: a cozinha sozinha varia de R$ 48 mil a R$ 128 mil no usado.
 
 ## O que precisamos do Ricardinho para calibrar
+
+Lista completa para a reunião: [`plano/perguntas-para-ricardinho.md`](../plano/perguntas-para-ricardinho.md). O essencial para o modelo:
 
 1. Faturamento mensal dos últimos 12 a 24 meses, separado em buffet, bebidas e café.
 2. Refeições por dia (média, dia mais forte e mais fraco) e meses fracos do ano.
