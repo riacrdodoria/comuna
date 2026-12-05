@@ -1,55 +1,55 @@
-id;area;item;especificacao;qtd;prioridade;origem_preferida;usado_min_un;usado_max_un;novo_ref_un;status;observacoes
-C01;Cozinha;Fogão industrial 6 bocas;Alta pressão, com forno, inox;1;P0;Inventário > usado;800;3800;6900;Verificar no inventário;OLX Curitiba dez/26: R$ 800 a R$ 3.790 usado, R$ 6.900 novo. Conferir tipo de gás (GLP ou natural) e se a rede é alta ou baixa pressão
-C02;Cozinha;Fogão auxiliar 2 a 4 bocas / fogareiro;Alta pressão, para caldeirões;1;P0;Inventário > usado;400;1500;2500;Verificar no inventário;Panelões de arroz e feijão do buffet
-C03;Cozinha;Forno combinado 6 a 10 GN;Gás ou elétrico trifásico;1;P1;Usado;7500;25000;45000;Verificar no inventário;OLX Grande Curitiba dez/26: R$ 7.500 (SJP), R$ 10.900 (Hobart). Se não houver, abrir com forno turbo e comprar depois. Exige técnico para teste e ponto de água/esgoto
-C04;Cozinha;Forno turbo / convector (alternativa ao combinado);A gás, 4 a 5 assadeiras;1;P0;Usado;2000;6000;9000;Verificar no inventário;Só se não houver combinado
-C05;Cozinha;Chapa / char broiler;Gás, 80 a 100 cm;1;P0;Inventário > usado;800;2500;4000;Verificar no inventário;Grelhados do buffet
-C06;Cozinha;Fritadeira 2 cubas;Gás ou elétrica;1;P0;Inventário > usado;800;2500;4000;Verificar no inventário;
-C07;Cozinha;Caldeirão / panela industrial 50 a 100 L;Inox, alumínio grosso;2;P0;Inventário > usado;600;2000;3500;Verificar no inventário;
-C08;Cozinha;Coifa e exaustor;Existente;1;P0;Manter + manutenção;1500;4000;15000;Verificar no inventário;Valor = limpeza, laudo e manutenção. Nova custa R$ 8 a 20 mil e tem prazo longo. Item crítico de licença
-C09;Cozinha;Geladeira industrial 4 portas;Inox;2;P0;Inventário > usado;3000;6000;9500;Verificar no inventário;Teste de temperatura de 2 h antes de pagar
-C10;Cozinha;Freezer horizontal 2 portas;400 a 500 L;2;P0;Inventário > usado;1000;2500;4000;Verificar no inventário;Leilões de supermercado costumam ter lotes
-C11;Cozinha;Câmara fria (resfriados e congelados);Existente;1;P0;Manter + manutenção;1000;3000;25000;Verificar no inventário;Valor = manutenção e gás. Se não houver, substituir por geladeiras e freezers extras
-C12;Cozinha;Mesa de inox com prateleira;1,90 m, inox 304 de preferência;4;P0;Inventário > usado;500;1200;1800;Verificar no inventário;
-C13;Cozinha;Pia / cuba industrial inox;Cuba grande, com ducha de pré-lavagem;2;P0;Inventário > usado;600;1500;2500;Verificar no inventário;
-C14;Cozinha;Estantes de estoque;Aço ou aramado, 4 a 5 níveis;6;P0;Usado;300;900;1200;Comprar;Lojas de escritório e mercados fechando
-C15;Cozinha;Lava-louças de capota;Industrial;1;P1;Usado;8000;20000;35000;Verificar no inventário;Para 300 refeições/dia faz muita diferença. Precisa de ponto elétrico trifásico e água quente
-C16;Cozinha;Processador / cortador de legumes industrial;Com discos;1;P0;Usado;1500;4000;6000;Verificar no inventário;
-C17;Cozinha;Liquidificador industrial;4 a 8 L;1;P0;Usado;600;1500;2500;Verificar no inventário;
-C18;Cozinha;Batedeira planetária;12 a 20 L;1;P2;Usado;1500;4000;7000;Verificar no inventário;Sobremesas e padaria
-C19;Cozinha;Balança de recebimento (plataforma);Até 150 kg;1;P0;Novo;300;800;900;Comprar;
-C20;Cozinha;Cubas GN e tampas;Inox, tamanhos variados;60;P0;Usado ou novo;40;100;150;Verificar no inventário;Servem para buffet e cozinha
-C21;Cozinha;Panelas, utensílios e facas;Kit cozinha;1;P0;Novo;4000;8000;8000;Comprar;Lote único, comprar novo com o chef
-C22;Cozinha;Carro de transporte inox;Com prateleiras;2;P1;Usado;300;800;1300;Verificar no inventário;
-B01;Buffet;Balcão térmico quente;8 a 10 cubas, com protetor salivar;2;P0;Inventário > usado;3000;7000;12000;Verificar no inventário;OLX Curitiba dez/26: balcão a R$ 3.800, linha completa a R$ 16.900
-B02;Buffet;Balcão refrigerado (saladas);8 a 10 cubas;1;P0;Inventário > usado;3000;7000;12000;Verificar no inventário;
-B03;Buffet;Balcão neutro / sobremesas refrigerado;;1;P0;Inventário > usado;2000;5000;8000;Verificar no inventário;
-B04;Buffet;Balança de self-service integrada ao PDV;Homologada pelo Inmetro, com selo do IPEM;2;P0;Novo;800;2000;3500;Comprar;Comprar nova ou usada só com selo de verificação válido. Precisa conversar com o sistema que for contratado
-B05;Buffet;Aquecedor de pratos;;1;P1;Usado;1500;3000;4500;Verificar no inventário;
-B06;Buffet;Louças, pratos, talheres e copos;Para 250 lugares + reposição;1;P0;Novo;8000;8000;8000;Verificar no inventário;Orçamento do concept book. O que ficar do anterior reduz
-S01;Salão;Cadeiras (salão interno e frontal);Resistentes, empilháveis de preferência, paleta do concept book;80;P0;Usado em lote;80;200;350;Verificar no inventário;OLX Curitiba dez/26: R$ 125 a R$ 199 por cadeira. Quantidade depende do que fica; 80 é estimativa de reposição
-S02;Salão;Mesas 2 e 4 lugares;Madeira maciça ou tampo laminado;20;P0;Usado em lote;150;500;900;Verificar no inventário;
-S03;Salão;Mesa Grande coletiva;3 a 4 m, madeira de demolição;1;P1;Garimpo ou marcenaria;2000;5000;8000;Comprar;Ambiente Mesa Grande do concept book
-S04;Salão;Poltronas e sofás (Varanda);Brechó;6;P1;Brechó / usado;200;800;2000;Comprar;
-S05;Salão;Cadeirão infantil;;2;P0;Usado;100;250;400;Comprar;
-S06;Salão;Estação de talheres / aparador;;2;P0;Usado ou marcenaria;300;1000;1500;Comprar;
-E01;Externo;Mesas e cadeiras do pátio;Metal ou material de área externa, 52 lugares;1;P0;Inventário > usado;3000;8000;15000;Verificar no inventário;Valor do conjunto (13 mesas + 52 cadeiras)
-E02;Externo;Guarda-sóis;Base pesada;4;P1;Usado;300;1200;2000;Comprar;
-E03;Externo;Cordão de luz externo;Lâmpadas 2700 a 3000 K;1;P1;Novo;1000;2000;2000;Comprar;
-K01;Café externo;Máquina de espresso 2 grupos;Profissional;1;P0;Comodato com torrefação > usado;0;15000;30000;Comprar;Pedir comodato a 3 torrefações de Curitiba em troca de consumo mínimo. Usado sai entre R$ 6 e 15 mil
-K02;Café externo;Moedor de café;Profissional;2;P0;Comodato com torrefação > usado;0;4000;6000;Comprar;Normalmente vem junto no comodato
-K03;Café externo;Balcão do café;Marcenaria ou balcão garimpado, com pia;1;P0;Garimpo + marcenaria;4000;10000;15000;Comprar;Depende da planta nova. Precisa de ponto de água, esgoto e elétrica na frente
-K04;Café externo;Vitrine refrigerada (doces e salgados);;1;P0;Usado;2000;6000;9000;Comprar;
-K05;Café externo;Refrigerador expositor de bebidas;Vertical;2;P0;Comodato com fornecedor de bebidas;0;0;5000;Comprar;Ambev, Coca-Cola e sorveterias costumam ceder em comodato
-K06;Café externo;Equipamentos menores (chapa, forno elétrico, liquidificador);;1;P0;Usado ou novo;500;2000;3000;Comprar;
-K07;Café externo;Purificador / filtro de água;Para a máquina de café;1;P0;Novo;500;1500;1500;Comprar;
-K08;Café externo;Banquetas de balcão;;8;P1;Usado;80;250;400;Comprar;
-K09;Café externo;Máquina de gelo;30 a 60 kg/dia;1;P1;Usado;2000;6000;9000;Verificar no inventário;
-M01;Mercearia;Estantes metálicas / expositores;Estilo industrial;5;P1;Usado;300;800;1500;Comprar;Leilões de supermercado (gôndolas)
-I01;Iluminação;Pendentes industriais;Garimpados, 2700 a 3000 K;24;P1;Garimpo;80;300;500;Comprar;
-D01;Dark kitchen e marmitas;Ultracongelador;3 a 5 GN para começar;1;P2;Usado;15000;25000;37850;Comprar;OLX Curitiba dez/26: R$ 15 mil a R$ 25 mil usado, R$ 37.850 novo (Tramontina 5 esteiras). Indispensável para marmita congelada com segurança sanitária
-D02;Dark kitchen e marmitas;Seladora de marmitas;Semiautomática;1;P2;Usado ou novo;1500;4000;5000;Comprar;
-D03;Dark kitchen e marmitas;Freezer de estoque de congelados;Vertical ou horizontal;2;P2;Usado;1500;3000;4500;Comprar;
-D04;Dark kitchen e marmitas;Balança etiquetadora;Com rótulo nutricional;1;P2;Novo;1500;3500;3500;Comprar;Rotulagem obrigatória para marmita congelada vendida embalada
-D05;Dark kitchen e marmitas;Embaladora a vácuo;;1;P2;Usado;2000;6000;8000;Comprar;
-D06;Dark kitchen e marmitas;Mesa inox e estante dedicadas;;2;P2;Usado;500;1200;1800;Comprar;
+id;area;item;especificacao;qtd;prioridade;origem_preferida;usado_min_un;usado_max_un;preco_alvo_un;novo_ref_un;status;observacoes
+C01;Cozinha;Fogão industrial 6 bocas;Alta pressão, com forno, inox;1;P0;Inventário > usado;800;3800;1500;6900;Comprar;OLX Curitiba dez/26: R$ 800 a R$ 3.790 usado, R$ 6.900 novo. Conferir tipo de gás (GLP ou natural) e se a rede é alta ou baixa pressão
+C02;Cozinha;Fogão auxiliar 2 a 4 bocas / fogareiro;Alta pressão, para caldeirões;1;P0;Inventário > usado;400;1500;300;2500;Comprar;Panelões de arroz e feijão do buffet
+C03;Cozinha;Forno combinado 6 a 10 GN;Gás ou elétrico trifásico;1;P1;Usado;7500;25000;9000;45000;Comprar;OLX Grande Curitiba dez/26: R$ 7.500 (SJP), R$ 10.900 (Hobart). Se não houver, abrir com forno turbo e comprar depois. Exige técnico para teste e ponto de água/esgoto
+C04;Cozinha;Forno turbo / convector (alternativa ao combinado);A gás, 4 a 5 assadeiras;1;P0;Usado;2000;6000;2500;9000;Comprar;Só se não houver combinado
+C05;Cozinha;Chapa / char broiler;Gás, 80 a 100 cm;1;P0;Inventário > usado;800;2500;1500;4000;Comprar;Grelhados do buffet
+C06;Cozinha;Fritadeira 2 cubas;Gás ou elétrica;1;P0;Inventário > usado;800;2500;700;4000;Comprar;
+C07;Cozinha;Caldeirão / panela industrial 50 a 100 L;Inox, alumínio grosso;2;P0;Inventário > usado;600;2000;400;3500;Comprar;
+C08;Cozinha;Coifa e exaustor;Existente;1;P0;Manter + manutenção;1500;4000;1500;15000;Verificar (instalação fixa, pode ficar);Se a coifa for instalação do imóvel e ficar: limpeza, laudo e manutenção. Se sair: coifa inox usada sai de R$ 500 a R$ 1.750 na OLX, mais instalação e duto. Item crítico de licença
+C09;Cozinha;Geladeira industrial 4 portas;Inox;2;P0;Inventário > usado;3000;6000;2500;9500;Comprar;Teste de temperatura de 2 h antes de pagar
+C10;Cozinha;Freezer horizontal 2 portas;400 a 500 L;2;P0;Inventário > usado;1000;2500;1800;4000;Comprar;Leilões de supermercado costumam ter lotes
+C11;Cozinha;Câmara fria (resfriados e congelados);Existente;1;P0;Manter + manutenção;1000;3000;1500;25000;Verificar (instalação fixa, pode ficar);Se ficar: manutenção e gás. Se sair: câmaras usadas de R$ 9 mil a R$ 16 mil na OLX, ou substituir por geladeiras e freezers extras no início
+C12;Cozinha;Mesa de inox com prateleira;1,90 m, inox 304 de preferência;4;P0;Inventário > usado;500;1200;600;1800;Comprar;
+C13;Cozinha;Pia / cuba industrial inox;Cuba grande, com ducha de pré-lavagem;2;P0;Inventário > usado;600;1500;900;2500;Comprar;
+C14;Cozinha;Estantes de estoque;Aço ou aramado, 4 a 5 níveis;6;P0;Usado;300;900;250;1200;Comprar;Lojas de escritório e mercados fechando
+C15;Cozinha;Lava-louças de capota;Industrial;1;P1;Usado;8000;20000;12000;35000;Comprar;Para 300 refeições/dia faz muita diferença. Precisa de ponto elétrico trifásico e água quente
+C16;Cozinha;Processador / cortador de legumes industrial;Com discos;1;P0;Usado;1500;4000;1500;6000;Comprar;
+C17;Cozinha;Liquidificador industrial;4 a 8 L;1;P0;Usado;600;1500;600;2500;Comprar;
+C18;Cozinha;Batedeira planetária;12 a 20 L;1;P2;Usado;1500;4000;1200;7000;Comprar;Sobremesas e padaria
+C19;Cozinha;Balança de recebimento (plataforma);Até 150 kg;1;P0;Novo;300;800;500;900;Comprar;
+C20;Cozinha;Cubas GN e tampas;Inox, tamanhos variados;60;P0;Usado ou novo;40;100;60;150;Comprar;Servem para buffet e cozinha
+C21;Cozinha;Panelas, utensílios e facas;Kit cozinha;1;P0;Novo;4000;8000;6000;8000;Comprar;Lote único, comprar novo com o chef
+C22;Cozinha;Carro de transporte inox;Com prateleiras;2;P1;Usado;300;800;700;1300;Comprar;
+B01;Buffet;Balcão térmico quente;8 a 10 cubas, com protetor salivar;2;P0;Inventário > usado;3000;7000;4500;12000;Comprar;OLX Curitiba dez/26: balcão a R$ 3.800, linha completa a R$ 16.900
+B02;Buffet;Balcão refrigerado (saladas);8 a 10 cubas;1;P0;Inventário > usado;3000;7000;3500;12000;Comprar;
+B03;Buffet;Balcão neutro / sobremesas refrigerado;;1;P0;Inventário > usado;2000;5000;3000;8000;Comprar;
+B04;Buffet;Balança de self-service integrada ao PDV;Homologada pelo Inmetro, com selo do IPEM;2;P0;Novo;800;2000;2500;3500;Comprar;Comprar nova ou usada só com selo de verificação válido. Precisa conversar com o sistema que for contratado
+B05;Buffet;Aquecedor de pratos;;1;P1;Usado;1500;3000;2000;4500;Comprar;
+B06;Buffet;Louças, pratos, talheres e copos;Para 250 lugares + reposição;1;P0;Novo;8000;8000;8000;8000;"Comprar (louças sem confirmação; considerar reposição total)";Orçamento do concept book. O que ficar do anterior reduz
+S01;Salão;Cadeiras (salão interno e frontal);Resistentes, empilháveis de preferência, paleta do concept book;80;P0;Usado em lote;80;200;120;350;Verificar no inventário;OLX Curitiba dez/26: R$ 125 a R$ 199 por cadeira. Quantidade depende do que fica
+S02;Salão;Mesas 2 e 4 lugares;Madeira maciça ou tampo laminado;20;P0;Usado em lote;150;500;300;900;Verificar no inventário;
+S03;Salão;Mesa Grande coletiva;3 a 4 m, madeira de demolição;1;P1;Garimpo ou marcenaria;2000;5000;3000;8000;Comprar;Ambiente Mesa Grande do concept book
+S04;Salão;Poltronas e sofás (Varanda);Brechó;6;P1;Brechó / usado;200;800;400;2000;Comprar;
+S05;Salão;Cadeirão infantil;;2;P0;Usado;100;250;150;400;Comprar;
+S06;Salão;Estação de talheres / aparador;;2;P0;Usado ou marcenaria;300;1000;600;1500;Comprar;
+E01;Externo;Mesas e cadeiras do pátio;Metal ou material de área externa, 52 lugares;1;P0;Inventário > usado;3000;8000;5000;15000;Verificar no inventário;Valor do conjunto (13 mesas + 52 cadeiras)
+E02;Externo;Guarda-sóis;Base pesada;4;P1;Usado;300;1200;600;2000;Comprar;
+E03;Externo;Cordão de luz externo;Lâmpadas 2700 a 3000 K;1;P1;Novo;1000;2000;1500;2000;Comprar;
+K01;Café externo;Máquina de espresso 2 grupos;Profissional;1;P0;Comodato com torrefação > usado;0;15000;0;30000;Comprar;Pedir comodato a 3 torrefações de Curitiba em troca de consumo mínimo. Usado sai entre R$ 6 e 15 mil
+K02;Café externo;Moedor de café;Profissional;2;P0;Comodato com torrefação > usado;0;4000;0;6000;Comprar;Normalmente vem junto no comodato
+K03;Café externo;Balcão do café;Marcenaria ou balcão garimpado, com pia;1;P0;Garimpo + marcenaria;4000;10000;6000;15000;Comprar;Depende da planta nova. Precisa de ponto de água, esgoto e elétrica na frente
+K04;Café externo;Vitrine refrigerada (doces e salgados);;1;P0;Usado;2000;6000;3500;9000;Comprar;
+K05;Café externo;Refrigerador expositor de bebidas;Vertical;2;P0;Comodato com fornecedor de bebidas;0;0;0;5000;Comprar;Ambev, Coca-Cola e sorveterias costumam ceder em comodato
+K06;Café externo;Equipamentos menores (chapa, forno elétrico, liquidificador);;1;P0;Usado ou novo;500;2000;1200;3000;Comprar;
+K07;Café externo;Purificador / filtro de água;Para a máquina de café;1;P0;Novo;500;1500;800;1500;Comprar;
+K08;Café externo;Banquetas de balcão;;8;P1;Usado;80;250;150;400;Comprar;
+K09;Café externo;Máquina de gelo;30 a 60 kg/dia;1;P1;Usado;2000;6000;2400;9000;Verificar no inventário;
+M01;Mercearia;Estantes metálicas / expositores;Estilo industrial;5;P1;Usado;300;800;500;1500;Comprar;Leilões de supermercado (gôndolas)
+I01;Iluminação;Pendentes industriais;Garimpados, 2700 a 3000 K;24;P1;Garimpo;80;300;120;500;Comprar;
+D01;Dark kitchen e marmitas;Ultracongelador;3 a 5 GN para começar;1;P2;Usado;15000;25000;17000;37850;Comprar;OLX Curitiba dez/26: R$ 15 mil a R$ 25 mil usado, R$ 37.850 novo (Tramontina 5 esteiras). Indispensável para marmita congelada com segurança sanitária
+D02;Dark kitchen e marmitas;Seladora de marmitas;Semiautomática;1;P2;Usado ou novo;1500;4000;2000;5000;Comprar;
+D03;Dark kitchen e marmitas;Freezer de estoque de congelados;Vertical ou horizontal;2;P2;Usado;1500;3000;1800;4500;Comprar;
+D04;Dark kitchen e marmitas;Balança etiquetadora;Com rótulo nutricional;1;P2;Novo;1500;3500;2500;3500;Comprar;Rotulagem obrigatória para marmita congelada vendida embalada
+D05;Dark kitchen e marmitas;Embaladora a vácuo;;1;P2;Usado;2000;6000;4000;8000;Comprar;
+D06;Dark kitchen e marmitas;Mesa inox e estante dedicadas;;2;P2;Usado;500;1200;700;1800;Comprar;

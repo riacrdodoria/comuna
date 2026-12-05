@@ -1,22 +1,24 @@
 # Compras: mobiliário, equipamentos e garimpo de usados
 
-Versão de 05/12/2026. Prazo para pedidos: **23/12/2026** (antes do recesso de fornecedores).
+Versão de 05/12/2026 (revisada no mesmo dia: cozinha e buffet não ficam no ponto). Prazo para pedidos: **23/12/2026** (antes do recesso de fornecedores).
 
-> **Resumo.** O restaurante já operava buffet por quilo e o Ricardinho conhece cada equipamento. Por isso a maior economia não está no garimpo, e sim em **saber o que fica no ponto e comprar só a diferença**. Se tivéssemos que comprar tudo, mesmo usado, a lista custaria entre R$ 126 mil e R$ 331 mil, bem acima dos R$ 100 mil do orçamento. Se cozinha e buffet ficarem, as compras para o soft opening caem para algo entre **R$ 27 mil e R$ 73 mil** (com a máquina de café em comodato). O garimpo entra para três coisas: café externo, reposição do salão e, depois, dark kitchen e marmitas.
+> **Resumo (atualizado em 05/12, à noite).** A cozinha e o buffet **não ficam no ponto**: a reposição é quase total. Pelos preços que estamos vendo na OLX, só o que precisa estar pronto no soft opening (P0) custa cerca de **R$ 99 mil** (R$ 87 mil sem o café externo), contra R$ 83 mil que o orçamento preliminar reservava para cozinha, buffet, mobiliário, louças e iluminação. A lista completa, com inauguração e marmitas, chega a cerca de R$ 173 mil. O garimpo já começou: varremos cerca de 1.000 anúncios da Grande Curitiba e separamos 68 com link e preço. O mais promissor é um restaurante vendendo tudo no Rebouças (22 mesas, 70 cadeiras, bancadas inox, coifa, forno e fritadeira por R$ 10.500).
 
 Arquivos desta pasta:
 
 | Arquivo | O que é |
 |---|---|
-| [`lista-mobiliario-equipamentos.csv`](lista-mobiliario-equipamentos.csv) | Lista item a item (54 itens): área, quantidade, prioridade, origem preferida, faixa de preço usado, preço de referência novo, status e observações. Abre no Excel ou Google Sheets (separador `;`) |
-| este README | Estratégia, canais em Curitiba, cronograma até 23/12, checklist de inspeção e orçamento |
+| [`controle-capex-inventario.xlsx`](controle-capex-inventario.xlsx) | **Planilha de controle.** Abas: Resumo (orçado contra pago, por prioridade e por área, contra o teto), Necessidades (54 itens com preço alvo), Compras (registro de cada compra, que alimenta o resumo), Garimpo OLX (shortlist com status) e Inventário (patrimônio, incluindo comodatos) |
+| [`garimpo-olx.csv`](garimpo-olx.csv) | Shortlist de 68 anúncios da OLX em Curitiba e região, vistos em 05/12/2026, com link, preço, bairro e observação |
+| [`lista-mobiliario-equipamentos.csv`](lista-mobiliario-equipamentos.csv) | Lista item a item: área, quantidade, prioridade, faixa de preço usado, **preço alvo** (com base nos anúncios), preço de referência novo e status. Separador `;` |
+| este README | Estratégia, canais, cronograma até 23/12, checklist de inspeção e orçamento |
 
-## 1. Princípio: inventário primeiro, garimpo depois
+## 1. Princípio: reposição quase total, comprando em lotes
 
-1. **Antes da entrega (07–15/12):** sentar com o Ricardinho e marcar na lista, item por item, o que existe hoje, em que estado está e se fica no ponto ou sai com os donos atuais. A coluna `status` da planilha está como "Verificar no inventário" para tudo que um restaurante de buffet normalmente já tem.
-2. **Negociar o lote do operador anterior.** Se algum equipamento não estiver incluído no ponto, a melhor compra costuma ser o lote inteiro do próprio operador: está instalado, testado na rede de gás e elétrica do imóvel, e não tem frete. Comprar em lote dá poder de desconto.
-3. **Na vistoria do dia da entrega (16 ou 18/12):** ligar e testar tudo o que ficou (ver checklist na seção 5) e atualizar o `status` para "Fica OK", "Fica, precisa de manutenção" ou "Comprar".
-4. **Só então** soltar o garimpo para o que falta, por ordem de prioridade.
+1. **Cozinha e buffet saem com a Oca.** Toda a lista de cozinha (C) e buffet (B) está como "Comprar". Coifa (C08) e câmara fria (C11) estão como "Verificar": costumam ser instalação do imóvel e podem ficar. Confirmar na vistoria.
+2. **Não comprar o lote de equipamentos da Oca.** Por causa do cuidado com sucessão (ver seção 8), não recomendamos comprar o conjunto de equipamentos do operador anterior, mesmo que seja barato. Se algum item isolado da Oca fizer muito sentido, só com aval do Dr. Alberto, a preço de mercado e com recibo ou nota.
+3. **Priorizar lotes de restaurantes fechando.** Um lote resolve várias linhas da planilha com uma visita e um frete, e dá poder de negociação. Os três primeiros contatos estão na seção 4.0.
+4. **Testar antes de pagar** (seção 5) e **registrar toda compra** na aba Compras da planilha, para o CAPEX real fechar sozinho.
 
 ## 2. Prioridades
 
@@ -26,29 +28,39 @@ Arquivos desta pasta:
 | **P1** | Inauguração (01/02) | Melhorias: forno combinado, lava-louças, Mesa Grande, Varanda, Mercearia, iluminação, guarda-sóis, máquina de gelo |
 | **P2** | Depois da estabilização (fev/mar) | Dark kitchen e marmitas congeladas: ultracongelador, seladora, freezers de estoque, etiquetadora, embaladora a vácuo |
 
-**Café externo: P0 ou fase 2?** A frente de licenças ([PR #6](https://github.com/riacrdodoria/comuna/pull/6)) recomenda reabrir com o layout que já era licenciado e levar o café para a frente só na fase 2, para não abrir projeto novo na Vigilância nem mexer no projeto de incêndio. Se essa recomendação for aceita, os itens K01 a K09 da planilha passam para P1, e o P0 do cenário provável cai para cerca de R$ 20 mil a R$ 54 mil. Nesse caso, ainda vale garimpar o balcão e a vitrine do café com calma, sem pressa de 23/12.
+**Café externo: P0 ou fase 2?** A frente de licenças ([PR #6](https://github.com/riacrdodoria/comuna/pull/6)) recomenda reabrir com o layout que já era licenciado e levar o café para a frente só na fase 2, para não abrir projeto novo na Vigilância nem mexer no projeto de incêndio. Se essa recomendação for aceita, os itens K01 a K09 da planilha passam para P1, e o P0 cai de cerca de R$ 99 mil para R$ 87 mil a preço alvo. Nesse caso, ainda vale garimpar o balcão e a vitrine do café com calma, sem pressa de 23/12.
 
 P2 não precisa ser pedido até 23/12. Mas, se aparecer um ultracongelador bom em leilão ou fechamento de restaurante antes disso, vale comprar: é o item mais caro da lista e o que mais varia de preço.
 
 ## 3. Orçamento estimado
 
-Faixas de preço de usado, somadas por área (quantidade × preço unitário). As faixas são estimativas para orientar a negociação; os preços citados da OLX são anúncios de Curitiba e região vistos em 05/12/2026.
+A coluna **preço alvo** da planilha é o valor que consideramos razoável pagar por item usado, com base nos anúncios de Curitiba vistos em 05/12/2026. A faixa de usado (mínimo e máximo) continua na planilha para orientar a negociação.
 
-| Área | Usado (mín.) | Usado (máx.) | Tudo novo (ref.) |
-|---|---:|---:|---:|
-| Cozinha | R$ 47.900 | R$ 128.400 | R$ 235.800 |
-| Buffet | R$ 22.100 | R$ 41.000 | R$ 63.500 |
-| Salão | R$ 13.400 | R$ 38.300 | R$ 69.800 |
-| Área externa (pátio) | R$ 5.200 | R$ 14.800 | R$ 25.000 |
-| Café externo | R$ 9.640 | R$ 50.500 | R$ 92.700 |
-| Mercearia | R$ 1.500 | R$ 4.000 | R$ 7.500 |
-| Iluminação | R$ 1.920 | R$ 7.200 | R$ 12.000 |
-| Dark kitchen e marmitas (P2) | R$ 24.000 | R$ 46.900 | R$ 66.950 |
-| **Total se comprássemos tudo** | **R$ 125.660** | **R$ 331.100** | **R$ 573.250** |
+| Prioridade | Orçado a preço alvo |
+|---|---:|
+| P0 · soft opening (18/01) | R$ 98.900 |
+| P1 · inauguração (01/02) | R$ 42.680 |
+| P2 · dark kitchen e marmitas | R$ 31.700 |
+| **Total** | **R$ 173.280** |
 
-**Cenário provável (cozinha e buffet ficam no ponto):** só P0, contando manutenção de coifa e câmara fria, reposição de 80 cadeiras e 20 mesas, balanças novas, louças, estantes e o café externo completo: **R$ 27 mil a R$ 73 mil** com máquina e moedores de café em comodato (até R$ 96 mil sem comodato). Somando P1, o teto sobe para cerca de R$ 126 mil, então P1 tem que caber no que sobrar depois do inventário.
+| Área | Orçado a preço alvo |
+|---|---:|
+| Cozinha | R$ 60.400 |
+| Buffet | R$ 30.500 |
+| Salão | R$ 22.500 |
+| Área externa (pátio) | R$ 8.900 |
+| Café externo | R$ 15.100 |
+| Mercearia | R$ 2.500 |
+| Iluminação | R$ 2.880 |
+| Dark kitchen e marmitas | R$ 30.500 |
 
-**Como isso conversa com os R$ 100 mil do concept book:** a soma das linhas de cozinha, buffet, mobiliário, louças e iluminação do orçamento preliminar é R$ 83 mil. Cabe no cenário provável, mas não cabe se a cozinha sair com os donos atuais. Essa é a primeira informação a fechar no contrato do ponto.
+**Leitura:** o P0 passa cerca de R$ 16 mil do teto de R$ 83 mil (as linhas de cozinha, buffet, mobiliário, louças e iluminação do orçamento preliminar de R$ 100 mil). Para fechar a conta há três alavancas, nesta ordem:
+
+1. **Lotes:** o lote do Rebouças sozinho cobre cerca de R$ 15 mil da planilha a preço alvo e custa R$ 10.500 pedidos.
+2. **Mobiliário que fica:** se parte das 80 cadeiras e 20 mesas do salão já estiver no ponto, o P0 cai até R$ 15 mil.
+3. **Café externo para a fase 2** (recomendação da frente de licenças): tira R$ 11.500 do P0.
+
+Se nada disso acontecer, o teto precisa subir na modelagem financeira. A aba Resumo da planilha mostra esse saldo contra o teto em tempo real (o teto é uma célula editável).
 
 ### Itens que podem sair de graça (comodato)
 
@@ -56,6 +68,25 @@ Faixas de preço de usado, somadas por área (quantidade × preço unitário). A
 - **Expositores de bebidas:** Ambev, Coca-Cola e marcas de sorvete costumam ceder refrigeradores com a marca deles. Avaliar se a marca no equipamento conflita com a identidade da Comuna.
 
 ## 4. Onde garimpar em Curitiba
+
+### 4.0 Garimpo em andamento (anúncios vistos em 05/12)
+
+Lista completa com 68 anúncios em [`garimpo-olx.csv`](garimpo-olx.csv) e na aba Garimpo OLX da planilha. Os primeiros contatos:
+
+| Prioridade | Anúncio | Preço | Onde | Link |
+|---|---|---:|---|---|
+| 1 | Restaurante vendendo tudo: 22 mesas + 70 cadeiras, 4 bancadas inox, coifa, forno Venâncio, forno Progás e fritadeira | R$ 10.500 | Rebouças | [ver](https://www.olx.com.br/vi/1557498183) |
+| 2 | 15 mesas + 60 cadeiras de madeira escura, visual rústico | R$ 12.750 | Sítio Cercado | [ver](https://www.olx.com.br/vi/1547250756) |
+| 3 | Fabricante de inox no Boqueirão que vende seminovos (linha de buffet completa por R$ 16.900; também fogão, forno, char, geladeira, câmara fria) | sob consulta | Boqueirão | [ver](https://www.olx.com.br/vi/1433222695) |
+| 4 | Balcão buffet térmico quente/frio 2,85 m | R$ 5.000 | Fazenda Rio Grande | [ver](https://www.olx.com.br/vi/1555635107) |
+| 5 | 70 cadeiras Tiffany de ferro com assento estofado (R$ 75 cada, confirmar) | R$ 5.250 | São José dos Pinhais | [ver](https://www.olx.com.br/vi/1551865220) |
+| 6 | Geladeiras 4 portas inox usadas | R$ 2.499 a R$ 2.900 | Portão e CIC | [ver](https://www.olx.com.br/vi/1542864937) · [ver](https://www.olx.com.br/vi/1512003154) |
+| 7 | Balanças Toledo Prix 4 (conferir selo do IPEM) | R$ 2.000 a R$ 3.090 | Alto Boqueirão e Boa Vista | [ver](https://www.olx.com.br/vi/1541042227) · [ver](https://www.olx.com.br/vi/1511283815) |
+| 8 | Fogão industrial 6 bocas a gás | R$ 3.790 | Uberaba | [ver](https://www.olx.com.br/vi/1538590661) |
+| 9 | Forno turbo a gás 5 esteiras | R$ 5.410 | Rebouças | [ver](https://www.olx.com.br/vi/1413268606) |
+| 10 | Lava-louças industrial Netter NT200 ou Hobart Ecomax 500, revisadas, com teste no local (P1) | R$ 12.000 | Água Verde | [ver](https://www.olx.com.br/vi/1557219529) |
+
+Anúncios somem rápido. Antes de visitar, confirmar por mensagem na própria OLX que o item ainda está disponível e pedir foto da plaqueta (marca, modelo, voltagem).
 
 ### 4.1 Marketplaces (busca diária)
 
@@ -101,9 +132,9 @@ Regra geral: **pagar só depois de testar ligado**, de preferência com um técn
 
 | Datas | O que fazer | Responsável |
 |---|---|---|
-| 07–11/12 | Revisar a lista com o Ricardinho e marcar o que existe hoje e em que estado; perguntar aos donos atuais o que fica no ponto; cadastrar na Topo Leilões e criar alertas na OLX e no Facebook; pedir propostas de comodato de café a 3 torrefações | Ricardo + Ricardinho |
+| 07–11/12 | Contatar os 10 primeiros anúncios da seção 4.0 e visitar os lotes do Rebouças e do Sítio Cercado; confirmar com o Ricardinho o que de mobiliário, coifa e câmara fria fica no ponto; cadastrar na Topo Leilões e criar alertas na OLX e no Facebook; pedir propostas de comodato de café a 3 torrefações | Ricardo + Ricardinho |
 | 07–11/12 | Pedir ao arquiteto a planta nova com o café na frente e confirmar pontos de água, esgoto e elétrica do café externo | Ricardo |
-| 14–15/12 | Negociar a compra do lote de equipamentos que sairia com o operador anterior, se houver | Ricardo |
+| 14–15/12 | Fechar os lotes de salão e as peças grandes de cozinha e buffet (fogão, forno, balcões, geladeiras), com retirada a partir da entrega do ponto | Ricardo + Ricardinho |
 | 16 ou 18/12 | Vistoria com teste de cada equipamento; atualizar o status da planilha; fechar a lista "Comprar" | Ricardinho + técnico |
 | 16–20/12 | Visitar ofertas da OLX e lojas; fechar refrigeração e buffet que faltarem; encomendar balcão do café na marcenaria | Ricardinho |
 | 21–23/12 | **Último prazo:** pagar e agendar entrega de todo P0; fechar comodatos de café e bebidas; balanças novas pedidas | Ricardo |
@@ -118,7 +149,8 @@ Regra geral: **pagar só depois de testar ligado**, de preferência com um técn
 
 ## 8. Riscos
 
-- **Cozinha sair com os donos atuais:** o orçamento estoura. Fechar isso no contrato do ponto já na semana de 07/12.
+- **Sucessão com a Oca:** comprar o conjunto de equipamentos e o mobiliário da operação anterior, no mesmo ponto e com o mesmo administrador, reforça a leitura de que a Comuna continua o negócio da Oca (sucessão trabalhista e tributária). Por isso a recomendação é não comprar o lote da Oca e equipar a Comuna com itens de terceiros, com recibo. Validar com o Dr. Alberto, junto do distrato.
+- **Orçamento:** com reposição quase total, o P0 passa do teto. Acompanhar o saldo na aba Resumo a cada compra.
 - **Coifa ou câmara fria com problema:** prazo longo e custo alto, e travam a licença sanitária.
 - **Recesso:** lojas, técnicos e transportadoras param entre 24/12 e 04/01. Tudo P0 precisa estar pago e agendado até 23/12.
 - **Usado sem garantia:** testar sempre ligado e, nos itens caros, pagar a visita de um técnico (bem mais barato que um compressor queimado).
@@ -126,7 +158,7 @@ Regra geral: **pagar só depois de testar ligado**, de preferência com um técn
 
 ## 9. O que falta para fechar esta lista
 
-1. Inventário do que existe hoje e do que fica no ponto (Ricardinho e donos atuais).
+1. Confirmar o que de mobiliário, coifa e câmara fria fica no ponto (Ricardinho). Cozinha e buffet já sabemos que saem.
 2. **Planta nova** com o café externo servindo a praça: ela não está no repositório, só a R02 de 2023. Com ela, ajustamos quantidades de mesas, cadeiras e o balcão do café.
 3. Escolha do sistema de PDV e autoatendimento, para comprar balanças compatíveis.
 4. Teto de CAPEX confirmado na modelagem financeira.
