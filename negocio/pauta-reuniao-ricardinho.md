@@ -106,13 +106,19 @@ Alinhar expectativas antes de levar ao Dr. Alberto:
 
 ## Bloco 8. Saída da Oca sem sucessão
 
-Estratégia a desenhar com o Dr. Alberto. Levantar com o Ricardinho:
+**Já respondido pelo Ricardo (05/12):**
+- A Oca **tem dívida trabalhista**. O risco de sucessão é real, e a estratégia precisa ser fechada com o Dr. Alberto antes da reabertura.
+- O distrato entre Oca e Aldeia será assinado pelas duas partes. A Oca está há menos de 4 anos no ponto e não tem direito ao ponto.
+- A expectativa é que a Oca demita e pague a rescisão completa de todos, inclusive de quem for recontratado.
+- Todos os fornecedores serão rescindidos e recontratados no CNPJ novo.
+- O perfil da Oca no Google e no Instagram não será herdado; provavelmente será encerrado.
 
-1. A Oca tem dívidas trabalhistas, tributárias ou com fornecedores? Processos trabalhistas em andamento?
-2. Como será o distrato da Oca com a Aldeia (data, estado de entrega do ponto, quem paga o quê)?
-3. A Oca vai demitir e pagar a rescisão completa de todos os funcionários antes de 18/12? Quem fica será recontratado pela Comuna como admissão nova, com intervalo?
-4. Fornecedores e contratos (gás, dedetização, sistema, internet) estão no nome da Oca? Todos devem ser encerrados e reabertos no CNPJ novo.
-5. O perfil da Oca no Google e no Instagram: de quem é? Será encerrado ou renomeado?
+**Ainda levantar com o Ricardinho:**
+1. Tamanho da dívida trabalhista e se há processos em andamento (quantos, de quem, valores). Algum desses ex-funcionários seria recontratado?
+2. A Oca tem também dívidas tributárias ou com fornecedores?
+3. Qual o vínculo dele com a Oca e se ele aparece como responsável em algum processo.
+4. Quando as rescisões serão pagas e homologadas, e qual intervalo antes da readmissão pela Comuna (definir com o Dr. Alberto).
+5. Quem encerra os perfis digitais da Oca e quando, para não coincidir com o lançamento da Comuna.
 
 ## Bloco 9. O futuro, na visão dele
 

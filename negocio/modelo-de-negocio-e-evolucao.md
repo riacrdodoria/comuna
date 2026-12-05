@@ -31,7 +31,7 @@ O restaurante anterior operava como **Oca Cozinha e Café**, no mesmo endereço.
 1. **Manter o que o cliente elogiava:** o buffet, o padrão da comida e, se possível, a chef. Vale confirmar se ela segue no time.
 2. **Treinamento de atendimento é obrigatório na reabertura**, não um extra. Padrão de recepção, regra clara de mesas reservadas, quem resolve reclamação.
 3. **Eventos só depois de a operação estar madura.** O fiasco de Dia dos Namorados mostra o risco de vender um evento que a operação não aguenta. Isso reforça deixar eventos para a camada 3, começando pelos coffee breaks e reuniões da Aldeia (previsíveis e pequenos) antes de datas comemorativas abertas ao público.
-4. **A troca de nome é uma chance de recomeçar a reputação**, mas o perfil antigo continua visível. Decidir com a frente de marca se o perfil da Oca será renomeado para Comuna (mantém histórico e endereço) ou encerrado e criado um novo.
+4. **A troca de nome é um recomeço de reputação.** Decidido (05/12): os perfis da Oca no Google e no Instagram não serão herdados e provavelmente serão encerrados. A Comuna cria perfis novos, o que também ajuda a separar os negócios (ponto importante porque a Oca tem dívida trabalhista).
 5. **Preço:** como já há percepção de preço no limite, o reposicionamento da marca não deve vir junto de aumento de preço no primeiro trimestre.
 
 ---
