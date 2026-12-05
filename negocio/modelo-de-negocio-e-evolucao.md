@@ -19,6 +19,23 @@ Essa decisão (já tomada pelos sócios) é a mais acertada para janeiro, por qu
 
 ---
 
+## 1a. O que a Oca deixou: leitura das avaliações no Google
+
+O restaurante anterior operava como **Oca Cozinha e Café**, no mesmo endereço. Consulta ao perfil no Google Maps em 05/12/2026:
+
+- **Nota 4,2 com 116 avaliações.** Preço por pessoa informado pelos clientes: R$ 20 a 40. Abria às 7h30 em dias úteis. O perfil indica refeição no local, retirada e entrega, ou seja, já havia algum volume de para viagem ou delivery (perguntar ao Ricardinho quanto).
+- **O que funcionava:** a comida e o buffet por quilo ("excelente buffet por quilo no Centro Cívico", "comida deliciosa a preço de dia a dia"), a chef (citada pelo nome em avaliações positivas), o ambiente e a vista em dia de sol. Destaques do cardápio no perfil: cappuccino, bolo de pistache, banoffee.
+- **O que derrubou a nota:** quase todas as avaliações negativas recentes vêm de **um único evento de Dia dos Namorados** (fila de até 2 horas, pratos que não chegavam, reserva não cumprida) e de **atendimento destreinado** no dia a dia. Uma avaliação também cita preço "no limite".
+
+**O que isso muda no plano:**
+1. **Manter o que o cliente elogiava:** o buffet, o padrão da comida e, se possível, a chef. Vale confirmar se ela segue no time.
+2. **Treinamento de atendimento é obrigatório na reabertura**, não um extra. Padrão de recepção, regra clara de mesas reservadas, quem resolve reclamação.
+3. **Eventos só depois de a operação estar madura.** O fiasco de Dia dos Namorados mostra o risco de vender um evento que a operação não aguenta. Isso reforça deixar eventos para a camada 3, começando pelos coffee breaks e reuniões da Aldeia (previsíveis e pequenos) antes de datas comemorativas abertas ao público.
+4. **A troca de nome é uma chance de recomeçar a reputação**, mas o perfil antigo continua visível. Decidir com a frente de marca se o perfil da Oca será renomeado para Comuna (mantém histórico e endereço) ou encerrado e criado um novo.
+5. **Preço:** como já há percepção de preço no limite, o reposicionamento da marca não deve vir junto de aumento de preço no primeiro trimestre.
+
+---
+
 ## 2. Fase 1: reabertura (janeiro a março de 2027)
 
 ### O que a Comuna vende na fase 1
@@ -180,7 +197,7 @@ As datas são indicativas. Cada camada só começa quando o gatilho dela for ati
 
 ## 6. Pontos que dependem das outras frentes
 
-- **Estrutura societária:** o papel do Ricardinho (sócio operador com pró-labore e metas?) e como as camadas novas entram na sociedade. Se a dark kitchen ou os congelados forem tocados por um sócio específico, vale prever isso no acordo.
+- **Estrutura societária:** a ideia atual é o Ricardinho abrir o CNPJ operador, com a Aldeia como investidora por mútuo conversível e prestadora de apoio administrativo, e com troca de operador fácil no futuro. Para o modelo de negócio, isso pede que os ativos que dão valor ao negócio fiquem com a Aldeia ou sejam licenciados por ela ao operador: a **marca Comuna** (e as marcas virtuais da dark kitchen) registradas no INPI, o contrato do ponto, os perfis digitais (Google, Instagram, iFood) e, se possível, as fichas técnicas. Assim, uma troca de operador não leva junto a marca nem a clientela. A estruturação jurídica fica com o escritório.
 - **CNPJ e CNAE:** abrir já com as atividades de restaurante, lanchonete/café, fornecimento de refeições para consumo domiciliar (marmitas e delivery) e eventos/bufê, para não precisar alterar depois. Validar com o contador.
 - **Sistemas:** o sistema escolhido precisa atender as camadas futuras: balança, autoatendimento por totem, integração com iFood, venda por encomenda, estoque com ficha técnica.
 - **Plano financeiro:** modelar a fase 1 com os números reais do restaurante anterior e as camadas como cenários separados, cada uma com investimento e margem próprios.
