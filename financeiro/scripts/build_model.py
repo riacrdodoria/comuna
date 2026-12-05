@@ -82,9 +82,9 @@ r += 2
 hdr_row(P, r, ["Cenário", "Fator de volume", "Ajuste de CMV (p.p.)", "Leitura"]); r += 1
 scen_first = r
 for name, v, a, txt in [
-    ("Pessimista", 0.80, 0.02, "20% menos clientes e CMV 2 p.p. pior (desperdício, preço de insumo)"),
-    ("Base", 1.00, 0.00, "Premissas como estão abaixo"),
-    ("Otimista", 1.15, -0.01, "15% mais clientes e CMV 1 p.p. melhor (escala de compras)"),
+    ("Pessimista", 0.72, 0.02, "Volume da Oca hoje (jun–nov/26: ~93 almoços/dia) e CMV 2 p.p. pior"),
+    ("Base", 1.00, 0.00, "Volta ao nível de 2025 (~130 almoços/dia, R$ 109 mil/mês na Oca)"),
+    ("Otimista", 1.25, -0.01, "Perto do pico da Oca (mar/25: R$ 150 mil, ~200 cupons/dia) e CMV 1 p.p. melhor"),
 ]:
     P.cell(r, 1, name).font = BLACK
     c = P.cell(r, 2, v); c.font = BLUE; c.number_format = "0.00x"
@@ -106,54 +106,60 @@ sec("Capacidade")
 inp("lugares", "Lugares totais", 220, NUM, "Planta R02: ~220 lugares (152 internos + pátio e área externa).")
 
 sec("Fase 1 · Buffet de almoço (por quilo)")
-inp("ref_dia", "Refeições por dia útil na maturidade", 250, NUM, "ESTIMATIVA. Substituir pela média histórica da operação anterior (Ricardinho).", True)
-inp("preco_kg", "Preço do quilo (R$/kg)", 89.90, BRL2, "ESTIMATIVA de mercado para buffet de padrão médio no Centro Cívico em 2026. Validar com tabela atual do restaurante.", True)
-inp("peso", "Peso médio do prato (kg)", 0.48, "0.000", "Referência de mercado 0,45–0,55 kg. Validar com relatório da balança.", True)
-inp("beb_attach", "% de refeições com bebida", 0.40, PCT, "Estimativa.")
-inp("beb_preco", "Preço médio da bebida (R$)", 8.00, BRL2, "Estimativa.")
-inp("cmv_buffet", "CMV do buffet (% da receita)", 0.34, PCT, "Meta de mercado 30–35%. Validar com histórico.", True)
+inp("ref_dia", "Almoços por dia útil na maturidade", 130, NUM, "Oca (Cloudfy): ~93 almoços/dia em jun–nov/26 (81% de ~115 cupons/dia); ~125/dia em 2025. Base = voltar ao nível de 2025.", True)
+inp("preco_kg", "Preço médio do buffet (R$/kg)", 86.48, BRL2, "Oca, média ago–nov/26 (Cloudfy). Buffet livre a R$ 46,90 entra na média via peso equivalente.", False)
+inp("peso", "Peso médio equivalente por almoço (kg)", 0.40, "0.000", "Calibrado para o tíquete do almoço da Oca (~R$ 38 com bebida). Cloudfy sugere ~330 g por cupom no kg, mais o buffet livre. Confirmar na balança.", True)
+inp("beb_attach", "% de almoços com bebida", 0.40, PCT, "Estimativa. Bebidas frias = 7,5% do faturamento da Oca.")
+inp("beb_preco", "Preço médio da bebida (R$)", 6.50, BRL2, "Oca: lata R$ 6, água R$ 4,50, suco R$ 8.")
+inp("cmv_buffet", "CMV do buffet (% da receita)", 0.32, PCT, "Compras lançadas na Oca = 26% do faturamento em 2025 (piso, nem tudo entra no sistema). Meta 30–33%.", True)
 inp("cmv_beb", "CMV de bebidas (% da receita)", 0.40, PCT, "Estimativa.")
 
 sec("Fase 1 · Café (manhã e tarde)")
-inp("cafe_dia", "Tíquetes de café por dia útil na maturidade", 120, NUM, "ESTIMATIVA. Café mais à frente, servindo a praça (planta nova), deve elevar o fluxo.", True)
-inp("cafe_ticket", "Tíquete médio do café (R$)", 16.00, BRL2, "Estimativa (café + salgado/doce).")
+inp("cafe_dia", "Tíquetes de café por dia útil na maturidade", 50, NUM, "Oca hoje: ~20/dia (manhã + tarde, ~R$ 9,7 mil/mês). Meta com o café na praça: 50/dia.", True)
+inp("cafe_ticket", "Tíquete médio do café (R$)", 17.00, BRL2, "Oca: ~R$ 17 de manhã.")
 inp("cmv_cafe", "CMV do café (% da receita)", 0.30, PCT, "Estimativa.")
 
 sec("Fase 3 · Locação para eventos (noite e fim de semana)")
-inp("ev_receita", "Receita mensal de eventos na maturidade", 15000, BRL, "Estimativa (locação + consumo). Hoje a operação não abre à noite nem no fim de semana.")
+inp("ev_receita", "Receita mensal de eventos na maturidade", 10000, BRL, "Estimativa (locação + consumo). Hoje a operação não abre à noite nem no fim de semana.")
 inp("ev_inicio", "Mês de início (1 = jan/27)", 7, NUM, "Julho/27, no mesmo cronograma da dark kitchen. 99 desliga.")
 inp("cmv_ev", "CMV de eventos (% da receita)", 0.35, PCT, "Estimativa.")
 
 sec("Fase 2 · Marmitas (congeladas, fit e do dia)")
 inp("mar_inicio", "Mês de início (1 = jan/27)", 4, NUM, "Abril/27. Mude para 99 para desligar a fase.")
-inp("mar_un_dia", "Unidades por dia na maturidade", 60, NUM, "Estimativa (balcão + Aldeia + delivery).")
+inp("mar_un_dia", "Unidades por dia na maturidade", 30, NUM, "Oca já vende ~120/mês (~6/dia) a R$ 27,88 sem esforço. Meta: 30/dia com congeladas e fit.")
 inp("mar_dias", "Dias de venda por mês", 26, NUM, "Segunda a sábado.")
-inp("mar_preco", "Preço médio por marmita (R$)", 32.00, BRL2, "Estimativa (mix congelada, fit e do dia).")
+inp("mar_preco", "Preço médio por marmita (R$)", 30.00, BRL2, "Estimativa (mix congelada, fit e do dia).")
 inp("cmv_mar", "CMV das marmitas (% da receita)", 0.36, PCT, "Estimativa.")
 inp("mar_emb", "Embalagem por unidade (R$)", 2.50, BRL2, "Pote + tampa + etiqueta.")
 inp("mar_app", "% vendida por aplicativo", 0.40, PCT, "O restante sai no balcão, WhatsApp e Aldeia.")
-inp("mar_staff", "Pessoas adicionais na equipe", 2, NUM, "Produção e embalagem.")
-inp("mar_capex", "Investimento adicional (R$)", 25000, BRL, "Ultracongelador, seladora, embalagens iniciais.")
+inp("mar_staff", "Pessoas adicionais na equipe", 1, NUM, "Produção e embalagem.")
+inp("mar_capex", "Investimento adicional (R$)", 20000, BRL, "Ultracongelador, seladora, embalagens iniciais.")
 
 sec("Fase 3 · Dark kitchen (delivery)")
 inp("dk_inicio", "Mês de início (1 = jan/27)", 7, NUM, "Julho/27. Mude para 99 para desligar a fase.")
-inp("dk_ped_dia", "Pedidos por dia na maturidade", 50, NUM, "Estimativa para 1 a 2 marcas virtuais.")
+inp("dk_ped_dia", "Pedidos por dia na maturidade", 30, NUM, "Estimativa para 1 a 2 marcas virtuais.")
 inp("dk_dias", "Dias de operação por mês", 30, NUM, "Delivery roda todos os dias, inclusive à noite.")
 inp("dk_ticket", "Tíquete médio do pedido (R$)", 48.00, BRL2, "Estimativa.")
 inp("cmv_dk", "CMV da dark kitchen (% da receita)", 0.32, PCT, "Estimativa.")
 inp("dk_emb", "Embalagem por pedido (R$)", 3.00, BRL2, "Estimativa.")
 inp("dk_app", "% vendida por aplicativo", 0.85, PCT, "Restante por canal próprio.")
-inp("dk_staff", "Pessoas adicionais na equipe", 3, NUM, "Turno noturno e fins de semana.")
+inp("dk_staff", "Pessoas adicionais na equipe", 2, NUM, "Turno noturno e fins de semana.")
 inp("dk_capex", "Investimento adicional (R$)", 20000, BRL, "Reaproveita a cozinha do almoço. Equipamentos extras, marca virtual e fotos. Lista de compras: faixa usada R$ 24–47 mil para dark kitchen + marmitas juntas.")
 inp("ramp_novo", "Meses até a maturidade das fases 2 e 3", 4, NUM, "Crescimento linear até 100%.")
 
-sec("Deduções sobre a receita")
-P.cell(r, 1, "Regime tributário do CNPJ operador").font = BOLD
-c = P.cell(r, 2, "Simples"); c.font = BLUE; c.fill = YFILL
-dv2 = DataValidation(type="list", formula1='"Simples,Lucro Presumido"', allow_blank=False)
+sec("Forma de entrada da Aldeia e regime tributário")
+P.cell(r, 1, "Forma de entrada da Aldeia no CNPJ operador").font = BOLD
+c = P.cell(r, 2, "Investidor-anjo"); c.font = BLUE; c.fill = YFILL
+dv2 = DataValidation(type="list", formula1='"Investidor-anjo,Sócia com quotas,Mútuo sem participação"', allow_blank=False)
 P.add_data_validation(dv2); dv2.add(c)
-P.cell(r, 4, "Atenção: se a Aldeia (PJ) virar sócia, convertendo o mútuo em quotas, o operador não pode ficar no Simples (LC 123/2006, art. 3º, § 4º). Aí use Lucro Presumido.").font = Font(name=F, size=9, color="555555")
+P.cell(r, 4, "Investidor-anjo (LC 155/2016): aporta sem ser sócia, mantém o Simples, recebe até 50% dos lucros, resgate do aporte só após 2 anos. Sócia com quotas: Aldeia PJ (ou Ricardo PF, por ter mais de 10% da Aldeia, que fatura R$ 4,5 mi) tira o operador do Simples. Mútuo sem participação: mantém o Simples, mas a Aldeia não recebe lucros, só devolução do mútuo.").font = Font(name=F, size=9, color="555555")
+A["forma"] = f"Premissas!$B${r}"; r += 1
+P.cell(r, 1, "Regime tributário resultante").font = BOLD
+c = P.cell(r, 2, f'=IF({A["forma"]}="Sócia com quotas","Lucro Presumido","Simples")')
 A["regime"] = f"Premissas!$B${r}"; r += 1
+inp("anjo_carencia", "Investidor-anjo: meses até poder resgatar o aporte", 24, NUM, "LC 123, art. 61-A: resgate só depois de no mínimo 2 anos. Até lá, a Aldeia recebe a sua parte dos lucros.")
+
+sec("Deduções sobre a receita")
 inp("imp_simples", "Alíquota efetiva no Simples Nacional", 0.10, PCT, "ESTIMATIVA. Na faixa de R$ 3,6–4,8 mi/ano a efetiva tende a ser maior. Confirmar com contador.", True)
 inp("imp_presumido", "Alíquota efetiva no Lucro Presumido (sobre receita)", 0.10, PCT, "ESTIMATIVA: PIS/COFINS 3,65% + IRPJ/CSLL ~2,3% + ICMS de restaurante no PR ~3,5% + adicional de IR. Confirmar com contador.", True)
 P.cell(r, 1, "Alíquota efetiva usada no modelo").font = BOLD
@@ -180,7 +186,10 @@ inp("mutuo_juros", "Correção do mútuo ao mês", 0.0, PCT, "0% = repaga só o 
 inp("repag_pct", "% do caixa excedente destinado a repagar o mútuo", 0.70, PCT, "Proposta do Ricardinho: repagar conforme o caixa for sendo gerado. O resto fica de reserva.", True)
 inp("caixa_reserva", "Caixa de reserva antes de distribuir lucro (R$)", 80000, BRL, "Distribuição só depois de quitar o mútuo e manter essa reserva.")
 inp("dist_pct", "% do caixa acima da reserva distribuído por mês", 1.0, PCT, "")
-inp("part_aldeia_soc", "Participação societária da Aldeia nos lucros", 0.50, PCT, "Meio a meio Aldeia e Ricardinho.", True)
+inp("part_aldeia_soc", "Participação da Aldeia nos lucros", 0.50, PCT, "Meio a meio Aldeia e Ricardinho. No investidor-anjo, o teto legal é 50%.", True)
+P.cell(r, 1, "Participação da Aldeia nos lucros, efetiva").font = BOLD
+c = P.cell(r, 2, f'=IF({A["forma"]}="Mútuo sem participação",0,{A["part_aldeia_soc"]})'); c.number_format = PCT
+A["part_ef"] = f"Premissas!$B${r}"; r += 1
 inp("part_resultado", "Participação da Aldeia no resultado (apoio administrativo)", 0.10, PCT, "Remuneração do serviço de apoio administrativo, em % do lucro mensal positivo, paga antes da divisão entre sócios. % a definir.", True)
 
 sec("Custos fixos mensais")
@@ -188,17 +197,17 @@ fixed_keys = []
 for k, lab, v, note, ka in [
     ("aluguel", "Cessão onerosa do espaço: repasse do aluguel (Aldeia)", 15000, "Repasse do aluguel que a Aldeia paga (R$ 15 mil, informado pelo Ricardo em 05/12). Dr. Alberto tenta renegociar com o proprietário.", True),
     ("cond", "Cessão: repasse de IPTU, condomínio e encargos do contrato", 9500, "Total da cessão R$ 24–25 mil/mês segundo o Ricardo; R$ 9,5 mil é a diferença estimada. Confirmar composição.", True),
-    ("energia", "Energia elétrica", 7000, "Estimativa. Pedir 3 últimas contas.", True),
-    ("gas", "Gás", 3500, "Estimativa. Pedir 3 últimas contas.", False),
+    ("energia", "Energia elétrica", 4500, "Estimativa. Pedir 3 últimas contas.", True),
+    ("gas", "Gás (GLP a granel)", 1500, "Oca: ~R$ 1 mil/mês em GLP nas compras (Cloudfy).", False),
     ("agua", "Água e esgoto", 1500, "Estimativa.", False),
     ("internet", "Internet e telefone", 400, "Estimativa.", False),
-    ("sistemas", "Sistemas (PDV, totens de autoatendimento, estoque, financeiro)", 1800, "Estimativa de mensalidades. Ver frente de sistemas.", False),
-    ("contab", "Contabilidade e folha", 2500, "Estimativa.", False),
-    ("mkt", "Marketing e redes sociais", 3000, "Estimativa.", False),
-    ("manut", "Manutenção, dedetização e reparos", 2000, "Estimativa.", False),
-    ("limpeza", "Limpeza, descartáveis e uniformes", 2500, "Estimativa.", False),
+    ("sistemas", "Sistemas (PDV, totens de autoatendimento, estoque, financeiro)", 900, "Frente de sistemas: R$ 400–900/mês.", False),
+    ("contab", "Contabilidade e folha", 1800, "Estimativa.", False),
+    ("mkt", "Marketing e redes sociais", 2000, "Estimativa.", False),
+    ("manut", "Manutenção, dedetização e reparos", 1200, "Estimativa.", False),
+    ("limpeza", "Limpeza, descartáveis e uniformes", 1500, "Estimativa.", False),
     ("seguros", "Seguros", 500, "Estimativa.", False),
-    ("outros", "Outros e imprevistos", 2000, "Estimativa.", False),
+    ("outros", "Outros e imprevistos", 1000, "Estimativa.", False),
 ]:
     inp(k, lab, v, BRL, note, ka)
     fixed_keys.append((k, lab))
@@ -215,20 +224,17 @@ inp("deprec_meses", "Vida útil para depreciação (meses)", 60, NUM, "5 anos.")
 # =====================================================================
 E = wb.create_sheet("Equipe")
 setw(E, {"A": 38, "B": 10, "C": 16, "D": 16, "E": 16, "F": 50})
-E["A1"] = "Equipe da fase 1 (café + buffet de almoço)"; E["A1"].font = TITLE
-E["A2"] = "Azul = editável. Salários estimados para Curitiba em 2026; substituir pela folha real da operação anterior."
+E["A1"] = "Equipe enxuta da fase 1 (café + buffet de almoço, ~R$ 100–130 mil/mês)"; E["A1"].font = TITLE
+E["A2"] = "Azul = editável. Dimensionada para o volume real da Oca; gestão, compras e estoque ficam com o Ricardinho. Substituir pela folha real da Oca."
 E["A2"].font = Font(name=F, italic=True)
 hdr_row(E, 4, ["Função", "Pessoas", "Salário (R$)", "Custo total/pessoa (R$)", "Custo mensal (R$)", "Observação"])
 team = [
-    ("Chef de cozinha", 1, 6000, "Contratar ainda em dezembro."),
-    ("Cozinheiro(a)", 3, 3000, ""),
-    ("Auxiliar de cozinha", 4, 2300, "Foco do recrutamento com imigrantes venezuelanos."),
-    ("Copa / lava-louças", 2, 2200, ""),
-    ("Atendimento e reposição do buffet", 3, 2200, ""),
-    ("Caixa", 1, 2400, "Totens de autoatendimento reduzem a necessidade."),
-    ("Barista", 2, 2500, "Café na praça, manhã e tarde."),
-    ("Limpeza", 1, 2200, ""),
-    ("Compras e estoque", 1, 2800, "Pode ser acumulado pelo sócio operador."),
+    ("Cozinheiro(a) líder / chef", 1, 4500, "Ver se a cozinheira atual da Oca vem."),
+    ("Cozinheiro(a)", 2, 2800, ""),
+    ("Auxiliar de cozinha", 2, 2300, "Foco do recrutamento com imigrantes venezuelanos."),
+    ("Copa, lava-louças e limpeza", 2, 2200, ""),
+    ("Atendimento, reposição do buffet e caixa", 2, 2300, "Totens de autoatendimento no lugar de um caixa fixo."),
+    ("Barista (café na praça)", 1, 2500, "Cobre manhã; à tarde reveza com atendimento."),
 ]
 er = 5
 for fn, n, sal, obs in team:
@@ -390,14 +396,14 @@ sect("Calendário e volume")
 row("mes", "Mês do modelo", "nº", values=list(range(NC)), fmt="0", totals=False)
 for cl in cols:
     D[f"{cl}{R['mes']}"].font = BLACK
-dias = [0, 10, 20, 22, 21, 20, 21, 22, 21, 22, 21, 20, 22,
+dias = [0, 10, 18, 22, 21, 20, 21, 22, 21, 22, 21, 20, 22,
         20, 20, 22, 20, 21, 21, 22, 22, 21, 20, 20, 21]
 row("dias", "Dias úteis de operação (seg–sex)", "dias", values=dias, fmt="0")
 D.cell(R["dias"], 1).comment = Comment("Jan/27 = 10 dias (soft opening em 18/01). Descontados feriados nacionais e de Curitiba aproximados.", "Claude")
-ramp = [0, 0.55, 0.70, 0.85, 0.95] + [1.0] * 20
-row("ramp", "Ramp-up da fase 1 (% da maturidade)", "%", values=ramp, fmt=PCT, totals=False)
-saz = [0] + [0.85, 1, 1, 1, 1, 1, 0.9, 1, 1, 1, 1, 0.85] * 2
-row("saz", "Sazonalidade (férias em jan, jul e dez)", "%", values=saz, fmt=PCT, totals=False)
+ramp = [0, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95] + [1.0] * 18
+row("ramp", "Ramp-up da fase 1 (jan = volume da Oca hoje)", "%", values=ramp, fmt=PCT, totals=False)
+saz = [0] + [0.90, 1.05, 1.20, 0.95, 1.00, 0.95, 1.05, 1.00, 0.95, 1.00, 0.90, 0.70] * 2
+row("saz", "Sazonalidade (padrão da Oca em 2025: março forte, dezembro fraco)", "%", values=saz, fmt=PCT, totals=False)
 row("fator", "Fator de volume da fase 1", "x", lambda c, i: f"={ref('ramp',c)}*{ref('saz',c)}*{A['V']}", fmt="0.00", totals=False, start_col=1)
 row("f_ev", "Eventos ativos (0–1)", "x", lambda c, i: f"=IF({ref('mes',c)}>={A['ev_inicio']},MIN(1,({ref('mes',c)}-{A['ev_inicio']}+1)/{A['ramp_novo']}),0)*{A['V']}", fmt="0.00", totals=False, start_col=1)
 row("f_mar", "Marmitas ativas (0–1)", "x", lambda c, i: f"=IF({ref('mes',c)}>={A['mar_inicio']},MIN(1,({ref('mes',c)}-{A['mar_inicio']}+1)/{A['ramp_novo']}),0)*{A['V']}", fmt="0.00", totals=False, start_col=1)
@@ -541,17 +547,17 @@ s0 = is0
 r_ini = fr; r_fim = fr + 5; r_div = fr + 6
 frow("ini", "Saldo de caixa no início do mês", lambda c, i: "=0" if s0(i) else f"={prev(c)}{r_fim}")
 frow("aporte", "Aporte da Aldeia (mútuo)", lambda c, i: f"=MAX(0,{A['caixa_min']}-({c}{r_ini}+{c}{Q['fluxo']}))")
-frow("repag", "Repagamento do mútuo à Aldeia", lambda c, i: "=0" if s0(i) else
-     f"=-MIN({prev(c)}{r_div}*(1+{A['mutuo_juros']}),MAX(0,{c}{r_ini}+{c}{Q['fluxo']}-{A['caixa_min']})*{A['repag_pct']})")
+frow("repag", "Devolução do aporte à Aldeia", lambda c, i: "=0" if s0(i) else
+     f"=-IF(AND({A['forma']}=\"Investidor-anjo\",DRE!{c}{R['mes']}<={A['anjo_carencia']}),0,MIN({prev(c)}{r_div}*(1+{A['mutuo_juros']}),MAX(0,{c}{r_ini}+{c}{Q['fluxo']}-{A['caixa_min']})*{A['repag_pct']}))")
 frow("juros", "Correção do mútuo no mês (não sai do caixa)", lambda c, i: "=0" if s0(i) else f"={prev(c)}{r_div}*{A['mutuo_juros']}")
 frow("dist", "Distribuição de lucros aos sócios", lambda c, i: "=0" if s0(i) else
-     f"=-IF({prev(c)}{r_div}+{c}{Q['juros']}+{c}{Q['repag']}<=0.5,MAX(0,{c}{r_ini}+{c}{Q['fluxo']}+{c}{Q['repag']}-{A['caixa_reserva']})*{A['dist_pct']},0)")
+     f"=-IF(OR({prev(c)}{r_div}+{c}{Q['juros']}+{c}{Q['repag']}<=0.5,AND({A['forma']}=\"Investidor-anjo\",DRE!{c}{R['mes']}<={A['anjo_carencia']})),MAX(0,{c}{r_ini}+{c}{Q['fluxo']}+{c}{Q['repag']}-{A['caixa_reserva']})*{A['dist_pct']},0)")
 frow("fim", "Saldo de caixa no fim do mês", lambda c, i: f"={c}{r_ini}+{c}{Q['fluxo']}+{c}{Q['aporte']}+{c}{Q['repag']}+{c}{Q['dist']}", bold=True, totals=False)
-frow("divida", "Saldo devedor do mútuo com a Aldeia", lambda c, i: f"={c}{Q['aporte']}" if s0(i) else
+frow("divida", "Saldo do aporte a devolver à Aldeia", lambda c, i: f"={c}{Q['aporte']}" if s0(i) else
      f"={prev(c)}{r_div}+{c}{Q['juros']}+{c}{Q['aporte']}+{c}{Q['repag']}", bold=True, totals=False)
 assert Q["fim"] == r_fim and Q["divida"] == r_div
-frow("dist_aldeia", "Distribuição para a Aldeia (participação societária)", lambda c, i: f"=-{c}{Q['dist']}*{A['part_aldeia_soc']}")
-frow("dist_ric", "Distribuição para o Ricardinho", lambda c, i: f"=-{c}{Q['dist']}*(1-{A['part_aldeia_soc']})")
+frow("dist_aldeia", "Distribuição para a Aldeia (participação societária)", lambda c, i: f"=-{c}{Q['dist']}*{A['part_ef']}")
+frow("dist_ric", "Distribuição para o Ricardinho", lambda c, i: f"=-{c}{Q['dist']}*(1-{A['part_ef']})")
 frow("quitflag", "Mês de quitação do mútuo (auxiliar)", lambda c, i: '=""' if s0(i) else
      f'=IF(AND({c}{r_div}<=0.5,{prev(c)}{r_div}>0.5),DRE!{c}{R["mes"]},"")', fmt="0", totals=False)
 fr += 1
@@ -602,7 +608,7 @@ def brow(label, formula, fmt=BRL, bold=False, note=""):
         B.cell(br, 3, note).font = Font(name=F, size=9, color="555555")
     br += 1
     return f"B{br-1}"
-dias_med = brow("Dias úteis num mês típico", 21, "0")
+dias_med = brow("Dias úteis num mês típico", 20, "0")
 B[dias_med].font = BLUE
 ded = brow("Deduções (imposto + meios de pagamento)", f"={A['imposto']}+{A['taxa_cartao']}", PCT)
 tk = brow("Receita por refeição (comida + bebida)", f"={A['preco_kg']}*{A['peso']}+{A['beb_attach']}*{A['beb_preco']}", BRL2)
@@ -623,7 +629,8 @@ A["marg_seg"] = f"Equilibrio!{marg_seg}"
 br += 1
 B.cell(br, 1, "Sensibilidade: lucro mensal (EBITDA) da fase 1 por refeições/dia × preço do quilo").font = BOLD; br += 1
 prices = [79.90, 84.90, 89.90, 94.90, 99.90]
-vols = [150, 180, 200, 220, 250, 280, 320]
+vols = [93, 110, 125, 140, 160, 180, 200]
+vol_lab = {93: "Oca hoje (jun–nov/26)", 125: "Oca em 2025", 200: "Perto do pico (mar/25)"}
 B.cell(br, 1, "Refeições/dia ↓   Preço do quilo →").font = Font(name=F, italic=True)
 for j, p in enumerate(prices):
     c = B.cell(br, 2 + j, p); c.font = BLUE; c.number_format = BRL2
@@ -637,8 +644,26 @@ for v in vols:
         f = (f"=$A{br}*{dias_med}*({pc}*{A['peso']}*(1-{ded}-{A['cmv_buffet']})+{A['beb_attach']}*{A['beb_preco']}*(1-{ded}-{A['cmv_beb']}))"
              f"+{mc_cafe}+{mc_ev}-{fixos_tot}")
         c = B.cell(br, 2 + j, f); c.number_format = BRL
+    if v in vol_lab:
+        B.cell(br, 2 + len(prices), vol_lab[v]).font = Font(name=F, size=9, italic=True, color="555555")
     br += 1
-# reorganizar coluna C: a nota da coluna C some sob a tabela; ok
+B.column_dimensions["G"].width = 26
+br += 1
+B.cell(br, 1, "O que precisa ser verdade: almoços por dia para empatar, por custo da cessão (linhas) × folha mensal (colunas)").font = BOLD; br += 1
+B.cell(br, 1, "Cessão total/mês ↓   Folha CLT/mês →").font = Font(name=F, italic=True)
+folhas = [30000, 35000, 40000, 45000, 50000]
+for j, fv in enumerate(folhas):
+    c = B.cell(br, 2 + j, fv); c.font = BLUE; c.number_format = BRL
+s2_hdr = br; br += 1
+for cv in [10000, 15000, 20000, 24500, 30000]:
+    c = B.cell(br, 1, cv); c.font = BLUE; c.number_format = BRL; c.alignment = Alignment(horizontal="right")
+    for j in range(len(folhas)):
+        fc = f"{L(2+j)}${s2_hdr}"
+        f = (f"=MAX(0,({fixos_tot}-{A['aluguel']}-{A['cond']}-{A['folha_f1']}+$A{br}+{fc}-{mc_cafe}-{mc_ev})/({mc_ref}*{dias_med}))")
+        c = B.cell(br, 2 + j, f); c.number_format = NUM
+    br += 1
+B.cell(br, 1, "Compare com ~93 almoços/dia da Oca hoje e ~125 em 2025. Cessão atual: R$ 24,5 mil; folha atual do modelo na aba Equipe.").font = Font(name=F, size=9, italic=True)
+br += 1
 
 # =====================================================================
 # CENÁRIOS (mês maduro, 3 cenários × 3 configurações)
@@ -707,7 +732,7 @@ S.cell(sr + 1, 1, "Payback simples: investimento ÷ EBITDA do mês maduro. Não 
 RS = wb.create_sheet("Resumo", 0)
 setw(RS, {"A": 56, "B": 20, "C": 64})
 RS["A1"] = "Comuna | Cozinha Urbana — Resumo do plano financeiro"; RS["A1"].font = TITLE
-RS["A2"] = f'="Cenário ativo: "&{A["cen"]}&"  ·  Regime: "&{A["regime"]}&"  ·  Versão 0.2, 05/12/2026, premissas estimadas (sem dados históricos ainda)"'
+RS["A2"] = f'="Cenário: "&{A["cen"]}&"  ·  Aldeia como: "&{A["forma"]}&"  ·  Regime: "&{A["regime"]}&"  ·  Versão 0.3, 05/12/2026, calibrada com os dados da Oca no Cloudfy"'
 RS["A2"].font = Font(name=F, italic=True)
 rr = 4
 def rrow(label, formula, fmt=BRL, bold=False, note=""):
@@ -726,10 +751,10 @@ rrow("Capital de giro além do investimento", f"={A['giro']}")
 rrow("Mês de maior aperto de caixa", f"={A['mes_vale']}", "@")
 rrow("Payback do caixa acumulado", f"={A['payback']}", "@")
 rr += 1
-section(RS, rr, "Estrutura societária (Aldeia aporta por mútuo; CNPJ operador do Ricardinho)", 3); rr += 1
-rrow("Aporte total da Aldeia (mútuo conversível)", f"={A['aporte_tot']}", bold=True, note="Aportado conforme o caixa precisa, mantendo o caixa mínimo.")
-rrow("Mês de quitação do mútuo", f"={A['quit']}", "@")
-rrow("Saldo devedor do mútuo em dez/28", f"={A['divida_fim']}")
+section(RS, rr, "Estrutura societária (CNPJ operador do Ricardinho; Aldeia aporta)", 3); rr += 1
+rrow("Aporte total da Aldeia", f"={A['aporte_tot']}", bold=True, note="Aportado conforme o caixa precisa, mantendo o caixa mínimo.")
+rrow("Mês em que o aporte termina de ser devolvido", f"={A['quit']}", "@")
+rrow("Saldo do aporte a devolver em dez/28", f"={A['divida_fim']}")
 rrow("Total recebido pela Aldeia em 2027–2028", f"={A['aldeia_rec']}", note="Cessão do espaço + participação pelo apoio administrativo + repagamento + 50% dos lucros.")
 rrow("Total recebido pelo Ricardinho em 2027–2028", f"={A['ric_rec']}", note="Pró-labore (a partir do mês definido) + 50% dos lucros.")
 rr += 1

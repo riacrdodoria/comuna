@@ -1,8 +1,8 @@
 # Plano financeiro — Comuna | Cozinha Urbana
 
-Versão 0.2, 05/12/2026. Arquivo: [`modelo-financeiro-comuna.xlsx`](modelo-financeiro-comuna.xlsx) (todas as contas são fórmulas; mude as células azuis em **Premissas**).
+Versão 0.3, 05/12/2026, calibrada com os dados da Oca (Cloudfy). Arquivo: [`modelo-financeiro-comuna.xlsx`](modelo-financeiro-comuna.xlsx) (todas as contas são fórmulas; mude as células azuis em **Premissas**).
 
-> **Importante:** esta versão usa premissas de mercado estimadas. Nenhum número histórico da operação anterior entrou ainda. Os resultados abaixo mudam assim que tivermos os dados do Ricardinho (lista no fim).
+> **Importante:** volume, preço, tíquete, mix e sazonalidade agora vêm do Cloudfy da Oca. Ainda são estimativas: folha, CMV real, contas de consumo e o que a Oca paga hoje de ocupação.
 
 ## O que o modelo cobre
 
@@ -10,7 +10,7 @@ Versão 0.2, 05/12/2026. Arquivo: [`modelo-financeiro-comuna.xlsx`](modelo-finan
 |---|---|
 | Resumo | Investimento, aporte necessário, payback, resultado 2027–2028, ponto de equilíbrio e alertas |
 | Premissas | Todas as entradas, com seletor de cenário (Pessimista, Base, Otimista) |
-| Equipe | Quadro da fase 1 (18 pessoas) e custo com encargos (muda com o regime) |
+| Equipe | Quadro enxuto da fase 1 (10 pessoas) e custo com encargos (muda com o regime) |
 | Investimento | Orçamento de R$ 100 mil + itens que ficaram fora dele + pré-operacional |
 | DRE | 24 meses (jan/27 a dez/28) com ramp-up, sazonalidade e entrada das fases |
 | Fluxo de Caixa | Caixa mês a mês, aporte máximo e payback |
@@ -20,37 +20,60 @@ Versão 0.2, 05/12/2026. Arquivo: [`modelo-financeiro-comuna.xlsx`](modelo-finan
 ## Fases modeladas
 
 1. **Fase 1 (jan/27):** café + buffet por quilo, segunda a sexta das 7h às 18h, como a Oca opera hoje. Soft opening em 18/01.
-2. **Fase 2 (abr/27):** marmitas (do dia, congeladas, fit), com R$ 25 mil de equipamento e 2 pessoas a mais.
+2. **Fase 2 (abr/27):** marmitas (do dia, congeladas, fit), com R$ 20 mil de equipamento e 1 pessoa a mais. A Oca já vende ~120 por mês.
 3. **Fase 3 (jul/27):** dark kitchen para delivery (R$ 20 mil de equipamento, 3 pessoas a mais) e locação para eventos à noite e no fim de semana.
 
 Os meses de início são premissas: troque por 99 para desligar uma fase.
 
-## Atualização v0.2 (05/12, informações do Ricardo)
+## v0.3: calibrado com os dados reais da Oca
 
-- **Cozinha e buffet não ficam no ponto.** O bloco de cozinha, buffet e salão sobe de R$ 83 mil para R$ 188 mil, usando o meio das faixas de usados da [lista de compras](../operacao/compras/).
-- **Cessão do espaço = repasse do aluguel:** R$ 15 mil de aluguel + R$ 9,5 mil de IPTU, condomínio e encargos (total R$ 24,5 mil/mês). O Dr. Alberto tenta renegociar.
-- **Operação igual à atual:** segunda a sexta, 7h às 18h, sem noite e sem fim de semana. Locação para eventos à noite e no fim de semana virou fase 3, junto com a dark kitchen (jul/27).
-- **Forma de entrada da Aldeia** virou um seletor em Premissas, porque muda o imposto:
-  - *Investidor-anjo* (padrão): mantém o Simples, a Aldeia recebe até 50% dos lucros, e o aporte só pode ser resgatado depois de 2 anos.
-  - *Sócia com quotas*: a Aldeia PJ (lucro real) ou o Ricardo PF (mais de 10% da Aldeia, que fatura R$ 4,5 mi) tiram o operador do Simples. O modelo passa para Lucro Presumido, com INSS patronal sobre a folha.
-  - *Mútuo sem participação*: mantém o Simples, mas a Aldeia só recebe a devolução do mútuo, sem parte nos lucros.
+Fonte: [diagnóstico do Cloudfy](../operacao/diagnostico-oca/diagnostico-oca-cloudfy.md) (PR 9). O que mudou no modelo:
 
-## Resultado do cenário Base (premissas estimadas)
+| Premissa | v0.2 (estimada) | v0.3 (Oca) |
+|---|---:|---:|
+| Almoços por dia útil na maturidade | 250 | **130** (Oca hoje ~93; 2025 ~125) |
+| Preço do quilo / tíquete do almoço | R$ 89,90 / ~R$ 46 | **R$ 86,48 / ~R$ 37** |
+| Café por dia | 120 tíquetes | **50** (Oca hoje ~20) |
+| Equipe da fase 1 | 18 pessoas, R$ 71,5 mil | **10 pessoas, R$ 39,4 mil** |
+| Custos fixos (com cessão de R$ 24,5 mil) | R$ 56 mil | **R$ 41 mil** |
+| Cenários de volume | ±20% | **Pessimista = Oca hoje; Base = Oca 2025; Otimista = perto do pico de mar/25** |
+| Sazonalidade | genérica | padrão da Oca em 2025 (março forte, dezembro fraco) |
 
-| Indicador | Investidor-anjo (Simples) | Sócia com quotas (Presumido) | Mútuo sem participação (Simples) |
-|---|---:|---:|---:|
-| Investimento antes de abrir | R$ 350 mil | R$ 359 mil | R$ 350 mil |
-| Aporte total da Aldeia | R$ 530 mil | R$ 626 mil | R$ 531 mil |
-| Ponto de equilíbrio da fase 1 | 205 refeições/dia | **238 refeições/dia** | 205 refeições/dia |
-| Margem EBITDA 2027 / 2028 | 5,5% / 10,3% | −0,8% / 5,0% | 5,5% / 10,3% |
-| Payback do caixa | ago/28 | depois de dez/28 | ago/28 |
-| Aporte devolvido até | depois de dez/28 (resgate só após 2 anos) | depois de dez/28 | set/28 |
-| Recebido pela Aldeia em 2027–28 | R$ 976 mil | R$ 932 mil | R$ 1,19 mi |
-| Recebido pelo Ricardinho em 2027–28 | R$ 444 mil | R$ 126 mil | R$ 232 mil |
+## O resultado: com os custos de hoje, a conta não fecha
 
-O "recebido pela Aldeia" soma o repasse da cessão (R$ 588 mil em 24 meses, que vai quase todo para o proprietário), a participação pelo apoio administrativo, a devolução do aporte e os lucros.
+No cenário Base (voltar ao volume de 2025, investidor-anjo, Simples):
 
-Por cenário (Simples, mês maduro com todas as fases), a margem EBITDA vai de −5% a 1% (Pessimista), 8% a 12% (Base) e 15% a 17% (Otimista), conforme as fases ligadas.
+- **O almoço precisa de 190 refeições por dia para empatar.** A Oca faz ~93 hoje e fez ~125 em 2025. O pico foi ~200 cupons por dia em março de 2025.
+- **Custos fixos de R$ 88 mil por mês** (cessão R$ 24,5 mil + equipe R$ 39 mil + pró-labore R$ 7 mil + contas R$ 17 mil) contra **R$ 20,50 de margem por almoço**.
+- **EBITDA de −R$ 277 mil em 2027 e −R$ 127 mil em 2028.** O aporte da Aldeia passaria de R$ 830 mil sem retorno até 2028.
+- **A cessão de R$ 24,5 mil pesa ~25% do faturamento atual da Oca.** Em restaurante, ocupação costuma ficar em até 10%.
+
+## O que precisa ser verdade para fechar a conta
+
+Cada linha soma uma alavanca à anterior (cenário Base, salvo indicação):
+
+| Configuração | Equilíbrio (almoços/dia) | EBITDA 2027 | EBITDA 2028 | Margem 2028 | Aporte da Aldeia |
+|---|---:|---:|---:|---:|---:|
+| 1. Como está | 190 | −R$ 277 mil | −R$ 127 mil | −5,5% | R$ 833 mil |
+| 2. Cessão cai para R$ 10 mil | 154 | −R$ 103 mil | R$ 47 mil | 2,1% | R$ 524 mil |
+| 3. + equipe de 8 (folha ~R$ 32 mil) | 136 | −R$ 11 mil | R$ 140 mil | 6,1% | R$ 454 mil |
+| 4. + quilo a R$ 92 e pró-labore só em 2028 | **128** | R$ 65 mil | R$ 179 mil | 7,5% | R$ 431 mil |
+| 5. Igual a 4, com volume perto do pico | 128 | R$ 298 mil | R$ 483 mil | 16,3% | R$ 394 mil |
+| 6. Igual a 4, com o volume da Oca hoje | 128 | −R$ 196 mil | −R$ 164 mil | −9,6% | R$ 762 mil |
+
+Leitura:
+
+1. **Volume é a condição número um.** Com o movimento de hoje (~93 almoços), nenhuma combinação de custos fecha. A Comuna precisa voltar pelo menos ao nível de 2025 (~125–130 almoços por dia) e crescer o café.
+2. **A cessão precisa cair para perto de R$ 10 mil** enquanto o volume não volta. Como a Aldeia paga R$ 24,5 mil ao proprietário, a diferença é, na prática, um subsídio da Aldeia (ou o resultado da renegociação do Dr. Alberto).
+3. **Equipe de 8 a 10 pessoas**, com o Ricardinho fazendo gestão, compras e caixa.
+4. **Reajuste do quilo para ~R$ 92** e pró-labore só depois do primeiro ano.
+5. **Investimento menor:** R$ 333 mil antes de abrir é muito para um EBITDA de R$ 150–200 mil por ano. Comprar na ponta baixa das faixas de usados, café em comodato e deixar a obra de layout para depois podem tirar R$ 70–100 mil.
+
+A aba **Equilibrio** tem duas tabelas para testar isso: lucro mensal por almoços/dia × preço do quilo, e almoços/dia de equilíbrio por cessão × folha.
+
+### Comparação das formas de entrada da Aldeia (configuração 4, Base)
+
+No Lucro Presumido (Aldeia ou Ricardo PF como sócios com quotas), a configuração 4 precisa de 145 almoços por dia em vez de 128, tem EBITDA de −R$ 44 mil em 2027 e R$ 56 mil em 2028 (2,4%), e o aporte sobe para R$ 506 mil. O Simples vale cerca de 17 almoços por dia.
 
 ## Estrutura societária modelada
 
@@ -65,14 +88,6 @@ Como o Ricardo descreveu em 05/12 (a estruturar com o escritório do Dr. Alberto
 - **Lucros meio a meio** entre Aldeia e Ricardinho, mantendo R$ 80 mil de reserva de caixa.
 
 Todas essas alavancas estão em **Premissas**.
-
-## Leituras principais
-
-- **O aporte real fica perto de R$ 530 mil, não R$ 100 mil.** Sem cozinha e buffet no ponto, o investimento antes de abrir já passa de R$ 350 mil. Os dois primeiros meses ainda queimam caixa (janeiro tem só 10 dias de operação, em mês de férias).
-- **Ficar no Simples vale cerca de 33 refeições por dia.** No Lucro Presumido, o INSS patronal sobre a folha e o imposto maior sobem o equilíbrio de 205 para 238 refeições por dia, com margem perto de zero no primeiro ano. Por isso a forma de entrada da Aldeia é decisão financeira, não só jurídica.
-- **Teto do Simples em 2028.** Com marmitas, dark kitchen e eventos, a receita passa de R$ 4,8 mi em 12 meses. Saída provável: segundo CNPJ para delivery e marmitas. Validar com o contador.
-- **O almoço é o motor.** Cada refeição deixa cerca de R$ 25 de margem de contribuição. Preço do quilo e peso médio do prato são as alavancas mais sensíveis (tabela na aba Equilibrio).
-- **Comodato do café e garimpo da cozinha** são as maiores alavancas de investimento: a cozinha sozinha varia de R$ 48 mil a R$ 128 mil no usado.
 
 ## O que precisamos do Ricardinho para calibrar
 
