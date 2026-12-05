@@ -1,6 +1,6 @@
 # Pauta da reunião com o Ricardinho
 
-Versão de 05/12/2026. Consolida as perguntas de todas as frentes, incluindo a lista `plano/perguntas-para-ricardinho.md` da frente financeira (PR #8), que fica coberta por esta pauta. Junta as frentes do projeto (modelo de negócio, sociedade, sistemas, time, licenças, compras e financeiro) numa pauta única. Leve impressa ou no celular e marque as respostas.
+Versão de 05/12/2026. Junta numa pauta única as perguntas de todas as frentes do projeto (modelo de negócio, sociedade, sistemas, time, licenças, compras e financeiro), incluindo a lista `plano/perguntas-para-ricardinho.md` da frente financeira (PR #8), que fica coberta por esta pauta. Leve impressa ou no celular e marque as respostas.
 
 **Objetivo da reunião:** sair com os números de como o restaurante funciona hoje (para calibrar o plano financeiro), com o inventário do time e dos equipamentos, e com o alinhamento sobre a sociedade e sobre como sair da Oca sem herdar o passivo dela.
 
