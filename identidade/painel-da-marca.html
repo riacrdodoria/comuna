@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comuna | Cozinha Urbana · Painel da marca v0.1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Jost:wght@500&family=Work+Sans:wght@400;600&family=Caveat+Brush&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --carvao:#2B2724; --creme:#F1E6D2; --terracota:#B8492B; --oliva:#5E6B32;
+    --mostarda:#E2A72E; --madeira:#7A4F2E;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#e9dfcc;font-family:"Work Sans",system-ui,sans-serif;color:var(--carvao);padding:40px}
+  .board{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+  .card{background:var(--creme);border-radius:6px;padding:28px;position:relative;overflow:hidden}
+  .label{font-family:Jost,sans-serif;font-weight:500;font-size:11px;letter-spacing:.28em;text-transform:uppercase;opacity:.65;margin-bottom:16px}
+  h1,.display{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+  /* logo */
+  .logo{display:inline-flex;flex-direction:column;align-items:center}
+  .logo .word{font-family:Anton,Impact,sans-serif;font-size:var(--s,120px);line-height:1;letter-spacing:.02em;filter:url(#stamp);position:relative}
+  .logo .stroke{height:calc(var(--s,120px)*.09);width:calc(var(--s,120px)*1.9);background:var(--terracota);margin-top:calc(var(--s,120px)*-.04);border-radius:40% 60% 50% 45%/60% 40% 55% 50%;transform:rotate(-1.2deg);filter:url(#brush)}
+  .logo .desc{font-family:Jost,sans-serif;font-weight:500;letter-spacing:.42em;font-size:calc(var(--s,120px)*.17);margin-top:calc(var(--s,120px)*.14);padding-left:.42em}
+  .clean .word,.clean .stroke,.clean.selo{filter:none}
+  .on-dark{background:var(--carvao);color:var(--creme)}
+  .on-terra{background:var(--terracota);color:var(--creme)}
+  .on-terra .stroke{background:var(--creme)}
+  .hero{grid-column:span 8;display:flex;align-items:center;justify-content:center;min-height:380px;
+        background:radial-gradient(ellipse at 50% 30%,#3a332e 0%,var(--carvao) 70%)}
+  .hero .tag{position:absolute;bottom:24px;left:28px;font-family:Jost;letter-spacing:.2em;font-size:12px;text-transform:uppercase;opacity:.7}
+  .versions{grid-column:span 4;display:grid;grid-template-rows:1fr 1fr;gap:20px;padding:0;background:none}
+  .versions .card{display:flex;align-items:center;justify-content:center}
+  .selo{width:96px;height:96px;border-radius:50%;border:4px solid currentColor;display:flex;align-items:center;justify-content:center;flex-direction:column;filter:url(#stamp)}
+  .selo b{font-family:Anton;font-size:52px;line-height:.9}
+  .selo i{display:block;width:40px;height:6px;background:var(--terracota);border-radius:3px;margin-top:2px}
+  /* palette */
+  .palette{grid-column:span 7}
+  .swatches{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+  .sw{border-radius:4px;height:130px;padding:10px;display:flex;flex-direction:column;justify-content:flex-end;font-size:12px}
+  .sw strong{font-family:Jost;letter-spacing:.12em;text-transform:uppercase;font-size:11px}
+  .ratio{display:flex;height:16px;border-radius:3px;overflow:hidden;margin-top:14px}
+  /* type */
+  .type{grid-column:span 5}
+  .type .row{border-top:1px solid rgba(43,39,36,.15);padding:12px 0}
+  .type .row:first-of-type{border-top:0}
+  .type small{font-family:Jost;letter-spacing:.2em;text-transform:uppercase;font-size:10px;opacity:.6;display:block;margin-bottom:4px}
+  /* voice */
+  .voice{grid-column:span 12;display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr 1fr;gap:20px;align-items:start}
+  .voice .q{font-family:Anton;text-transform:uppercase;font-size:26px;line-height:1.05}
+  .voice .q span{background:linear-gradient(transparent 70%,rgba(184,73,43,.55) 70%)}
+  .pillar b{font-family:Jost;font-weight:500;letter-spacing:.18em;text-transform:uppercase;font-size:12px;display:block;margin-bottom:6px;color:var(--terracota)}
+  .pillar p{font-size:14px;line-height:1.45}
+  /* applications */
+  .app{grid-column:span 3;min-height:300px;display:flex;flex-direction:column}
+  .app .label{margin-bottom:12px}
+  .lousa{flex:1;background:#262321;border:10px solid var(--madeira);border-radius:4px;color:#f4efe6;padding:18px;text-align:center;
+         font-family:"Caveat Brush",cursive;font-size:26px;line-height:1.15;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;
+         background-image:radial-gradient(rgba(255,255,255,.04) 1px,transparent 1px);background-size:4px 4px}
+  .lousa .logo{--s:34px;color:#f4efe6;margin-bottom:8px}
+  .avental{flex:1;display:flex;justify-content:center;align-items:flex-end}
+  .avental svg{width:100%;max-width:230px}
+  .post{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .post > div{border-radius:3px;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px}
+  .post .p1{background:var(--carvao);color:var(--creme)}
+  .post .p2{flex-direction:column;background:var(--terracota);color:var(--creme);font-family:Anton;text-transform:uppercase;font-size:22px;line-height:1}
+  .post .p3{background:var(--oliva);color:var(--creme);font-family:Anton;text-transform:uppercase;font-size:18px;line-height:1.05}
+  .post .p4{background:#e2d4b8;font-size:13px;line-height:1.3}
+  .post .p4 b{font-family:Anton;font-weight:400;font-size:22px;display:block;text-transform:uppercase}
+  .pagar{flex:1;background:#fff8ec;border:2px solid var(--carvao);border-radius:4px;padding:16px;display:flex;flex-direction:column;gap:10px}
+  .pagar h3{font-family:Anton;text-transform:uppercase;font-size:26px;line-height:1}
+  .pagar .step{display:flex;gap:10px;align-items:center;font-size:14px}
+  .pagar .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--terracota);color:var(--creme);font-family:Anton;display:flex;align-items:center;justify-content:center}
+  .pagar .foot{margin-top:auto;font-family:Anton;text-transform:uppercase;font-size:18px;color:var(--terracota)}
+  .placa{background:#262321;color:#f4efe6;border-radius:3px;padding:10px 12px;font-size:14px}
+  .placa b{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:20px;display:block;letter-spacing:.02em}
+  .placa .tags{font-family:Jost;font-size:10px;letter-spacing:.18em;text-transform:uppercase;opacity:.75}
+  .marmita{flex:1;background:var(--carvao);border-radius:6px;padding:14px;display:flex;align-items:center;justify-content:center}
+  .etiqueta{background:var(--creme);border-radius:3px;padding:12px 14px;width:100%;font-size:12px;line-height:1.35}
+  .etiqueta .t{font-family:Anton;text-transform:uppercase;font-size:20px;line-height:1}
+  .etiqueta .line{font-family:Jost;letter-spacing:.2em;text-transform:uppercase;font-size:9px;color:var(--terracota);margin-bottom:6px}
+  .arch{grid-column:span 6}
+  .arch table{width:100%;border-collapse:collapse;font-size:14px}
+  .arch td{padding:8px 4px;border-top:1px solid rgba(43,39,36,.15);vertical-align:top}
+  .arch td:first-child{font-family:Jost;letter-spacing:.14em;text-transform:uppercase;font-size:11px;width:34%;opacity:.7;padding-top:10px}
+  .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+  footer{grid-column:span 12;font-size:12px;opacity:.6;text-align:right}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <filter id="stamp"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.6 1.75" result="m"/>
+    <feComposite in="SourceGraphic" in2="m" operator="in" result="c"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="3" result="w"/>
+    <feDisplacementMap in="c" in2="w" scale="2.5"/></filter>
+  <filter id="brush"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="2" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="5"/></filter>
+</svg>
+
+<div class="board">
+  <section class="card hero on-dark">
+    <div class="logo" style="--s:150px"><div class="word">COMUNA</div><div class="stroke"></div><div class="desc">COZINHA URBANA</div></div>
+    <div class="tag">Um bairro dentro da cidade</div>
+  </section>
+
+  <section class="versions">
+    <div class="card"><div class="logo clean" style="--s:58px"><div class="word">COMUNA</div><div class="stroke"></div><div class="desc">COZINHA URBANA</div></div></div>
+    <div class="card on-terra" style="gap:28px">
+      <div class="logo clean" style="--s:46px"><div class="word">COMUNA</div><div class="stroke"></div></div>
+      <div class="selo clean"><b>C</b><i style="background:var(--creme)"></i></div>
+    </div>
+  </section>
+
+  <section class="card palette">
+    <div class="label">Cores</div>
+    <div class="swatches">
+      <div class="sw" style="background:#2B2724;color:#F1E6D2"><strong>Carvão</strong>#2B2724</div>
+      <div class="sw" style="background:#F1E6D2;border:1px solid #d6c8ad"><strong>Creme</strong>#F1E6D2</div>
+      <div class="sw" style="background:#B8492B;color:#F1E6D2"><strong>Terracota</strong>#B8492B</div>
+      <div class="sw" style="background:#5E6B32;color:#F1E6D2"><strong>Oliva</strong>#5E6B32</div>
+      <div class="sw" style="background:#E2A72E"><strong>Mostarda</strong>#E2A72E</div>
+      <div class="sw" style="background:#7A4F2E;color:#F1E6D2"><strong>Madeira</strong>material</div>
+    </div>
+    <div class="ratio" title="Proporção de uso">
+      <div style="flex:35;background:#2B2724"></div><div style="flex:25;background:#d9cbb0"></div>
+      <div style="flex:25;background:#7A4F2E"></div><div style="flex:10;background:#B8492B"></div>
+      <div style="flex:3;background:#5E6B32"></div><div style="flex:2;background:#E2A72E"></div>
+    </div>
+    <p style="font-size:12px;margin-top:6px;opacity:.7">60% carvão e creme · 25% materiais (madeira, cascalho, ferro, plantas) · 10% terracota · 5% oliva e mostarda</p>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px">
+      <div style="background:#2B2724;color:#F1E6D2;padding:14px;border-radius:4px;font-size:13px"><b style="font-family:Anton;font-weight:400;font-size:20px;display:block">CREME NO CARVÃO</b>Fachada, lousa, avental</div>
+      <div style="background:#F1E6D2;border:1px solid #d6c8ad;padding:14px;border-radius:4px;font-size:13px"><b style="font-family:Anton;font-weight:400;font-size:20px;display:block">CARVÃO NO CREME</b>Cardápio, papelaria, texto</div>
+      <div style="background:#B8492B;color:#F1E6D2;padding:14px;border-radius:4px;font-size:13px"><b style="font-family:Anton;font-weight:400;font-size:20px;display:block">CREME NA TERRACOTA</b>Só títulos e chamadas curtas</div>
+    </div>
+  </section>
+
+  <section class="card type">
+    <div class="label">Tipografia</div>
+    <div class="row"><small>Títulos · Anton</small><div class="display" style="font-size:40px">Almoço por quilo</div></div>
+    <div class="row"><small>Descritor · Jost Medium, espaçada</small><div style="font-family:Jost;font-weight:500;letter-spacing:.36em;font-size:16px">CAFÉ DA PRAÇA · MESA GRANDE</div></div>
+    <div class="row"><small>Texto · Work Sans</small><div style="font-size:15px;line-height:1.45">Restaurante, café e vendinha em um só lugar. Comida de verdade, para agora e para a sua semana.</div></div>
+    <div class="row"><small>Lousas · letra à mão, giz</small><div style="font-family:'Caveat Brush';font-size:28px">Hoje tem feijoada!</div></div>
+  </section>
+
+  <section class="card voice">
+    <div><div class="label">Voz</div><div class="q">Comida de verdade, <span>para agora e para a sua semana.</span></div></div>
+    <div class="pillar"><b>Comida de verdade</b><p>Feita aqui, todo dia, com ingrediente fresco. Nome de prato é nome de prato.</p></div>
+    <div class="pillar"><b>Lugar de encontro</b><p>Praça, mesa grande, café na calçada. Ponto de referência do bairro.</p></div>
+    <div class="pillar"><b>Preço justo e rapidez</b><p>Cabe no dia e no bolso. Pesou, pagou, foi.</p></div>
+    <div class="pillar"><b>Gente da casa</b><p>O time tem nome e história, de Curitiba e de outros lugares.</p></div>
+  </section>
+
+  <section class="card app">
+    <div class="label">Lousa de calçada</div>
+    <div class="lousa">
+      <div class="logo clean"><div class="word">COMUNA</div><div class="stroke"></div></div>
+      <div>Aberto!</div><div style="font-size:22px">Vem almoçar, tomar um café ou trabalhar por aqui.</div>
+    </div>
+  </section>
+
+  <section class="card app">
+    <div class="label">Avental</div>
+    <div class="avental">
+      <svg viewBox="0 0 200 240" aria-label="Avental carvão com logo">
+        <path d="M70 10 Q60 40 40 70 L30 230 Q100 240 170 230 L160 70 Q140 40 130 10 Z" fill="#2f2b28"/>
+        <path d="M70 10 L56 -5 M130 10 L144 -5" stroke="#9a6a3c" stroke-width="7"/>
+        <path d="M40 70 L5 80 M160 70 L195 80" stroke="#9a6a3c" stroke-width="6"/>
+        <circle cx="70" cy="12" r="4" fill="#c9b48e"/><circle cx="130" cy="12" r="4" fill="#c9b48e"/>
+        <rect x="62" y="150" width="76" height="46" rx="3" fill="none" stroke="#3d3834" stroke-width="2" stroke-dasharray="3 3"/>
+        <text x="100" y="98" text-anchor="middle" font-family="Anton" font-size="26" fill="#F1E6D2">COMUNA</text>
+        <rect x="80" y="103" width="40" height="3.5" rx="2" fill="#B8492B"/>
+        <text x="100" y="118" text-anchor="middle" font-family="Jost" font-weight="500" font-size="6.5" letter-spacing="2.4" fill="#F1E6D2">COZINHA URBANA</text>
+      </svg>
+    </div>
+  </section>
+
+  <section class="card app">
+    <div class="label">Instagram</div>
+    <div class="post">
+      <div class="p1"><div class="logo clean" style="--s:26px"><div class="word">COMUNA</div><div class="stroke"></div></div></div>
+      <div class="p2">Vem aí.<span style="display:block;margin-top:8px;font-family:Jost;font-size:10px;letter-spacing:.2em">ABRIMOS 18/01</span></div>
+      <div class="p3">Café<br>da Praça</div>
+      <div class="p4"><span><b>Gente da casa</b>Conheça quem faz o seu almoço todo dia.</span></div>
+    </div>
+  </section>
+
+  <section class="card app">
+    <div class="label">Buffet · como pagar</div>
+    <div class="pagar">
+      <h3>Pesou, pagou, foi.</h3>
+      <div class="step"><span class="n">1</span>Monte seu prato</div>
+      <div class="step"><span class="n">2</span>Pese e pegue seu token</div>
+      <div class="step"><span class="n">3</span>Pague no totem ou no caixa</div>
+      <div class="placa"><b>Frango assado com limão</b><span class="tags">sem glúten · sem lactose</span></div>
+    </div>
+  </section>
+
+  <section class="card arch">
+    <div class="label">Arquitetura da marca</div>
+    <table>
+      <tr><td>Marca-mãe</td><td><span class="dot" style="background:#B8492B"></span>COMUNA Cozinha Urbana · restaurante e buffet</td></tr>
+      <tr><td>Ambientes</td><td>Praça · Varanda · Cantina · Mesa Grande · Casa</td></tr>
+      <tr><td>Café de rua</td><td><span class="dot" style="background:#5E6B32"></span>Café da Praça, por Comuna</td></tr>
+      <tr><td>Marmitas</td><td><span class="dot" style="background:#2B2724"></span>Marmitas da Semana (congeladas) · <span class="dot" style="background:#8a9a4f"></span>Comuna Leve (fit)</td></tr>
+      <tr><td>Dark kitchen</td><td>Marcas virtuais próprias, fora da marca Comuna</td></tr>
+    </table>
+  </section>
+
+  <section class="card app" style="grid-column:span 3">
+    <div class="label">Etiqueta de marmita (fase 2)</div>
+    <div class="marmita"><div class="etiqueta">
+      <div class="line">Marmitas da Semana</div>
+      <div class="t">Escondidinho de carne</div>
+      <div style="margin-top:6px">400 g · Freezer: 60 dias<br>Micro-ondas: 6 min, mexendo na metade</div>
+      <div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center"><span style="font-family:Jost;font-size:9px;letter-spacing:.18em">PRODUZIDO: __/__</span>
+      <span class="logo clean" style="--s:16px"><span class="word">COMUNA</span></span></div>
+    </div></div>
+  </section>
+
+  <section class="card app" style="grid-column:span 3;background:var(--oliva);color:var(--creme)">
+    <div class="label" style="opacity:.8">Café da Praça (inauguração)</div>
+    <div style="flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px">
+      <div class="display" style="font-size:44px;text-align:center">Café<br>da Praça</div>
+      <div style="font-family:Jost;letter-spacing:.3em;font-size:11px">POR COMUNA</div>
+      <div class="selo clean" style="width:70px;height:70px;border-width:3px"><b style="font-size:36px">C</b><i style="width:28px;height:4px"></i></div>
+    </div>
+  </section>
+
+  <footer>Painel da marca v0.1 · 05/12/2026 · Cores e logo são proposta a partir do concept book; o logo final será redesenhado em vetor pelo designer.</footer>
+</div>
+</body>
+</html>

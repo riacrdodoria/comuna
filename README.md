@@ -19,3 +19,4 @@ Meta atual: soft opening em 18/01/2027 e inauguração oficial em 01/02/2027 (ve
 ## Documentos principais
 
 - [Plano do projeto e cronograma](plano/plano-e-cronograma.md)
+- [Manual de marca](identidade/manual-de-marca.md) e [aplicações da abertura](identidade/aplicacoes-lancamento.md)
