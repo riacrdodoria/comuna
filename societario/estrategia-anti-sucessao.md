@@ -18,6 +18,21 @@ O juiz trabalhista e o fisco procuram estes sinais de continuidade. Hoje, quase 
 
 Base legal: CLT, arts. 10, 448 e 448-A (sucessão trabalhista; o 448-A permite responsabilizar o sucedido junto em caso de fraude); CTN, art. 133 (responsabilidade tributária de quem adquire o fundo de comércio e continua a exploração).
 
+### Fatos confirmados pelo Ricardo (05/12)
+
+- **A Oca tem dívida trabalhista.** É o principal ponto de atenção: credores trabalhistas são os que mais buscam a sucessão.
+- O distrato Oca–Aldeia será assinado pelas duas partes.
+- A Oca está há menos de 4 anos no ponto e não tem direito ao ponto (não alcança os 5 anos exigidos para a ação renovatória, Lei 8.245, art. 51).
+- A expectativa é que a Oca demita todos com rescisão completa, inclusive quem for recontratado.
+- Todos os contratos com fornecedores serão rescindidos e a Comuna começa do zero.
+- O Google e o Instagram da Oca não serão herdados e provavelmente serão encerrados.
+
+**O que muda com a dívida trabalhista conhecida:**
+1. **Levantar o valor e a lista**: processos ajuizados (número, reclamante, valor, fase) e passivos ainda não ajuizados (horas extras, FGTS atrasado, verbas em aberto).
+2. **Condicionar o distrato à solução do passivo**: quitação dos processos ou acordos homologados, e FGTS em dia antes da entrega das chaves. Se não for possível, retenção de valores (por exemplo, caução ou desconto em algo que a Aldeia deva à Oca) e garantia pessoal dos sócios da Oca na cláusula de indenização.
+3. **Atenção redobrada a quem for recontratado e tem processo ou crédito contra a Oca**: é o perfil mais provável de pedir que a Comuna responda como sucessora. Avaliar com o Dr. Alberto, caso a caso, antes de recontratar.
+4. **Rescisões homologadas com quitação** e, se possível, acordo extrajudicial homologado na Justiça do Trabalho (CLT, art. 855-B) para quem continuar, o que dá mais segurança.
+
 ## 2. Ponto mais sensível: o Ricardinho e os sócios da Oca
 
 O Ricardo comentou que **os outros dois sócios da Oca ainda não sabem** que o Ricardinho vai assumir a operação. Se o Ricardinho é sócio ou administrador da Oca, isso pede cuidado redobrado:
