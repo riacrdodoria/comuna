@@ -1,4 +1,4 @@
-# Comuna | Cozinha Urbana — Aplicações prioritárias da reabertura
+# Comuna | Cozinha Urbana — Aplicações prioritárias da abertura
 
 Versão de 05/12/2026. Complementa o [manual de marca](manual-de-marca.md) e segue as datas do [plano](../plano/plano-e-cronograma.md): entrega do ponto em 16 ou 18/12, soft opening em 18/01/2027 e inauguração em 01/02/2027.
 
@@ -30,7 +30,7 @@ A fachada precisa dizer duas coisas para quem passa: **é a Comuna** e **está a
 
 | Peça | Especificação | Prazo | Estimativa |
 |---|---|---|---|
-| Tapume ou faixa "em breve" | Lona 3 × 1 m, fundo carvão, logo creme: "Mesmo almoço, casa nova. A cozinha da antiga Oca agora é Comuna. Reabrimos em 18 de janeiro." | Instalar até 20/12 | R$ 200 a R$ 400 |
+| Tapume ou faixa "em breve" | Lona 3 × 1 m, fundo carvão, logo creme: "Vem aí: COMUNA Cozinha Urbana. Almoço por quilo e café. Abrimos em 18 de janeiro." e o @ do Instagram | Instalar até 20/12 | R$ 200 a R$ 400 |
 | Letreiro principal | COMUNA + traço + COZINHA URBANA na faixa superior, como no [painel da fachada](../referencias/concept-book/imagens/04_fachada.png). Recomendado: **pintura à mão por letrista** sobre a faixa existente, mais barata e coerente com a textura de carimbo. Alternativa: chapa ou ACM com letras recortadas | Medir na entrega; pedir até 23/12; instalar 04–08/01 | R$ 1.500 a R$ 3.500 |
 | Lousas de calçada (2 cavaletes) | Lousa preta com moldura de madeira, logo em adesivo ou pintado no topo, texto a giz: "Aberto. Vem almoçar, tomar um café ou trabalhar por aqui." | Até 15/01 (ver no garimpo) | R$ 300 a R$ 600 cada |
 | Horário e redes na porta | Adesivo de vinil creme no vidro: horário, Instagram, WhatsApp, "acesso pela Aldeia" | Até 15/01 | R$ 150 a R$ 300 |
@@ -45,7 +45,7 @@ No buffet, o cardápio é o próprio buffet. O importante é identificar os prat
 |---|---|---|
 | Plaquinhas do buffet | Cerca de 30 plaquinhas reutilizáveis (lousa pequena ou acrílico com etiqueta trocável): nome do prato e selos simples (vegetariano, sem glúten, contém lactose) | R$ 300 a R$ 600 |
 | Lousa do dia | Lousa grande na entrada do buffet: preço do quilo, prato do dia, sobremesa, suco | R$ 300 a R$ 500 (ou garimpo) |
-| **Cartaz "como pagar"** | Três passos, com ícones: "Monte seu prato. Pese e pegue seu token. Pague no totem ou no caixa." É novidade para os clientes antigos; deixar uma pessoa do time ao lado nas primeiras semanas | R$ 100 a R$ 200 |
+| **Cartaz "como pagar"** | Três passos, com ícones: "Monte seu prato. Pese e pegue seu token. Pague no totem ou no caixa." Autopagamento ainda é novidade para muita gente; deixar uma pessoa do time ao lado nas primeiras semanas | R$ 100 a R$ 200 |
 | Cardápio do café | Lousa atrás do balcão (cafés, doces, salgados, preços) e cardápio A4 em papel kraft plastificado para as mesas, com QR code para o cardápio completo | R$ 200 a R$ 400 |
 | Cardápio digital | Página simples com cardápio do café, horário e preço do quilo, no link da bio e no QR code | Sem custo (feito internamente) |
 
@@ -69,25 +69,26 @@ Base: avental do [painel de identidade](../referencias/concept-book/imagens/01_i
 | Canal | O que fazer | Quando |
 |---|---|---|
 | Instagram | Criar o perfil (sugestões: `@comuna.cozinhaurbana`, `@comunacwb`; verificar disponibilidade). Bio: "Restaurante, café e vendinha no Centro Cívico. Almoço por quilo, café na praça. Embaixo da Aldeia · Av. Cândido de Abreu, 381". Destaques: Cardápio, Horário, Casa e eventos, Como pagar | Semana de 07/12 |
-| Google (Perfil da Empresa) | Ver se existe perfil do restaurante anterior no endereço. Se existir, negociar a transferência com os donos atuais (mantém as avaliações) e renomear; se não, criar novo com fotos, horário e cardápio | Semana de 07/12; finalizar após a entrega |
+| Google (Perfil da Empresa) | Criar perfil novo da Comuna, no CNPJ novo, com fotos próprias, horário e cardápio. Não reivindicar nem editar perfis de outras empresas no endereço (ver manual, seção 1) | Criar quando o CNPJ sair; verificação do Google pode levar alguns dias |
 | WhatsApp Business | Número da Comuna, catálogo com cardápio do café e, depois, marmitas. Mensagem automática com horário e preço do quilo | Até 11/01 |
-| Perfis da Oca | Pedir um post de passagem de bastão no Instagram antigo apontando para o novo perfil | Na entrega do ponto |
 
-**Calendário de pré-abertura**
+**Plano de lançamento**
+
+A lógica é a de qualquer restaurante novo: criar curiosidade antes, abrir com calma para quem está perto (Aldeia e vizinhos) e fazer barulho na inauguração. Todo o conteúdo fala da Comuna, do time e da comida, nunca do que existia antes.
 
 | Semana | Conteúdo |
 |---|---|
-| 07–11/12 | Perfil no ar, 3 posts fixados: o logo, "um bairro dentro da cidade", "reabrimos em janeiro" |
-| 14–18/12 | Entrega do ponto: chave na mão, antes do salão vazio |
+| 07–11/12 | Perfil no ar, 3 posts fixados: o logo, "um bairro dentro da cidade", "vem aí, em janeiro". Lista de espera pelo WhatsApp para quem quiser ser avisado da abertura |
+| 14–18/12 | Tapume "vem aí" na fachada; primeiro post da obra: "começou" |
 | 21/12–08/01 | Bastidores da obra e do garimpo de móveis (stories frequentes, 2 posts por semana) |
 | 04–15/01 | Apresentação do time, um por post ("gente da casa"); teste de pratos; convite para membros da Aldeia no friends & family |
-| 18/01 | Soft opening: "Mesmo almoço, casa nova. Hoje a gente reabre." |
+| 18/01 | Soft opening: "Abrimos. Hoje tem almoço na Comuna." Oferta de abertura para a lista de espera e membros da Aldeia (ex.: café grátis com o almoço na primeira semana, a definir com a frente de negócio) |
 | 18–31/01 | Prato do dia todo dia nos stories; pedido de avaliação no Google |
-| 01/02 | Inauguração: Café da Praça e evento de lançamento |
+| 01/02 | Inauguração oficial: evento de lançamento no fim da tarde para Aldeia, vizinhos, servidores e imprensa local; convite a perfis de gastronomia de Curitiba |
 
 **Ritmo depois da abertura:** stories diários com o buffet do dia até as 11h; 3 posts por semana divididos entre comida, gente da casa e a praça e eventos.
 
-**Comunicação com a Aldeia:** e-mail e mensagem nos canais internos da Aldeia na semana de 11/01, com convite para o friends & family e um benefício de reabertura para membros (a definir na frente de negócio).
+**Comunicação com a Aldeia:** e-mail e mensagem nos canais internos da Aldeia na semana de 11/01, com convite para o friends & family e um benefício de abertura para membros (a definir na frente de negócio).
 
 ## 5. Itens P1 (inauguração, 01/02)
 

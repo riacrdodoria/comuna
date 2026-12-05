@@ -1,20 +1,33 @@
 # Comuna | Cozinha Urbana — Manual de marca (v0.1)
 
-Versão de 05/12/2026. Ponto de partida: o [concept book](../referencias/concept-book/) e o painel de [identidade](../referencias/concept-book/imagens/01_identidade.png). Este documento transforma o estudo em regras para usar na reabertura de janeiro de 2027. Painel visual: [`painel-da-marca.html`](painel-da-marca.html) (imagem em [`painel-da-marca.png`](painel-da-marca.png)).
+Versão de 05/12/2026. Ponto de partida: o [concept book](../referencias/concept-book/) e o painel de [identidade](../referencias/concept-book/imagens/01_identidade.png). Este documento transforma o estudo em regras para usar na abertura de janeiro de 2027. Painel visual: [`painel-da-marca.html`](painel-da-marca.html) (imagem em [`painel-da-marca.png`](painel-da-marca.png)).
 
-> **Em uma frase.** A Comuna é a cozinha do bairro do Centro Cívico: o almoço por quilo que as pessoas já conhecem, agora com café na praça e comida para levar para a semana.
+> **Em uma frase.** A Comuna é a nova cozinha do bairro no Centro Cívico: almoço por quilo rápido e honesto, café na praça e comida de verdade para levar para a semana.
 
 ---
 
-## 1. Ponto de partida: reabrir, não reinventar
+## 1. Ponto de partida: um negócio novo
 
-A Comuna não nasce do zero. O restaurante já operava como **Oca Cozinha e Café**, o buffet do almoço tinha clientela e boa fama pela comida, e o Ricardinho, que administrava a casa, entra na nova sociedade. Por isso a identidade tem três tarefas, nesta ordem:
+A Comuna é um restaurante novo: marca nova, empresa nova, time novo, cardápio próprio. Ela se apresenta assim desde o primeiro dia, como uma novidade do Centro Cívico, e não como continuação de nada que tenha funcionado no endereço. A identidade tem três tarefas, nesta ordem:
 
-1. **Não perder quem já almoçava aqui.** A primeira mensagem é de continuidade: o mesmo almoço, com casa nova. Nada de mudança de nome sem explicação, nada de visual que pareça "restaurante caro" e afaste o público do quilo.
-2. **Corrigir o que incomodava.** As avaliações da Oca elogiam a comida e reclamam do atendimento. Por isso "gente da casa" e "rapidez" são pilares, e não só a comida.
+1. **Chegar como novidade.** Criar expectativa antes de abrir ("vem aí") e marcar a abertura como lançamento de um restaurante novo no bairro.
+2. **Ganhar o almoço de dia útil pelo produto.** Quem almoça no entorno escolhe por comida, preço e rapidez. A Comuna conquista esse público mostrando o prato, o preço do quilo e a fila andando, e não apoiada em histórico.
 3. **Abrir espaço para as camadas novas.** Café de rua virado para a praça, marmitas (congeladas e fit), pratos novos e, mais adiante, a dark kitchen. A marca precisa aguentar tudo isso sem virar uma colcha de retalhos.
 
-O conceito do concept book, **"um bairro dentro da cidade"**, resolve as duas coisas: um bairro tem o lugar de sempre para almoçar, a esquina do café e a vendinha onde se compra a comida da semana.
+O conceito do concept book, **"um bairro dentro da cidade"**, sustenta as três: um bairro tem o lugar para almoçar todo dia, a esquina do café e a vendinha onde se compra a comida da semana.
+
+### Regra de comunicação: sem vínculo com operações anteriores
+
+Esta regra vale para fachada, redes, imprensa, cardápio, conversas com fornecedores e falas do time.
+
+- A Comuna **não cita, não compara e não se apresenta como sucessora** de nenhum negócio que tenha funcionado no endereço.
+- Não usar: "reabertura", "reabrimos", "nova gestão", "casa nova", "agora é", "antigo", "o mesmo almoço", "de volta".
+- Usar: "abertura", "abrimos", "chegou", "vem aí", "nova no bairro", "inauguração".
+- Não assumir, transferir ou pedir menção em perfis, páginas, avaliações ou telefones de operações anteriores. Todos os canais da Comuna nascem do zero, no CNPJ novo.
+- Não apresentar pessoas do time pelo lugar onde trabalharam antes. Cada pessoa aparece como parte da Comuna.
+- Se alguém perguntar, a resposta padrão do time é: "A Comuna é um restaurante novo. Vem conhecer o nosso almoço."
+
+O motivo é societário e jurídico (ver a frente societária). Na dúvida sobre um texto, a pergunta é: "isso sugere que somos continuação de alguém?". Se sim, reescrever.
 
 ## 2. Posicionamento
 
@@ -30,9 +43,8 @@ O conceito do concept book, **"um bairro dentro da cidade"**, resolve as duas co
 
 | Público | O que procura | Mensagem |
 |---|---|---|
-| Clientes da antiga Oca | O almoço de sempre, sem surpresa no preço | "O almoço que você conhece, com casa nova." |
 | Membros e equipes da Aldeia | Praticidade, um lugar para encontros e reuniões | "Desce, almoça, volta. E quando precisar, a Casa é sua." |
-| Servidores e escritórios do Centro Cívico | Almoço rápido e confiável, café bom | "Almoço por quilo, café na praça." |
+| Servidores e escritórios do Centro Cívico | Almoço rápido e confiável, preço justo, café bom | "Chegou almoço novo no Centro Cívico. Por quilo, rápido e com café na praça." |
 | Quem passa na praça | Um café, um doce, um lugar para sentar | "Café de rua, aberto para a praça." |
 | Quem não tem tempo de cozinhar | Comida pronta para a semana | "Comida de verdade para a sua semana." (marmitas) |
 
@@ -70,7 +82,7 @@ A Comuna fala como **o dono do lugar do bairro que conhece todo mundo pelo nome*
 |---|---|---|
 | Lousa da calçada | "Aberto. Vem almoçar, tomar um café ou trabalhar por aqui." | "Venha conhecer nossa proposta gastronômica." |
 | Post do cardápio | "Hoje tem feijoada. Sim, é quarta." | "Confira as delícias que preparamos com muito carinho para você!!!" |
-| Aviso de mudança | "Mesmo almoço, casa nova. A gente reabre dia 18." | "Novo conceito, nova experiência." |
+| Aviso de abertura | "Vem aí a Comuna. Almoço por quilo e café, a partir de 18 de janeiro." | "Novo conceito, nova experiência." |
 | Marmita congelada | "Comida de verdade para a sua semana. Do freezer para a mesa em 6 minutos." | "Refeições congeladas premium." |
 | Pagamento por token | "Pesou, pagou, foi. Sem fila no caixa." | "Sistema de autoatendimento disponível." |
 
@@ -84,7 +96,7 @@ A Comuna fala como **o dono do lugar do bairro que conhece todo mundo pelo nome*
 
 Base: o estudo do concept book. Palavra COMUNA em letras grossas condensadas com textura de carimbo, um traço de pincel terracota sob "MUN" e "COZINHA URBANA" em caixa alta bem espaçada.
 
-**O que fazer antes de produzir qualquer peça:** o logo do concept book é uma imagem gerada, não um arquivo vetorial. É preciso redesenhá-lo em vetor (SVG, PDF e AI), com uma versão com textura e uma versão limpa. Isso é o primeiro trabalho do designer (ver [aplicações](aplicacoes-reabertura.md), item 0).
+**O que fazer antes de produzir qualquer peça:** o logo do concept book é uma imagem gerada, não um arquivo vetorial. É preciso redesenhá-lo em vetor (SVG, PDF e AI), com uma versão com textura e uma versão limpa. Isso é o primeiro trabalho do designer (ver [aplicações](aplicacoes-lancamento.md), item 0).
 
 **Versões**
 
@@ -158,7 +170,7 @@ A Comuna é a marca-mãe. Tudo que o cliente vê no local leva o nome Comuna. As
 
 | Camada | Nome | Quando |
 |---|---|---|
-| Marca-mãe | COMUNA Cozinha Urbana | Reabertura |
+| Marca-mãe | COMUNA Cozinha Urbana | Abertura (18/01) |
 | Ambientes | Praça, Varanda, Cantina, Mesa Grande, Casa | Sinalização a partir da inauguração (01/02) |
 | Café de rua | **Café da Praça** (por Comuna) | Quando o café for para a frente, servindo a praça, conforme a planta nova |
 | Marmitas congeladas | **Marmitas da Semana** | Fase 2 |
@@ -170,6 +182,6 @@ A Comuna é a marca-mãe. Tudo que o cliente vê no local leva o nome Comuna. As
 
 ## 10. Questões em aberto
 
-1. **Perfis da Oca.** O restaurante anterior era a **Oca Cozinha e Café** (Google Maps com nota 4,2 e 116 avaliações em 05/12/2026; elogios à comida e ao buffet, críticas ao atendimento). Vale negociar, junto com a entrega do ponto, a transferência do perfil do Google e do Instagram, ou ao menos um post de passagem de bastão. Como o Ricardinho entra na sociedade, a conversa fica mais fácil. Decidir também se a comunicação de transição cita a Oca (recomendado nos primeiros 2 meses: "a cozinha da antiga Oca agora é Comuna").
+1. **Perfis de outras empresas no Google Maps.** Se continuar ativo um perfil de outra empresa no mesmo endereço, a Comuna não interage com ele (não reivindica, não sugere edição, não responde avaliações). Como tratar isso fica com a frente societária e o advogado.
 2. **Designer.** Quem redesenha o logo em vetor e fecha este manual? Freelancer local ou estúdio? (Ver orçamento nas aplicações.)
 3. **Logo final.** Seguimos com o estudo do concept book como base (recomendado, para ganhar tempo) ou abrimos uma rodada de alternativas?
