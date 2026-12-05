@@ -1,8 +1,8 @@
 # Comuna | Modelo de negócio e evolução
 
-Versão 1, 05/12/2026. Documento de trabalho para discussão com os sócios.
+Versão 1.1, 05/12/2026 (atualizada com o horário real da operação e com a informação de que cozinha e buffet não ficam no ponto). Documento de trabalho para discussão com os sócios.
 
-> **Resumo.** A Comuna reabre em janeiro operando como o restaurante anterior operava: **café e almoço em buffet**, com o mesmo cardápio base, o mesmo horário e parte do time que já conhece a casa (com o Ricardinho como sócio operador). O que muda na reabertura é só o necessário para operar com segurança e com a nova marca. As melhorias entram depois, uma camada por vez, cada uma com um gatilho claro para começar: **(1) café na praça**, **(2) marmitas para levar e marmitas fit**, **(3) eventos e coffee breaks da Aldeia**, **(4) delivery e dark kitchen no contraturno**, **(5) marmitas congeladas**. Novos pratos entram de forma contínua, testados no próprio buffet. A lógica é usar primeiro a capacidade que já está paga (a cozinha fica parada depois das 15h) antes de investir em capacidade nova.
+> **Resumo.** A Comuna reabre em janeiro operando como o restaurante anterior operava: **café e almoço em buffet**, com o mesmo cardápio base, o mesmo horário e parte do time que já conhece a casa (com o Ricardinho como sócio operador). O que muda na reabertura é só o necessário para operar com segurança e com a nova marca. As melhorias entram depois, uma camada por vez, cada uma com um gatilho claro para começar: **(1) café na praça**, **(2) marmitas para levar e marmitas fit**, **(3) eventos e coffee breaks da Aldeia**, **(4) noite e fim de semana: delivery, dark kitchen e locação do espaço para eventos**, **(5) marmitas congeladas**. Novos pratos entram de forma contínua, testados no próprio buffet. A lógica é usar primeiro a capacidade que já está paga (hoje a operação funciona de segunda a sexta, das 7h às 18h, e a cozinha fica parada à noite e no fim de semana) antes de investir em capacidade nova.
 
 ---
 
@@ -38,6 +38,10 @@ O restaurante anterior operava como **Oca Cozinha e Café**, no mesmo endereço.
 
 ## 2. Fase 1: reabertura (janeiro a março de 2027)
 
+### Horário da fase 1
+
+O mesmo de hoje: **segunda a sexta, das 7h às 18h**, com café da manhã, almoço em buffet e café da tarde. Sem noite e sem fim de semana na fase 1.
+
 ### O que a Comuna vende na fase 1
 
 | Linha | Como funciona | Observação |
@@ -52,7 +56,7 @@ Separadas entre o que impede a reabertura e o que só melhora.
 
 **Obrigatórias (sem elas não abre):**
 - Licenças no novo CNPJ: alvará, licença sanitária e Corpo de Bombeiros (frente C do plano).
-- Cozinha remontada e funcionando: fogão, coifa e exaustão, refrigeração, pia, caixa de gordura, gás. Depende do que fica no imóvel após a vistoria.
+- Cozinha remontada e funcionando: fogão, coifa e exaustão, refrigeração, pia, caixa de gordura, gás. **Cozinha e buffet não ficam no ponto**, então boa parte terá de ser reposta (garimpo de usados em andamento, ver frente de compras). É o maior item de CAPEX e de prazo da fase 1.
 - Buffet com réchauds e balcão refrigerado em condições, balança aferida (se for por quilo).
 - Sistema de caixa e balança funcionando (frente de sistemas).
 - Mobiliário suficiente para a capacidade que operava antes, com o que ficar no ponto mais o garimpo.
@@ -117,7 +121,18 @@ Não estava na lista desta semana, mas estava no conceito e tem a melhor relaç�
 - **Indicador:** eventos por mês, receita B2B.
 - **Prazo sugerido:** a partir de março. Os coffee breaks podem começar antes, porque saem da mesma cozinha.
 
-### Camada 4: Delivery e dark kitchen
+### Camada 4: Noite e fim de semana (delivery, dark kitchen e locação para eventos)
+
+Hoje o espaço e a cozinha ficam fechados depois das 18h e no fim de semana. Esta camada abre esse tempo de duas formas, que devem ser planejadas juntas porque disputam a mesma cozinha, o mesmo salão e a mesma equipe:
+
+- **Locação do espaço para eventos** à noite e no fim de semana (aniversários, confraternizações, eventos corporativos, eventos da Aldeia). Pode ser só locação do espaço ou locação com alimentação feita pela Comuna.
+- **Delivery e dark kitchen** no jantar e no fim de semana, saindo da mesma cozinha.
+
+Regras de convivência a definir antes de começar: em noite de evento a dark kitchen opera ou fecha? Quem fica responsável pelo espaço (abertura, segurança, limpeza)? O condomínio e o contrato do ponto permitem eventos à noite e no fim de semana (barulho, horário, lotação)? O alvará e o certificado dos Bombeiros cobrem esse uso e essa lotação?
+
+A lição do Dia dos Namorados da Oca vale aqui: começar com eventos fechados e previsíveis (empresas e Aldeia), com número de pessoas e cardápio definidos antes, e só depois abrir datas para o público.
+
+#### Delivery e dark kitchen
 
 Aqui é importante separar duas coisas que costumam ser tratadas juntas:
 
@@ -144,7 +159,8 @@ Por isso o delivery só faz sentido se usar mão de obra e estrutura que já est
 - **Investimento:** baixo em equipamento; o custo real é o turno de jantar (cozinheiro, auxiliar) e marketing no aplicativo.
 - **Depende de:** sistema que integre o iFood ao caixa e ao estoque; CNAE compatível com delivery (validar com contador na abertura do CNPJ, para não ter que alterar depois).
 - **Indicador:** pedidos por noite, margem de contribuição por pedido, nota no aplicativo, custo do turno.
-- **Prazo sugerido:** delivery do almoço em abril ou maio; dark kitchen no segundo semestre.
+- **Indicador da locação:** eventos por mês, receita por evento, custo de equipe e limpeza por evento.
+- **Prazo sugerido:** delivery do almoço em abril ou maio; locação para eventos fechados e dark kitchen no segundo semestre, com um cronograma conjunto desenhado junto com a operação.
 
 ### Camada 5: Marmitas congeladas
 
@@ -189,7 +205,7 @@ Se houver pontos, a mudança é mobiliário e pode ir para janeiro. Se exigir ob
 | Fev a mar | Café na praça; dias temáticos no buffet; coffee breaks da Aldeia | Balcão frontal, barista |
 | Mar a abr | Marmita porcionada e linha fit; Casa para reuniões e eventos | Nutricionista, embalagens, mobiliário da Casa |
 | Abr a mai | Delivery do almoço (iFood e WhatsApp) | Integração do sistema com o iFood |
-| 2º semestre | Dark kitchen no jantar (uma marca); marmitas congeladas e Mercearia | Turno de jantar, ultracongelador, rotulagem |
+| 2º semestre | Noite e fim de semana: locação para eventos fechados e dark kitchen no jantar (uma marca), num cronograma único; marmitas congeladas e Mercearia | Turno de noite e fim de semana, regras de uso do espaço, ultracongelador, rotulagem |
 
 As datas são indicativas. Cada camada só começa quando o gatilho dela for atingido.
 
@@ -208,10 +224,10 @@ As datas são indicativas. Cada camada só começa quando o gatilho dela for ati
 
 ## 7. Perguntas para o Ricardinho e os sócios
 
-Estes dados destravam o plano financeiro e a ordem das camadas:
+A pauta completa da reunião com o Ricardinho, consolidando todas as frentes, está em [pauta-reuniao-ricardinho.md](pauta-reuniao-ricardinho.md). Estas são as que afetam diretamente o modelo de negócio:
 
 1. Quantas refeições por dia o restaurante fazia, em média, e qual era o preço (por quilo ou fixo) e o ticket médio?
-2. Qual era o horário de funcionamento e quanto o café vendia fora do almoço?
+2. Quanto o café vende fora do almoço (7h às 11h30 e 14h às 18h)?
 3. O restaurante já vendia marmita, para viagem ou por delivery? Em qual aplicativo, e quanto representava?
 4. Quais pratos vendiam mais e quais davam mais sobra?
 5. Qual era o CMV e quanto se desperdiçava por dia?

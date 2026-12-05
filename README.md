@@ -21,3 +21,4 @@ Meta atual: soft opening em 18/01/2027 e inauguração oficial em 01/02/2027 (ve
 
 - [Plano do projeto e cronograma](plano/plano-e-cronograma.md)
 - [Modelo de negócio e evolução](negocio/modelo-de-negocio-e-evolucao.md)
+- [Pauta da reunião com o Ricardinho](negocio/pauta-reuniao-ricardinho.md)
