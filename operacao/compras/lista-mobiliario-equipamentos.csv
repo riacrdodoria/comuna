@@ -21,30 +21,34 @@ C19;Cozinha;Balança de recebimento (plataforma);Até 150 kg;1;P0;Novo;300;800;5
 C20;Cozinha;Cubas GN e tampas;Inox, tamanhos variados;60;P0;Usado ou novo;40;100;60;150;Comprar;Servem para buffet e cozinha
 C21;Cozinha;Panelas, utensílios e facas;Kit cozinha;1;P0;Novo;4000;8000;6000;8000;Comprar;Lote único, comprar novo com o chef
 C22;Cozinha;Carro de transporte inox;Com prateleiras;2;P1;Usado;300;800;700;1300;Comprar;
+C23;Cozinha;Conversão dos equipamentos a gás;Troca de injetores para gás natural (a maioria dos usados vem para GLP);8;P0;Técnico de gás;150;400;250;400;Comprar;Confirmar se o ponto usa gás natural encanado da Compagás ou GLP em cilindros/tanque. Se for GLP, este item cai
 B01;Buffet;Balcão térmico quente;8 a 10 cubas, com protetor salivar;2;P0;Inventário > usado;3000;7000;4500;12000;Comprar;OLX Curitiba dez/26: balcão a R$ 3.800, linha completa a R$ 16.900
 B02;Buffet;Balcão refrigerado (saladas);8 a 10 cubas;1;P0;Inventário > usado;3000;7000;3500;12000;Comprar;
 B03;Buffet;Balcão neutro / sobremesas refrigerado;;1;P0;Inventário > usado;2000;5000;3000;8000;Comprar;
 B04;Buffet;Balança de self-service integrada ao PDV;Homologada pelo Inmetro, com selo do IPEM;2;P0;Novo;800;2000;2500;3500;Comprar;Comprar nova ou usada só com selo de verificação válido. Precisa conversar com o sistema que for contratado
 B05;Buffet;Aquecedor de pratos;;1;P1;Usado;1500;3000;2000;4500;Comprar;
 B06;Buffet;Louças, pratos, talheres e copos;Para 250 lugares + reposição;1;P0;Novo;8000;8000;8000;8000;"Comprar (louças sem confirmação; considerar reposição total)";Orçamento do concept book. O que ficar do anterior reduz
-S01;Salão;Cadeiras (salão interno e frontal);Resistentes, empilháveis de preferência, paleta do concept book;80;P0;Usado em lote;80;200;120;350;Verificar no inventário;OLX Curitiba dez/26: R$ 125 a R$ 199 por cadeira. Quantidade depende do que fica
-S02;Salão;Mesas 2 e 4 lugares;Madeira maciça ou tampo laminado;20;P0;Usado em lote;150;500;300;900;Verificar no inventário;
-S03;Salão;Mesa Grande coletiva;3 a 4 m, madeira de demolição;1;P1;Garimpo ou marcenaria;2000;5000;3000;8000;Comprar;Ambiente Mesa Grande do concept book
-S04;Salão;Poltronas e sofás (Varanda);Brechó;6;P1;Brechó / usado;200;800;400;2000;Comprar;
-S05;Salão;Cadeirão infantil;;2;P0;Usado;100;250;150;400;Comprar;
-S06;Salão;Estação de talheres / aparador;;2;P0;Usado ou marcenaria;300;1000;600;1500;Comprar;
-E01;Externo;Mesas e cadeiras do pátio;Metal ou material de área externa, 52 lugares;1;P0;Inventário > usado;3000;8000;5000;15000;Verificar no inventário;Valor do conjunto (13 mesas + 52 cadeiras)
-E02;Externo;Guarda-sóis;Base pesada;4;P1;Usado;300;1200;600;2000;Comprar;
-E03;Externo;Cordão de luz externo;Lâmpadas 2700 a 3000 K;1;P1;Novo;1000;2000;1500;2000;Comprar;
-K01;Café externo;Máquina de espresso 2 grupos;Profissional;1;P0;Comodato com torrefação > usado;0;15000;0;30000;Comprar;Pedir comodato a 3 torrefações de Curitiba em troca de consumo mínimo. Usado sai entre R$ 6 e 15 mil
-K02;Café externo;Moedor de café;Profissional;2;P0;Comodato com torrefação > usado;0;4000;0;6000;Comprar;Normalmente vem junto no comodato
-K03;Café externo;Balcão do café;Marcenaria ou balcão garimpado, com pia;1;P0;Garimpo + marcenaria;4000;10000;6000;15000;Comprar;Depende da planta nova. Precisa de ponto de água, esgoto e elétrica na frente
-K04;Café externo;Vitrine refrigerada (doces e salgados);;1;P0;Usado;2000;6000;3500;9000;Comprar;
-K05;Café externo;Refrigerador expositor de bebidas;Vertical;2;P0;Comodato com fornecedor de bebidas;0;0;0;5000;Comprar;Ambev, Coca-Cola e sorveterias costumam ceder em comodato
-K06;Café externo;Equipamentos menores (chapa, forno elétrico, liquidificador);;1;P0;Usado ou novo;500;2000;1200;3000;Comprar;
-K07;Café externo;Purificador / filtro de água;Para a máquina de café;1;P0;Novo;500;1500;800;1500;Comprar;
-K08;Café externo;Banquetas de balcão;;8;P1;Usado;80;250;150;400;Comprar;
-K09;Café externo;Máquina de gelo;30 a 60 kg/dia;1;P1;Usado;2000;6000;2400;9000;Verificar no inventário;
+S01;Salão · Cantina;Cadeiras da Cantina;Salão frontal (134 m², cerca de 68 lugares). Madeira ou bistrô, um modelo para o ambiente;68;P0;Lote usado;80;200;120;350;Verificar no inventário;Lote do Rebouças (70 cadeiras + 22 mesas) cobre a Cantina inteira
+S02;Salão · Cantina;Mesas da Cantina;2 e 4 lugares;17;P0;Lote usado;150;500;300;900;Verificar no inventário;Idem lote do Rebouças
+S07;Salão · Mesa Grande;Cadeiras ou bancos da Mesa Grande;Área intermediária (53 m², cerca de 40 lugares). Outro modelo, ex.: Tiffany de ferro ou madeira escura;40;P0;Lote usado;75;200;120;350;Verificar no inventário;Candidatos: 70 Tiffany de ferro (SJP) ou lote de madeira escura do Sítio Cercado
+S03;Salão · Mesa Grande;Mesas coletivas;3 a 4 m, madeira maciça ou de demolição (ou mesas comuns unidas no início);3;P0;Garimpo ou marcenaria;900;5000;2000;8000;Comprar;Mesa rústica maciça vista a R$ 2.600 (Pinheirinho)
+S04;Salão · Varanda;Poltronas e sofás (Varanda);Brechó;6;P1;Brechó / usado;200;800;400;2000;Comprar;
+S08;Salão · Casa;Cadeiras estofadas da Casa;Área posterior (47 m², 12 a 16 lugares), sala de reunião;16;P1;Usado;150;400;200;600;Verificar no inventário;A Casa entra depois da abertura
+S09;Salão · Casa;Mesa de reunião da Casa;Para 12 a 16 pessoas;1;P1;Garimpo ou marcenaria;1000;5000;2500;8000;Comprar;
+S05;Salão · geral;Cadeirão infantil;;2;P0;Usado;100;250;150;400;Comprar;
+S06;Salão · geral;Estação de talheres / aparador;;2;P0;Usado ou marcenaria;300;1000;600;1500;Comprar;
+E01;Praça (pátio);Mesas e cadeiras da Praça;Metal ou material de área externa, 52 lugares;1;P0;Inventário > usado;3000;8000;5000;15000;Verificar no inventário;Valor do conjunto (13 mesas + 52 cadeiras)
+E02;Praça (pátio);Guarda-sóis;Base pesada;4;P1;Usado;300;1200;600;2000;Comprar;
+E03;Praça (pátio);Cordão de luz externo;Lâmpadas 2700 a 3000 K;1;P1;Novo;1000;2000;1500;2000;Comprar;
+K01;Café (Praça);Máquina de espresso 2 grupos;Profissional;1;P0;Comodato com torrefação > usado;0;15000;0;30000;Comprar;Pedir comodato a 3 torrefações de Curitiba em troca de consumo mínimo. Usado sai entre R$ 6 e 15 mil
+K02;Café (Praça);Moedor de café;Profissional;2;P0;Comodato com torrefação > usado;0;4000;0;6000;Comprar;Normalmente vem junto no comodato
+K03;Café (Praça);Balcão do café;Marcenaria ou balcão garimpado, com pia;1;P0;Garimpo + marcenaria;4000;10000;6000;15000;Comprar;Depende da planta nova. Precisa de ponto de água, esgoto e elétrica na frente
+K04;Café (Praça);Vitrine refrigerada (doces e salgados);;1;P0;Usado;2000;6000;3500;9000;Comprar;
+K05;Café (Praça);Refrigerador expositor de bebidas;Vertical;2;P0;Comodato com fornecedor de bebidas;0;0;0;5000;Comprar;Ambev, Coca-Cola e sorveterias costumam ceder em comodato
+K06;Café (Praça);Equipamentos menores (chapa, forno elétrico, liquidificador);;1;P0;Usado ou novo;500;2000;1200;3000;Comprar;
+K07;Café (Praça);Purificador / filtro de água;Para a máquina de café;1;P0;Novo;500;1500;800;1500;Comprar;
+K08;Café (Praça);Banquetas de balcão;;8;P1;Usado;80;250;150;400;Comprar;
+K09;Café (Praça);Máquina de gelo;30 a 60 kg/dia;1;P1;Usado;2000;6000;2400;9000;Verificar no inventário;
 M01;Mercearia;Estantes metálicas / expositores;Estilo industrial;5;P1;Usado;300;800;500;1500;Comprar;Leilões de supermercado (gôndolas)
 I01;Iluminação;Pendentes industriais;Garimpados, 2700 a 3000 K;24;P1;Garimpo;80;300;120;500;Comprar;
 D01;Dark kitchen e marmitas;Ultracongelador;3 a 5 GN para começar;1;P2;Usado;15000;25000;17000;37850;Comprar;OLX Curitiba dez/26: R$ 15 mil a R$ 25 mil usado, R$ 37.850 novo (Tramontina 5 esteiras). Indispensável para marmita congelada com segurança sanitária

@@ -2,7 +2,7 @@
 
 Versão de 05/12/2026 (revisada no mesmo dia: cozinha e buffet não ficam no ponto). Prazo para pedidos: **23/12/2026** (antes do recesso de fornecedores).
 
-> **Resumo (atualizado em 05/12, à noite).** A cozinha e o buffet **não ficam no ponto**: a reposição é quase total. Pelos preços que estamos vendo na OLX, só o que precisa estar pronto no soft opening (P0) custa cerca de **R$ 99 mil** (R$ 87 mil sem o café externo), contra R$ 83 mil que o orçamento preliminar reservava para cozinha, buffet, mobiliário, louças e iluminação. A lista completa, com inauguração e marmitas, chega a cerca de R$ 173 mil. O garimpo já começou: varremos cerca de 1.000 anúncios da Grande Curitiba e separamos 68 com link e preço. O mais promissor é um restaurante vendendo tudo no Rebouças (22 mesas, 70 cadeiras, bancadas inox, coifa, forno e fritadeira por R$ 10.500).
+> **Resumo (atualizado em 05/12, à noite).** A cozinha e o buffet **não ficam no ponto**: a reposição é quase total. O teto desta frente é de **R$ 60 a 100 mil**. No pior caso (nada do salão ficando), o soft opening (P0) custa cerca de R$ 109 mil a preço de usado. Com o lote do Rebouças, o P0 cabe em cerca de R$ 99 mil. Para chegar a R$ 60 a 70 mil, o café externo vai para a fase 2 e o resto vem de lotes garimpados (seção 3). O garimpo já começou: varremos cerca de 1.000 anúncios da Grande Curitiba e separamos 68 com link e preço. O mais promissor é um restaurante vendendo tudo no Rebouças (22 mesas, 70 cadeiras, bancadas inox, coifa, forno e fritadeira por R$ 10.500).
 
 Arquivos desta pasta:
 
@@ -32,35 +32,27 @@ Arquivos desta pasta:
 
 P2 não precisa ser pedido até 23/12. Mas, se aparecer um ultracongelador bom em leilão ou fechamento de restaurante antes disso, vale comprar: é o item mais caro da lista e o que mais varia de preço.
 
-## 3. Orçamento estimado
+## 3. Orçamento estimado e teto de R$ 60 a 100 mil
 
-A coluna **preço alvo** da planilha é o valor que consideramos razoável pagar por item usado, com base nos anúncios de Curitiba vistos em 05/12/2026. A faixa de usado (mínimo e máximo) continua na planilha para orientar a negociação.
+Teto definido pelo Ricardo em 05/12: **entre R$ 60 mil e R$ 100 mil** para esta frente.
 
-| Prioridade | Orçado a preço alvo |
+A coluna **preço alvo** da planilha é o valor que consideramos razoável pagar por item usado, com base nos anúncios de Curitiba vistos em 05/12/2026. A conta abaixo é o pior caso, **sem nada do salão ficando no ponto**. Quando a vistoria disser o que fica, basta preencher a coluna "Qtd que fica no ponto" na aba Necessidades e o total se ajusta sozinho.
+
+| Prioridade | Orçado a preço alvo (pior caso) |
 |---|---:|
-| P0 · soft opening (18/01) | R$ 98.900 |
-| P1 · inauguração (01/02) | R$ 42.680 |
+| P0 · soft opening | R$ 109.360 |
+| P1 · inauguração | R$ 45.380 |
 | P2 · dark kitchen e marmitas | R$ 31.700 |
-| **Total** | **R$ 173.280** |
+| **Total** | **R$ 186.440** |
 
-| Área | Orçado a preço alvo |
-|---|---:|
-| Cozinha | R$ 60.400 |
-| Buffet | R$ 30.500 |
-| Salão | R$ 22.500 |
-| Área externa (pátio) | R$ 8.900 |
-| Café externo | R$ 15.100 |
-| Mercearia | R$ 2.500 |
-| Iluminação | R$ 2.880 |
-| Dark kitchen e marmitas | R$ 30.500 |
+### Como caber no teto
 
-**Leitura:** o P0 passa cerca de R$ 16 mil do teto de R$ 83 mil (as linhas de cozinha, buffet, mobiliário, louças e iluminação do orçamento preliminar de R$ 100 mil). Para fechar a conta há três alavancas, nesta ordem:
+| Cenário | P0 estimado | O que precisa acontecer |
+|---|---:|---|
+| **Teto de R$ 100 mil** | cerca de R$ 99 mil | Fechar o lote do Rebouças (economiza cerca de R$ 10 mil contra comprar item a item). Café externo entra completo, com máquina em comodato |
+| **Meta de R$ 60 a 70 mil** | cerca de R$ 65 a 70 mil | Tudo acima, mais: café externo na fase 2 (−R$ 11,5 mil); mobília do pátio ficando no ponto (−R$ 5 mil); Mesa Grande com mesas comuns unidas no início e cadeiras Tiffany do lote de São José dos Pinhais (−R$ 6 mil); louças, utensílios e cubas em lote garimpado (−R$ 6 mil); balcão de sobremesas trocado por mesa neutra (−R$ 3 mil) |
 
-1. **Lotes:** o lote do Rebouças sozinho cobre cerca de R$ 15 mil da planilha a preço alvo e custa R$ 10.500 pedidos.
-2. **Mobiliário que fica:** se parte das 80 cadeiras e 20 mesas do salão já estiver no ponto, o P0 cai até R$ 15 mil.
-3. **Café externo para a fase 2** (recomendação da frente de licenças): tira R$ 11.500 do P0.
-
-Se nada disso acontecer, o teto precisa subir na modelagem financeira. A aba Resumo da planilha mostra esse saldo contra o teto em tempo real (o teto é uma célula editável).
+Abaixo de R$ 60 mil só fecha se boa parte das mesas e cadeiras do salão ficar no ponto. P1 e P2 ficam fora do teto e entram com o caixa da operação.
 
 ### Itens que podem sair de graça (comodato)
 
@@ -68,6 +60,19 @@ Se nada disso acontecer, o teto precisa subir na modelagem financeira. A aba Res
 - **Expositores de bebidas:** Ambev, Coca-Cola e marcas de sorvete costumam ceder refrigeradores com a marca deles. Avaliar se a marca no equipamento conflita com a identidade da Comuna.
 
 ## 4. Onde garimpar em Curitiba
+
+### Mobiliário por ambiente (a vila da Comuna)
+
+As cadeiras podem ser misturadas: cada ambiente do concept book ganha um modelo, o que deixa o garimpo bem mais barato e combina com a ideia de vila. A lista da planilha está separada assim:
+
+| Ambiente | Onde fica na planta R02 | Lugares | Cadeira sugerida | Candidato no garimpo |
+|---|---|---:|---|---|
+| Praça | Pátio descoberto | 52 | Metal ou material de área externa | Mobília atual do pátio, se ficar |
+| Café | Frente, servindo a praça | cerca de 18 | Banquetas de balcão + bistrô | Balcão de bar de época (R$ 6.500) |
+| Cantina | Salão frontal, 134 m² | cerca de 68 | Madeira ou bistrô | Lote do Rebouças: 70 cadeiras + 22 mesas |
+| Mesa Grande | Área intermediária, 53 m² | cerca de 40 | Tiffany de ferro ou madeira escura, em mesas coletivas | 70 Tiffany (São José dos Pinhais) ou 60 de madeira escura (Sítio Cercado); mesa rústica maciça (R$ 2.600) |
+| Varanda | Lounge | 6 poltronas | Poltronas de brechó | Poltronas de imbuia restauradas (Guabirotuba) |
+| Casa | Área posterior, 47 m² | 12 a 16 | Estofadas, sala de reunião (P1) | A buscar |
 
 ### 4.0 Garimpo em andamento (anúncios vistos em 05/12)
 
@@ -121,7 +126,7 @@ Anúncios somem rápido. Antes de visitar, confirmar por mensagem na própria OL
 Regra geral: **pagar só depois de testar ligado**, de preferência com um técnico para itens acima de R$ 3 mil. Pedir recibo com descrição, número de série e valor (vira patrimônio da empresa).
 
 - **Refrigeração (geladeiras, freezers, balcões frios, ultracongelador):** ligar e medir temperatura depois de 2 horas; ouvir o compressor; ver borrachas das portas, ferrugem no gabinete, gás usado e voltagem.
-- **Gás (fogões, chapas, fritadeiras, fornos):** confirmar se é alta ou baixa pressão e GLP ou gás natural, compatível com a rede do ponto; acender todos os queimadores; ver válvulas e registros.
+- **Gás (fogões, chapas, fritadeiras, fornos):** o Ricardo informou gás natural da Compagás, com contêineres atrás do imóvel. Confirmar na vistoria se é gás natural encanado ou GLP em tanque, e a pressão da rede. A maioria dos equipamentos usados à venda vem regulada para GLP e precisa trocar os injetores para gás natural (item C23 da planilha, cerca de R$ 250 por equipamento com técnico). Acender todos os queimadores; ver válvulas e registros.
 - **Elétrica:** conferir voltagem (127 V, 220 V ou trifásico) contra o quadro do ponto. Forno combinado, lava-louças e ultracongelador quase sempre pedem trifásico.
 - **Inox:** preferir inox 304 em bancadas que tocam alimento; testar com ímã (o 304 quase não atrai).
 - **Balança de self-service:** precisa ser homologada pelo Inmetro e ter selo de verificação do IPEM-PR válido. Conferir também se conversa com o sistema de PDV que for escolhido. Na dúvida, comprar nova.
