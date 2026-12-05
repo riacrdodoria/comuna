@@ -6,7 +6,10 @@
 
 - Restaurante no térreo da Aldeia Coworking (Av. Cândido de Abreu, 381, Centro Cívico, Curitiba). A **Aldeia Coworking já é a locatária do imóvel**.
 - Até agora funcionava ali a **Oca Cozinha** (café + almoço em buffet). Os atuais donos entregam o ponto em 16 ou 18/12/2026. Reabertura em janeiro de 2027 com o nome **Comuna**, inicialmente com a mesma operação, e depois dark kitchen, marmitas e café na área externa.
-- O **Ricardinho**, administrador da Oca, será o operador do novo negócio. Parte dos funcionários da Oca deve continuar.
+- O **Ricardinho**, administrador da Oca, será o operador do novo negócio. Parte dos funcionários da Oca deve continuar. **Os outros dois sócios da Oca ainda não sabem** da transição.
+- A cozinha e o buffet saem com a Oca; a Comuna repõe os equipamentos (compra de usados).
+- **Aldeia:** lucro real, faturamento de cerca de R$ 4,5 milhões por ano. Paga R$ 15 mil de aluguel, cerca de R$ 24 a 25 mil com IPTU e encargos. A cessão à OpCo seria repasse desse custo.
+- O CNPJ da OpCo será aberto **depois de 18/12**.
 
 ## Modelo desejado pelos sócios
 
@@ -27,11 +30,11 @@
 
 ## Pontos em que precisamos da sua opinião
 
-1. **Simples x conversão.** Aldeia como sócia PJ exclui a OpCo do Simples (LC 123, art. 3º, §4º, I). Opções: (a) cláusula para converter em nome do Ricardo PF (checar art. 3º, §4º, IV, conforme regime e faturamento da Aldeia); (b) usar o contrato de **investidor-anjo** (LC 123, art. 61-A e seguintes), que admite investidor PJ, mantém o Simples e permite remuneração de até 50% dos lucros, mas sem voto ou gerência; (c) aceitar a saída do Simples na conversão.
+1. **Simples x participação da Aldeia.** Com a Aldeia no lucro real e faturando R$ 4,5 milhões, a participação dela (art. 3º, §4º, I) ou do Ricardo PF (art. 3º, §4º, IV, soma de receitas) tira a OpCo do Simples. Restam: (a) **contrato de investidor-anjo** (LC 123, art. 61-A e seguintes), que admite investidor PJ, mantém o Simples e permite até 50% dos lucros, sem voto ou gerência; ou (b) aceitar o Lucro Presumido e fazer a Aldeia sócia de direito. Qual o senhor recomenda?
 2. **Grupo econômico (CLT, art. 2º, §§2º e 3º)** entre Aldeia e OpCo, dado o nível de controle pretendido. Até onde podem ir os vetos e a gestão administrativa sem agravar esse risco?
 3. **Interposta pessoa / sócio oculto** (LC 123, art. 29): como garantir que a autonomia e a participação econômica do Ricardinho sejam reais e documentadas.
 4. **Equilíbrio do acordo com o Ricardinho:** preço da opção de compra (*good leaver* x *bad leaver*), período mínimo antes do exercício sem justa causa, gatilho objetivo do pró-labore, não concorrência.
-5. **Sucessão da Oca Cozinha** (CLT, arts. 10, 448 e 448-A; CTN, art. 133): roteiro de rescisão pela Oca e readmissão pela OpCo, compra de ativos avulsos em vez de trespasse, certidões, processos em andamento, cláusula de indenização, e o vínculo do Ricardinho com a Oca (empregado, administrador ou sócio).
+5. **Sucessão da Oca Cozinha** (CLT, arts. 10, 448 e 448-A; CTN, art. 133). Roteiro proposto em [estrategia-anti-sucessao.md](estrategia-anti-sucessao.md): distrato Aldeia–Oca com retirada de todos os bens e sem transferência de fundo de comércio, quitação e indenização; retirada formal do Ricardinho da Oca, se for sócio; demissão pela Oca e contratação posterior pela OpCo; CNPJ, contratos e canais digitais novos. Ponto delicado: os sócios da Oca ainda não sabem; precisamos da sua orientação sobre o momento e a forma de comunicar, por causa do dever de lealdade do Ricardinho e do risco de alegação de fraude.
 6. **Sublocação:** o contrato de locação da Aldeia permite? Precisamos da anuência do proprietário (Lei 8.245, art. 13)?
 7. **Serviço administrativo pago com participação no resultado:** risco de requalificação como sociedade de fato (sócio oculto ou conta de participação), somado ao mútuo conversível e aos vetos. Faz sentido usar percentual da receita, ou fixo mais variável sobre a receita, em vez de percentual do lucro?
 8. **Mútuo entre PJs:** juros, IOF e tratamento contábil (com o contador).
@@ -42,4 +45,4 @@ Contrato social da OpCo; mútuo conversível ou contrato de investidor-anjo; aco
 
 ## Prazos
 
-CNPJ da OpCo aberto até 15/12; due diligence da Oca até 16/12; contratos assinados antes do soft opening, previsto para 18/01/2027.
+Due diligence da Oca e distrato até a entrega do ponto (16-18/12); CNPJ da OpCo aberto logo depois de 18/12, com licenças protocoladas em seguida; contratos assinados antes do soft opening, previsto para 18/01/2027.
