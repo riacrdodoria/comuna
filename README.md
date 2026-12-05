@@ -20,4 +20,4 @@ Meta atual: soft opening em 18/01/2027 e inauguração oficial em 01/02/2027 (ve
 ## Documentos principais
 
 - [Plano do projeto e cronograma](plano/plano-e-cronograma.md)
-- [Estrutura societária (rascunho)](societario/estrutura-societaria.md)
+- [Estrutura societária](societario/estrutura-societaria.md) e [resumo para o advogado](societario/resumo-para-advogado.md)

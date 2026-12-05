@@ -1,129 +1,101 @@
-# Comuna | Estrutura societária (rascunho v0)
+# Comuna | Estrutura societária (v1)
 
-Versão de 05/12/2026. **Rascunho para discussão**, ainda sem as ideias do Ricardo incorporadas. Não substitui a revisão de advogado e contador antes de assinar.
+Versão de 05/12/2026, já com o modelo proposto pelo Ricardo. **Documento de trabalho para validar com o Dr. Alberto (jurídico) e com o contador.** Resumo para levar ao advogado: [resumo-para-advogado.md](resumo-para-advogado.md).
 
-> **Resumo.** A recomendação inicial é uma **sociedade limitada (LTDA) nova, só com pessoas físicas, no Simples Nacional**, com o Ricardo como sócio investidor e o Ricardinho como sócio operador. Como a lei não deixa o Ricardinho "pagar" cotas com trabalho, a parte dele vem por **cotas com vesting** (ele as ganha com tempo e metas) e/ou por uma **divisão de lucro em cascata** (o capital é devolvido primeiro, depois o lucro se divide de forma mais igual). Tudo isso fica amarrado num **acordo de sócios**. O maior risco jurídico desta frente não é a escolha do tipo de empresa: é a **sucessão** da empresa anterior (dívidas trabalhistas e tributárias), porque vamos operar o mesmo negócio, no mesmo ponto, com parte do mesmo time e com o ex-administrador como sócio.
+> **Resumo.** O modelo do Ricardo funciona e tem uma lógica boa: a operação fica num CNPJ do Ricardinho, que emprega o time, e a Aldeia Coworking financia (mútuo conversível), presta apoio administrativo e mantém o controle por meio dos **ativos que fazem o restaurante existir**: o ponto, a marca Comuna, os equipamentos e os contratos. Isso é o que torna a troca de operador fácil no futuro. Há três cuidados centrais: (1) quando o mútuo for convertido, **a Aldeia como sócia PJ tira a operação do Simples Nacional**; (2) controle forte da Aldeia sem ser sócia pode ser lido como **grupo econômico** (responsabilidade trabalhista solidária) ou como **sócio oculto/interposta pessoa** (exclusão do Simples); (3) a operação nova é uma continuação da **Oca Cozinha** (mesmo ponto, mesmo tipo de negócio, parte do time e o ex-administrador como titular), então o risco de **sucessão** de dívidas é alto e precisa ser tratado antes da abertura.
 
-## 1. Premissas
+## 1. O modelo proposto pelo Ricardo
 
-- O ponto é entregue em 16 ou 18/12/2026, com reabertura em janeiro de 2027.
-- A operação recomeça muito parecida com a anterior (café + almoço em buffet) e depois ganha camadas: dark kitchen, marmitas (congeladas e fit), novos pratos e café na área externa, servindo a praça.
-- O Ricardinho, administrador do restaurante anterior, entra como sócio da nova empresa.
-- A maior parte do investimento inicial (CAPEX preliminar de R$ 100 mil mais capital de giro) deve vir do Ricardo. **A confirmar.**
+| Peça | Como fica |
+|---|---|
+| **OpCo (operadora)** | CNPJ novo em nome do Ricardinho. Opera o restaurante e é a empregadora do time. |
+| **Aldeia Coworking** | Já é a locatária do imóvel. Aporta o dinheiro via **mútuo conversível**. Presta **serviço de apoio administrativo e de escritório** à OpCo (atividade que já está no CNPJ da Aldeia). |
+| **Dinheiro** | O Ricardo aporta pela Aldeia. O aporte é **repago com a geração de caixa** do restaurante. |
+| **Divisão final** | Depois do repagamento, **50% Aldeia e 50% Ricardinho**. |
+| **Remuneração do Ricardinho** | Pró-labore só quando a operação gerar caixa para isso, compatível com o cargo. |
+| **Objetivos da Aldeia** | Controle quase operacional do restaurante e do negócio, e **troca de operador fácil** se um dia o Ricardinho sair. |
+| **Jurídico** | Estruturação pelo escritório do Dr. Alberto. |
 
-## 2. Tipo de empresa e regime tributário
+O restaurante anterior era a **Oca Cozinha** (no Google Maps). A operação volta com o nome Comuna.
 
-| Opção | Quando faz sentido | Observações |
-|---|---|---|
-| **LTDA com 2 ou mais sócios PF** (recomendada) | Sócios com papéis diferentes (capital e operação) | Responsabilidade limitada ao capital; aceita acordo de sócios, cotas preferenciais e distribuição desproporcional de lucros |
-| SLU (limitada unipessoal) | Se o Ricardinho entrar só depois, via opção de compra | Simples para abrir já, mas a entrada dele vira uma alteração contratual futura |
-| S.A. fechada | Se no futuro houver vários investidores ou captação | Custo de manutenção (publicações, livros) não compensa agora |
+## 2. Arquitetura recomendada: "a Aldeia é dona dos ativos, a OpCo opera"
 
-**Regime: Simples Nacional, a ser validado com o contador.**
-- Limite de receita bruta de R$ 4,8 milhões por ano (sublimite de R$ 3,6 milhões para ICMS/ISS dentro do Simples).
-- Reforma tributária: a partir de 2027 a empresa do Simples pode optar pelo regime "híbrido" (IBS/CBS fora do DAS). Bares e restaurantes têm redução de 40% de IBS/CBS no regime específico, válida para o que é preparado na casa. O Sebrae avalia que o Simples segue sendo a melhor opção para a maioria dos restaurantes que vendem para pessoa física. Vale simular o híbrido para a frente B2B (coffee breaks e eventos da Aldeia, marmitas para empresas). [Fonte: Agência Sebrae](https://agenciasebrae.com.br/economia-e-politica/simples-ou-regime-hibrido-simulador-ajuda-bares-e-restaurantes-na-decisao/)
-- Empresa nova pode pedir o Simples logo após a abertura do CNPJ (prazo contado a partir das inscrições municipal e estadual). Abrir o CNPJ ainda em dezembro.
+A forma mais segura de dar controle à Aldeia e permitir troca de operador não é só pela participação societária. É deixar com a Aldeia tudo aquilo sem o qual a OpCo não funciona, e ceder o uso por contrato:
 
-**Três armadilhas que tiram a empresa do Simples (checar antes de definir o quadro):**
-1. **Sócio pessoa jurídica.** Se a parte do Ricardo (ou da Aldeia) entrar via holding ou empresa, a Comuna não pode ser do Simples. Por isso a recomendação é sócios pessoa física.
-2. **Sócio com mais de 10% de outra empresa fora do Simples**, quando a receita somada das duas passa de R$ 4,8 milhões.
-3. **Sócio de outra empresa do Simples**, quando a receita somada passa do limite. Precisamos listar as outras empresas do Ricardo (Aldeia, Incompany etc.) e as do Ricardinho, se houver.
-
-**CNAEs prováveis:** 5611-2/01 (restaurantes e similares), 5611-2/03 (lanchonetes, casas de chá e sucos), 5620-1/04 (fornecimento de alimentos preparados, para marmitas e dark kitchen), 5620-1/02 (serviços de alimentação para eventos), 4721-1/02 ou 4729-6/99 (Mercearia). Conferir com o contador para não perder enquadramento nem licença sanitária.
-
-## 3. Sócio investidor x sócio operador
-
-A lei proíbe, na LTDA, integralizar cotas com prestação de serviços (Código Civil, art. 1.055, §2º). O Ricardinho só pode receber cotas pagando por elas (mesmo que um valor baixo) ou ganhando-as ao longo do tempo. As formas usuais de resolver isso:
-
-| Mecanismo | Como funciona | Prós | Contras |
+| Ativo / alavanca | Fica com | Instrumento com a OpCo | Por que importa |
 |---|---|---|---|
-| **Vesting (opção de compra de cotas)** | Ricardinho ganha o direito de comprar X% por valor simbólico ao cumprir tempo e metas | Alinha incentivo; protege se ele sair cedo | Exige contrato bem escrito; cuidado para não parecer remuneração (risco trabalhista/fiscal) |
-| **Cotas compradas a valor nominal** | Ricardinho compra sua parte já no início, pagando o valor nominal (capital social baixo) | Simples; ele já é sócio de fato desde o dia 1 | Se sair cedo, leva as cotas, a menos que o acordo preveja recompra |
-| **Distribuição desproporcional de lucros** | Contrato social define que o lucro não segue a proporção das cotas | Remunera o trabalho sem mexer no controle | Precisa estar no contrato social e ser aprovada formalmente a cada distribuição |
-| **Pró-labore** | Remuneração mensal fixa pela gestão do dia a dia | Separa "salário de operador" de "lucro de sócio" | Tem INSS (11% do sócio); entra no custo fixo da operação |
+| **Ponto (imóvel)** | Aldeia (locatária) | Sublocação ou cessão de uso, com direito de rescisão em casos definidos | Sem ponto não há restaurante. **Exige consentimento escrito do proprietário** (Lei do Inquilinato, art. 13). |
+| **Marca Comuna** | Aldeia (registro no INPI) | Licença de uso de marca, com royalties simbólicos ou zero, revogável | O cliente e a reputação ficam com a Aldeia, não com o operador. |
+| **Equipamentos e mobiliário (CAPEX)** | Aldeia compra | Comodato ou locação de bens, com inventário | Se o operador sair, cozinha e salão ficam. Também tira parte do aporte do risco da OpCo. |
+| **Fichas técnicas, receitas e manuais de operação (POPs)** | Aldeia (titular do conteúdo, produzido sob contrato) | Licença de uso, com cláusula de confidencialidade e cessão de direitos do que o operador e o chef criarem | O cardápio e o padrão de produção ficam com a casa quando o operador ou o chef saem. |
+| **Sistemas, domínio, redes sociais, iFood, contas de fornecedores-chave** | Contas administradas pela Aldeia ou com titularidade compartilhada | Contrato de serviços administrativos | Evita que a troca de operador "leve junto" o canal de vendas. |
+| **Dinheiro** | Aldeia | Mútuo conversível com obrigações (covenants) | Dá direitos de informação, de veto e de vencimento antecipado. |
+| **Gestão administrativa e financeira** | Aldeia presta | Contrato de prestação de serviços administrativos (BPO) | Visibilidade diária de caixa, contas a pagar, folha e fiscal. |
+| **Cotas do Ricardinho** | Ricardinho | Opção de compra (call) a favor da Aldeia ou de quem ela indicar, mais penhor das cotas em garantia do mútuo | É o que permite **trocar o operador sem trocar o CNPJ**. |
 
-**Princípio recomendado:** separar três coisas que costumam se misturar e gerar briga em restaurante:
-1. **Trabalho** é pago com **pró-labore** de mercado (o que se pagaria a um gerente).
-2. **Dinheiro investido** é devolvido primeiro, com prioridade sobre o lucro.
-3. **Lucro** depois disso é dividido conforme as cotas (incluindo as que o Ricardinho ganhou por vesting).
+**Por que trocar o operador pelas cotas, e não abrindo outro CNPJ:** alvará, licença sanitária, certificado dos Bombeiros, Simples, contratos de trabalho e cadastros ficam vinculados ao CNPJ. Se o próximo operador abrir outro CNPJ, tudo começa do zero (e o risco de sucessão se repete). Com a opção de compra, a Aldeia (ou o novo operador indicado por ela) compra as cotas do Ricardinho por um preço já definido, e a OpCo continua funcionando.
 
-## 4. Três desenhos possíveis (percentuais ilustrativos)
+## 3. O mútuo conversível
 
-**Modelo A: Investidor majoritário com vesting para o operador.**
-- Ricardo 75%, Ricardinho 25%. Ricardinho compra 10% no início pelo valor nominal e ganha mais 15% em 4 anos (cliff de 12 meses, depois mensal), metade por tempo e metade por metas (por exemplo, margem EBITDA e faturamento anual).
-- Bom quando o Ricardo põe todo o dinheiro e quer manter o controle.
+**Como desenhar (proposta para o Dr. Alberto):**
+- **Valor:** CAPEX que não for comprado diretamente pela Aldeia + capital de giro dos primeiros meses. Liberação em parcelas, contra orçamento aprovado.
+- **Repagamento por "cash sweep":** um percentual fixo do caixa livre mensal (por exemplo, 50% a 70%) vai para amortizar o mútuo antes de qualquer distribuição de lucro ao Ricardinho. Juros: zero ou baixos (o contador define, considerando IOF e a tributação dos juros na Aldeia).
+- **Conversão:** a Aldeia pode converter **a qualquer momento**, e obrigatoriamente em certos gatilhos (venda, entrada de terceiro, inadimplência), em **50% das cotas** da OpCo.
+- **O "50/50 depois do repagamento":** a proposta do Ricardinho é que a Aldeia receba o dinheiro de volta **e** fique com 50%. Juridicamente, isso se resolve com o mútuo (que é repago) mais um **direito de subscrever 50% das cotas pelo valor nominal** (bônus de subscrição), exercível a qualquer momento. Conversão e repagamento passam a ser coisas separadas, sem ambiguidade.
+- **Obrigações da OpCo (covenants):** orçamento anual aprovado pela Aldeia; aprovação prévia para dívidas, novos investimentos, novas linhas (dark kitchen, marmitas), contratações-chave, mudança de preço e de cardápio estrutural; envio de DRE mensal; acesso irrestrito aos sistemas e às contas bancárias; proibição de distribuir lucro acima do previsto.
+- **Vencimento antecipado:** saída do Ricardinho, descumprimento de covenants, inadimplência fiscal ou trabalhista, perda de licença.
+- **Garantias:** penhor das cotas do Ricardinho e cessão fiduciária de recebíveis de cartão.
 
-**Modelo B: Cascata (capital volta primeiro).** É o mais comum em restaurante com sócio operador.
-- Cotas 60/40 (ou 50/50). Até o investimento ser devolvido, o lucro distribuído vai 80% para o Ricardo e 20% para o Ricardinho. Depois do payback, segue a proporção das cotas.
-- Exemplo ilustrativo: aporte de R$ 200 mil e lucro distribuível de R$ 20 mil por mês. Ricardo recebe R$ 16 mil e Ricardinho R$ 4 mil por mês até os R$ 200 mil voltarem (cerca de 12 a 13 meses). Depois, com cotas 60/40, ficam R$ 12 mil e R$ 8 mil.
-- Bom quando os dois querem se sentir "sócios de verdade" e o investidor quer prioridade no retorno.
+**Problema da conversão e o Simples Nacional.** Enquanto a Aldeia for só credora, a OpCo pode ficar no Simples. Quando a Aldeia (pessoa jurídica) virar sócia, a OpCo **perde o Simples** (LC 123, art. 3º, §4º, I). Caminhos:
+1. **Converter em nome do Ricardo pessoa física** (cláusula que permite à Aldeia indicar quem recebe as cotas). Mas aí vale a regra seguinte: se o Ricardo tiver mais de 10% de uma empresa fora do Simples (a Aldeia, por exemplo) e a receita somada passar de R$ 4,8 milhões por ano, a OpCo também sai do Simples (art. 3º, §4º, IV). **Precisamos saber o regime e o faturamento da Aldeia.**
+2. **Não converter e usar o contrato de investidor-anjo** (LC 123, arts. 61-A e seguintes). Permite investidor pessoa jurídica, **não tira a empresa do Simples**, o aporte não conta como receita, e o investidor pode receber **até 50% dos lucros**, o que encaixa com o "meio a meio". Em troca, o investidor não é sócio e não tem voto nem gerência (o controle continua vindo pelos contratos da seção 2). Prazos e regras de resgate a confirmar com o Dr. Alberto.
+3. **Aceitar sair do Simples** (Lucro Presumido) quando a operação estiver madura, se a conta tributária fechar. O contador deve simular, inclusive com o regime de bares e restaurantes da reforma tributária (redução de 40% de IBS/CBS a partir de 2027).
 
-**Modelo C: Os dois aportam.**
-- Se o Ricardinho também colocar dinheiro (mesmo que menos), as cotas seguem o aporte e o trabalho dele entra como vesting adicional ou pró-labore.
+## 4. Tipo e regime da OpCo
 
-**Dinheiro do investidor: capital social ou empréstimo?** Parte do aporte pode entrar como **mútuo (empréstimo do sócio à empresa)** em vez de capital. A empresa devolve o mútuo antes de distribuir lucro, o que cria a cascata de forma simples e protege o investidor. Definir com o contador a proporção entre capital e mútuo.
+- **Início:** sociedade limitada unipessoal (SLU) do Ricardinho, no Simples Nacional, com contrato social já preparado para receber um segundo sócio (cláusulas de cotas preferenciais, distribuição desproporcional de lucros e regras de transferência).
+- **Alternativa a considerar:** LTDA desde o dia 1 com Ricardinho 50% e Ricardo PF 50% (sem mútuo conversível, só mútuo comum). É juridicamente mais transparente, porque o controle do Ricardo fica explícito como sócio, e reduz os riscos da seção 5. Depende da mesma checagem do Simples (regime e faturamento da Aldeia).
+- **CNAEs prováveis:** 5611-2/01 (restaurantes), 5611-2/03 (lanchonetes e cafés), 5620-1/04 (alimentos preparados, para marmitas e dark kitchen), 5620-1/02 (alimentação para eventos). Validar com o contador.
+- **Empresa nova:** pedir o Simples logo após as inscrições municipal e estadual. Abrir o CNPJ ainda em dezembro, antes da entrega do ponto.
 
-## 5. A Aldeia na estrutura
+## 5. Riscos para levar ao Dr. Alberto
 
-Se a Aldeia (ou a empresa dona do coworking) quiser participar, a entrada dela como sócia PJ impede o Simples. Alternativas sem participação societária:
-- Aluguel com parcela variável (percentual do faturamento acima de um piso).
-- Contrato comercial de parceria: benefícios para membros, coffee breaks e eventos da Aldeia com preço e prazo definidos, uso da Casa.
-- Participação via pessoa física de um sócio da Aldeia, se fizer sentido.
+1. **Grupo econômico (CLT, art. 2º, §§2º e 3º).** Aldeia financiando, administrando, sublocando, licenciando marca e com poder de veto pode ser vista como integrante do mesmo grupo econômico, e responder solidariamente por dívidas trabalhistas da OpCo. Na prática, a Aldeia deve assumir que esse risco existe e mitigá-lo com uma operação trabalhista em ordem (folha, FGTS, exames, jornada) que ela mesma acompanha via serviço administrativo.
+2. **Interposta pessoa / sócio oculto.** Se a Receita entender que a OpCo é, de fato, da Aldeia, com o Ricardinho como titular formal, pode haver **exclusão do Simples** (LC 123, art. 29) e cobrança retroativa. O desenho precisa deixar claro que o Ricardinho tem autonomia real na operação e participação econômica real.
+3. **Equilíbrio para o Ricardinho.** Ele assume a titularidade, as obrigações de empregador e a responsabilidade como administrador, sem pró-labore no início, e pode ser substituído por opção de compra. Para o acordo ser sustentável (e defensável), ele precisa de contrapartidas: preço justo na opção de compra (*good leaver* x *bad leaver*), prazo mínimo antes de a Aldeia poder exercer sem justa causa, pró-labore com gatilho objetivo, e indenização caso a Aldeia rescinda sem motivo.
+4. **Pró-labore e INSS.** Sócio que trabalha na empresa sem pró-labore pode ser questionado pela Receita. Ver com o contador um pró-labore mínimo desde o início.
+5. **Sucessão da Oca Cozinha.** Mesmo ponto, mesmo negócio, parte do time e o ex-administrador agora como titular. Risco de a OpCo (e, por grupo econômico, a Aldeia) responder por dívidas trabalhistas (CLT, arts. 10, 448 e 448-A) e tributárias (CTN, art. 133). Mitigações: não comprar o fundo de comércio da Oca; comprar ativos avulsos com nota, se houver; rescisão completa dos funcionários pela Oca e só depois admissão pela OpCo; certidões negativas da Oca (federal, estadual, municipal, CNDT, FGTS) e levantamento de processos trabalhistas; confirmar se o Ricardinho foi sócio ou administrador nomeado da Oca e se responde por dívidas dela; cláusula de indenização com os antigos donos.
+6. **Sublocação.** Confirmar que o contrato de locação da Aldeia permite sublocar ou ceder parte do imóvel, ou obter o consentimento do proprietário por escrito.
 
-## 6. Governança do dia a dia
+## 6. Contratos a preparar
 
-- **Administração:** o contrato social nomeia o(s) administrador(es). Sugestão: Ricardinho como administrador operacional e Ricardo como administrador, com **alçadas** (por exemplo, compras e contratos acima de R$ 5 mil, empréstimos, novos investimentos e contratações-chave exigem os dois).
-- **Decisões que exigem aprovação dos sócios** (listar no acordo): orçamento anual, CAPEX, novas linhas (dark kitchen, marmitas), endividamento, distribuição de lucros, entrada de novos sócios, venda de ativos, mudança de ponto.
-- **Rotina:** DRE mensal e reunião mensal de sócios com indicadores (faturamento, CMV, folha, ticket médio, margem). Fechamento de caixa diário com acesso dos dois sócios ao sistema.
-- **Política de distribuição:** reserva mínima de caixa (por exemplo, 2 meses de custo fixo) antes de qualquer distribuição.
-- **Dividendos:** a tributação de dividendos mudou em 2026 (retenção de IR sobre valores altos pagos à mesma pessoa física). Calibrar com o contador o equilíbrio entre pró-labore e lucros.
+| Contrato | Partes |
+|---|---|
+| Contrato social da OpCo (SLU ou LTDA) | Ricardinho (e Ricardo, se for LTDA) |
+| Mútuo conversível (ou contrato de investidor-anjo) | Aldeia e OpCo, com interveniência do Ricardinho |
+| Acordo de sócios / acordo de investimento (opção de compra, penhor de cotas, *good/bad leaver*, não concorrência, confidencialidade, impasse) | Aldeia, Ricardinho e OpCo |
+| Sublocação ou cessão de uso do ponto | Aldeia e OpCo (com anuência do proprietário) |
+| Licença de uso da marca Comuna | Aldeia e OpCo |
+| Comodato ou locação de equipamentos e mobiliário | Aldeia e OpCo |
+| Prestação de serviços administrativos | Aldeia e OpCo |
+| Instrumentos com a Oca Cozinha (compra de ativos, indenização, entrega do ponto) | Oca, Aldeia e/ou OpCo |
 
-## 7. Checklist do acordo de sócios
+## 7. Perguntas ainda abertas
 
-- [ ] Vesting: prazo, cliff, metas, aceleração em caso de venda
-- [ ] Saída do sócio: *good leaver* (saída amigável, recompra a valor justo) e *bad leaver* (justa causa, recompra a valor nominal ou com desconto)
-- [ ] Método de avaliação das cotas (múltiplo de EBITDA ou valor patrimonial, definido de antemão)
-- [ ] Direito de preferência na venda de cotas
-- [ ] Tag along e drag along
-- [ ] Opção de compra (call) e de venda (put)
-- [ ] Dedicação: carga e exclusividade do sócio operador
-- [ ] Não concorrência e não aliciamento de funcionários (prazo e raio)
-- [ ] Confidencialidade (receitas, fornecedores, fichas técnicas)
-- [ ] Aportes futuros e diluição de quem não acompanhar
-- [ ] Impasse (deadlock): mediação e, se necessário, mecanismo de compra e venda entre os sócios
-- [ ] Falecimento, incapacidade e divórcio (regime de bens dos sócios)
-- [ ] Uso da marca Comuna: registro no INPI em nome da empresa, não de um sócio
-- [ ] Resolução de conflitos: mediação e arbitragem ou foro de Curitiba
+1. Regime tributário e faturamento anual da Aldeia, e qual o percentual do Ricardo nela (define se a conversão em nome do Ricardo PF mantém o Simples).
+2. O contrato de locação da Aldeia permite sublocar? O proprietário topa?
+3. Qual era o vínculo do Ricardinho com a Oca Cozinha (empregado, administrador nomeado ou sócio)?
+4. Valor estimado do aporte (CAPEX + capital de giro).
+5. A Aldeia quer, no fim, ser sócia de direito (aceitando sair do Simples) ou prefere ficar como investidora com participação nos lucros?
+6. Vamos comprar algum equipamento ou móvel da Oca?
 
-## 8. Risco crítico: sucessão da empresa anterior
-
-Vamos reabrir **o mesmo tipo de negócio, no mesmo ponto, com parte do mesmo time e com o ex-administrador como sócio**. Isso pode levar a Justiça a tratar a nova empresa como sucessora da anterior e cobrar dela dívidas trabalhistas (CLT, arts. 10, 448 e 448-A) e tributárias (CTN, art. 133, para quem adquire o fundo de comércio e continua a exploração).
-
-Mitigações:
-1. **Não comprar o fundo de comércio** da empresa anterior. Se comprarmos equipamentos ou móveis, fazer compra de ativos avulsos, com nota e lista, e não "trespasse".
-2. **Contrato de locação novo e direto** com o proprietário do imóvel.
-3. Funcionários que forem continuar: **rescisão completa pela empresa anterior** (verbas pagas e homologadas), e só depois admissão pela Comuna, com novo contrato.
-4. **Due diligence da empresa anterior:** certidões negativas (federal, estadual, municipal, trabalhista/CNDT, FGTS), processos trabalhistas em andamento, dívidas com fornecedores e com o proprietário.
-5. Cláusula de **indenização** da empresa anterior e dos antigos sócios por dívidas anteriores à entrega do ponto.
-6. Confirmar qual era o papel do Ricardinho na empresa anterior (empregado, administrador nomeado ou sócio). Se ele foi administrador ou sócio, checar se responde por alguma dívida dela.
-7. Nome, marca, CNPJ, contas de consumo e telefone: tudo novo (a nova identidade da Comuna ajuda nisso).
-
-## 9. Perguntas em aberto para o Ricardo
-
-1. Quem são os sócios (Ricardo, Ricardinho, mais alguém, a Aldeia)?
-2. Quem coloca dinheiro e quanto? O Ricardinho aporta algum valor?
-3. Que divisão de cotas você imagina? Vesting por tempo, por metas ou os dois?
-4. O Ricardinho recebe pró-labore? De quanto?
-5. CNPJ novo ou empresa existente? Quais outras empresas você e o Ricardinho têm (para checar o Simples)?
-6. Qual era o vínculo do Ricardinho com a empresa anterior?
-7. Vamos comprar algum equipamento ou móvel da empresa anterior?
-
-## 10. Próximos passos
+## 8. Próximos passos
 
 | Passo | Quando |
 |---|---|
-| Ricardo responde as perguntas da seção 9 | Esta semana |
-| Escolher o modelo (A, B ou C) e fechar percentuais | Até 10/12 |
-| Contador valida tipo, regime, CNAEs e abre o CNPJ | Até 15/12 (antes da entrega do ponto) |
-| Due diligence da empresa anterior e plano de rescisão e readmissão | Até 16/12 |
-| Advogado redige contrato social e acordo de sócios | Assinar até o soft opening |
+| Ricardo responde a seção 7 | Esta semana |
+| Reunião com o Dr. Alberto usando o resumo | Até 10/12 |
+| Contador abre o CNPJ da OpCo e pede o Simples | Até 15/12 |
+| Due diligence da Oca e plano de rescisão e readmissão | Até 16/12 |
+| Consentimento do proprietário para a sublocação | Até a entrega do ponto |
+| Assinatura dos contratos da seção 6 | Antes do soft opening |
