@@ -1,0 +1,130 @@
+# Comuna | Cozinha Urbana — Aplicações prioritárias da reabertura
+
+Versão de 05/12/2026. Complementa o [manual de marca](manual-de-marca.md) e segue as datas do [plano](../plano/plano-e-cronograma.md): entrega do ponto em 16 ou 18/12, soft opening em 18/01/2027 e inauguração em 01/02/2027.
+
+> **Resumo.** Para o soft opening precisamos de pouca coisa, mas bem feita: logo em vetor, fachada legível, lousas e plaquinhas do buffet, um cartaz que explique o pagamento por token, aventais e perfis nas redes. O resto (sinalização dos ambientes, Café da Praça, embalagens de marmita, delivery) entra na inauguração ou depois. Estimativa de P0 e P1 somados: **R$ 8 mil a R$ 18 mil** (faixa larga porque nada foi cotado), acima dos R$ 5 mil previstos para identidade no orçamento preliminar. Com as economias da seção 7, dá para fechar perto de R$ 9 mil.
+
+## Prioridades
+
+| Prioridade | Quando precisa estar pronto | O que entra |
+|---|---|---|
+| **P0** | Soft opening, 18/01 | Arquivos da marca, fachada, tapume "em breve", buffet e lousas, cartaz do pagamento, aventais e camisetas, Instagram, Google e WhatsApp |
+| **P1** | Inauguração, 01/02 | Placa bandeira, sinalização dos ambientes, identidade do Café da Praça, copos e saquinhos, material da Casa para empresas e Aldeia |
+| **P2** | Fevereiro em diante | Rótulos e etiquetas das marmitas, adesivo do freezer, perfil do iFood, sacola de delivery, site simples |
+| **P3** | Quando a dark kitchen começar | Marcas virtuais próprias, fora da marca Comuna (ver manual, seção 9) |
+
+---
+
+## 0. Arquivos da marca (P0, pré-requisito de tudo)
+
+O logo do concept book é uma imagem gerada. Sem o vetor, nenhuma gráfica produz fachada, bordado ou carimbo.
+
+- **Entrega do designer:** logo em vetor (principal, compacta, selo e monocromática; com e sem textura), paleta calibrada com códigos de impressão (CMYK e Pantone aproximado) e de tinta, modelos editáveis (post, story, lousa, cardápio A4) e a versão final deste manual.
+- **Formato:** SVG, PDF, AI e PNG, numa pasta compartilhada; versões finais também em `identidade/arquivos/` neste repositório.
+- **Prazo:** contratar até 11/12; entregar até 18/12, para que a fachada seja pedida antes do recesso.
+- **Estimativa:** R$ 1.500 a R$ 3.000 (designer freelancer em Curitiba).
+
+## 1. Fachada (P0)
+
+A fachada precisa dizer duas coisas para quem passa: **é a Comuna** e **está aberto para almoço e café**.
+
+| Peça | Especificação | Prazo | Estimativa |
+|---|---|---|---|
+| Tapume ou faixa "em breve" | Lona 3 × 1 m, fundo carvão, logo creme: "Mesmo almoço, casa nova. Reabrimos em 18 de janeiro." | Instalar até 20/12 | R$ 200 a R$ 400 |
+| Letreiro principal | COMUNA + traço + COZINHA URBANA na faixa superior, como no [painel da fachada](../referencias/concept-book/imagens/04_fachada.png). Recomendado: **pintura à mão por letrista** sobre a faixa existente, mais barata e coerente com a textura de carimbo. Alternativa: chapa ou ACM com letras recortadas | Medir na entrega; pedir até 23/12; instalar 04–08/01 | R$ 1.500 a R$ 3.500 |
+| Lousas de calçada (2 cavaletes) | Lousa preta com moldura de madeira, logo em adesivo ou pintado no topo, texto a giz: "Aberto. Vem almoçar, tomar um café ou trabalhar por aqui." | Até 15/01 (ver no garimpo) | R$ 300 a R$ 600 cada |
+| Horário e redes na porta | Adesivo de vinil creme no vidro: horário, Instagram, WhatsApp, "acesso pela Aldeia" | Até 15/01 | R$ 150 a R$ 300 |
+
+**Depende de:** vistoria do dia da entrega (medidas da faixa, estado da fachada, regras do prédio e da prefeitura para letreiro). Em Curitiba, letreiro acima de certo tamanho pode exigir licença de publicidade; confirmar com o contador junto com o alvará.
+
+## 2. Cardápio e comunicação no salão (P0)
+
+No buffet, o cardápio é o próprio buffet. O importante é identificar os pratos, mostrar o preço do quilo e explicar o pagamento novo.
+
+| Peça | Especificação | Estimativa |
+|---|---|---|
+| Plaquinhas do buffet | Cerca de 30 plaquinhas reutilizáveis (lousa pequena ou acrílico com etiqueta trocável): nome do prato e selos simples (vegetariano, sem glúten, contém lactose) | R$ 300 a R$ 600 |
+| Lousa do dia | Lousa grande na entrada do buffet: preço do quilo, prato do dia, sobremesa, suco | R$ 300 a R$ 500 (ou garimpo) |
+| **Cartaz "como pagar"** | Três passos, com ícones: "Monte seu prato. Pese e pegue seu token. Pague no totem ou no caixa." É novidade para os clientes antigos; deixar uma pessoa do time ao lado nas primeiras semanas | R$ 100 a R$ 200 |
+| Cardápio do café | Lousa atrás do balcão (cafés, doces, salgados, preços) e cardápio A4 em papel kraft plastificado para as mesas, com QR code para o cardápio completo | R$ 200 a R$ 400 |
+| Cardápio digital | Página simples com cardápio do café, horário e preço do quilo, no link da bio e no QR code | Sem custo (feito internamente) |
+
+**Regra de conteúdo:** nomes simples dos pratos, preço sempre visível, nada de texto longo. Dias temáticos (ex.: "quarta é dia de feijoada") são bons para lousa e redes.
+
+## 3. Uniforme (P0)
+
+Base: avental do [painel de identidade](../referencias/concept-book/imagens/01_identidade.png), de brim carvão com alças de couro e logo compacto.
+
+| Peça | Para quem | Especificação | Quantidade (time pequeno) | Estimativa |
+|---|---|---|---|---|
+| Avental de peito | Salão, buffet, café | Brim carvão, alça de couro ou lona caramelo, logo compacto bordado em creme com traço terracota | 12 a 15 | R$ 70 a R$ 120 cada |
+| Camiseta | Todo o time | Malha carvão (salão e cozinha) e oliva (café), logo compacto em silk creme no peito, selo nas costas | 2 a 3 por pessoa | R$ 40 a R$ 60 cada |
+| Cozinha | Cozinheiros | Dólmã ou camiseta carvão, avental de cintura, touca ou bandana carvão, conforme exigência da Vigilância Sanitária | Conforme o time | Incluir na conta acima |
+| Crachá | Todo o time | Pequeno, madeira ou acrílico, com o primeiro nome. Reforça o pilar "gente da casa" | 1 por pessoa | R$ 15 a R$ 30 cada |
+
+**Prazo:** pedir até 23/12 (bordado e silk levam de 10 a 15 dias úteis); entregar até 11/01 para o treinamento.
+
+## 4. Redes e presença digital (P0, começar já)
+
+| Canal | O que fazer | Quando |
+|---|---|---|
+| Instagram | Criar o perfil (sugestões: `@comuna.cozinhaurbana`, `@comunacwb`; verificar disponibilidade). Bio: "Restaurante, café e vendinha no Centro Cívico. Almoço por quilo, café na praça. Embaixo da Aldeia · Av. Cândido de Abreu, 381". Destaques: Cardápio, Horário, Casa e eventos, Como pagar | Semana de 07/12 |
+| Google (Perfil da Empresa) | Ver se existe perfil do restaurante anterior no endereço. Se existir, negociar a transferência com os donos atuais (mantém as avaliações) e renomear; se não, criar novo com fotos, horário e cardápio | Semana de 07/12; finalizar após a entrega |
+| WhatsApp Business | Número da Comuna, catálogo com cardápio do café e, depois, marmitas. Mensagem automática com horário e preço do quilo | Até 11/01 |
+| Perfil do restaurante anterior | Pedir um post de passagem de bastão no Instagram antigo apontando para o novo perfil | Na entrega do ponto |
+
+**Calendário de pré-abertura**
+
+| Semana | Conteúdo |
+|---|---|
+| 07–11/12 | Perfil no ar, 3 posts fixados: o logo, "um bairro dentro da cidade", "reabrimos em janeiro" |
+| 14–18/12 | Entrega do ponto: chave na mão, antes do salão vazio |
+| 21/12–08/01 | Bastidores da obra e do garimpo de móveis (stories frequentes, 2 posts por semana) |
+| 04–15/01 | Apresentação do time, um por post ("gente da casa"); teste de pratos; convite para membros da Aldeia no friends & family |
+| 18/01 | Soft opening: "Mesmo almoço, casa nova. Hoje a gente reabre." |
+| 18–31/01 | Prato do dia todo dia nos stories; pedido de avaliação no Google |
+| 01/02 | Inauguração: Café da Praça, Casa e evento de lançamento |
+
+**Ritmo depois da abertura:** stories diários com o buffet do dia até as 11h; 3 posts por semana divididos entre comida, gente da casa e a praça e eventos.
+
+**Comunicação com a Aldeia:** e-mail e mensagem nos canais internos da Aldeia na semana de 11/01, com convite para o friends & family e um benefício de reabertura para membros (a definir na frente de negócio).
+
+## 5. Itens P1 (inauguração, 01/02)
+
+- **Placa bandeira** de ferro e chapa pintada, perpendicular à fachada, como no painel de identidade. R$ 800 a R$ 1.500.
+- **Sinalização dos ambientes:** Praça, Varanda, Cantina, Mesa Grande e Casa, em placas de madeira com letra pintada ou gravada a laser. R$ 400 a R$ 900.
+- **Café da Praça:** identidade do balcão externo (azulejo verde oliva, lousa, logo "Café da Praça por Comuna"), copo de papel kraft com carimbo, guardanapo e saquinho de pão com carimbo. Carimbo de borracha com o selo: R$ 80 a R$ 150. Copos e saquinhos lisos carimbados à mão custam muito menos que impressos.
+- **Material da Casa e eventos:** PDF de uma página com fotos, capacidade e cardápio de coffee break, para empresas e para a Aldeia.
+
+## 6. Itens P2 (fevereiro em diante)
+
+- **Marmitas da Semana e Comuna Leve:** tampa com carimbo ou adesivo do selo, etiqueta com prato, data de produção, validade, modo de preparo, ingredientes e alérgenos, e tabela nutricional na linha fit (conferir as exigências de rotulagem da Anvisa antes de vender embalado).
+- **Adesivo do freezer** da vendinha: "Marmitas congeladas. Comida de verdade para a sua semana."
+- **iFood e delivery:** perfil da Comuna com fotos próprias, sacola kraft com carimbo, lacre de segurança com o selo.
+- **Site simples:** uma página com cardápio, horário, Casa e eventos, e link do WhatsApp.
+
+## 7. Orçamento estimado (não cotado)
+
+| Bloco | Mínimo | Máximo |
+|---|---|---|
+| 0. Arquivos da marca (designer) | 1.500 | 3.000 |
+| 1. Fachada (tapume, letreiro, lousas de calçada, vidro) | 2.450 | 5.400 |
+| 2. Salão (plaquinhas, lousas, cartaz, cardápio do café) | 900 | 1.700 |
+| 3. Uniforme (aventais, camisetas, crachás) | 2.000 | 5.000 |
+| 4. Redes | 0 | 300 |
+| **Total P0** | **6.850** | **15.400** |
+| P1 (placa bandeira, ambientes, carimbo, Café da Praça) | 1.300 | 2.550 |
+
+O orçamento preliminar reservou R$ 5 mil para identidade. Para caber perto disso: lousas e cavaletes vindos do garimpo, letreiro pintado à mão no lugar de chapa, camisetas só para quem atende o público e uniformes da cozinha reaproveitados no primeiro mês. Mesmo assim, o mais realista é prever cerca de R$ 9 mil e tirar a diferença da linha de imprevistos.
+
+## 8. Cronograma da identidade
+
+| Data | Entrega |
+|---|---|
+| Até 11/12 | Designer contratado; perfis de Instagram, Google e WhatsApp criados; decisão sobre o logo final |
+| Até 18/12 | Vetores e modelos entregues; medidas da fachada tiradas na vistoria; tapume instalado |
+| Até 23/12 | Letreiro, uniformes, plaquinhas e carimbo pedidos |
+| 04–08/01 | Letreiro instalado; adesivos do vidro; lousas no lugar |
+| 11–15/01 | Uniformes entregues; cartaz "como pagar" e cardápio do café prontos; time apresentado nas redes |
+| 18/01 | Soft opening |
+| Até 30/01 | Itens P1 instalados |
