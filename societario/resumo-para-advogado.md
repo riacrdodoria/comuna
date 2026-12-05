@@ -11,7 +11,7 @@
 ## Modelo desejado pelos sócios
 
 1. **OpCo:** CNPJ novo em nome do Ricardinho, que opera e emprega o time.
-2. **Aldeia:** aporta os recursos via **mútuo conversível**, repago com a geração de caixa; presta **serviços de apoio administrativo** à OpCo (atividade já no CNPJ da Aldeia).
+2. **Aldeia:** aporta os recursos via **mútuo conversível**, repago com a geração de caixa; faz a **cessão onerosa do espaço**; presta **serviços de apoio administrativo** à OpCo (atividade já no CNPJ da Aldeia), **remunerados como participação no resultado**.
 3. **Economia final:** após o repagamento, **50% Aldeia e 50% Ricardinho**.
 4. Ricardinho recebe pró-labore só quando a operação comportar.
 5. A Aldeia quer **controle quase operacional** e a possibilidade de **trocar de operador com facilidade**.
@@ -23,7 +23,7 @@
 - **Mútuo conversível:** liberação por parcelas; repagamento por percentual do caixa livre mensal antes de qualquer distribuição; covenants (orçamento aprovado, vetos, informação, acesso a sistemas e contas); vencimento antecipado; penhor das cotas e cessão de recebíveis de cartão.
 - **"Repaga e depois 50/50":** separar o mútuo (repago) de um direito da Aldeia de subscrever 50% das cotas pelo valor nominal, exercível a qualquer tempo.
 - **Troca de operador pela via das cotas** (opção de compra a favor da Aldeia ou de quem ela indicar), mantendo o CNPJ, as licenças (alvará, sanitária, Bombeiros), o Simples e os contratos de trabalho.
-- **Contrato de serviços administrativos** Aldeia → OpCo.
+- **Contrato de serviços administrativos** Aldeia → OpCo, remunerado por participação no resultado (ou, como alternativa, percentual da receita), e **cessão onerosa do espaço** com valor mensal.
 
 ## Pontos em que precisamos da sua opinião
 
@@ -33,11 +33,12 @@
 4. **Equilíbrio do acordo com o Ricardinho:** preço da opção de compra (*good leaver* x *bad leaver*), período mínimo antes do exercício sem justa causa, gatilho objetivo do pró-labore, não concorrência.
 5. **Sucessão da Oca Cozinha** (CLT, arts. 10, 448 e 448-A; CTN, art. 133): roteiro de rescisão pela Oca e readmissão pela OpCo, compra de ativos avulsos em vez de trespasse, certidões, processos em andamento, cláusula de indenização, e o vínculo do Ricardinho com a Oca (empregado, administrador ou sócio).
 6. **Sublocação:** o contrato de locação da Aldeia permite? Precisamos da anuência do proprietário (Lei 8.245, art. 13)?
-7. **Mútuo entre PJs:** juros, IOF e tratamento contábil (com o contador).
+7. **Serviço administrativo pago com participação no resultado:** risco de requalificação como sociedade de fato (sócio oculto ou conta de participação), somado ao mútuo conversível e aos vetos. Faz sentido usar percentual da receita, ou fixo mais variável sobre a receita, em vez de percentual do lucro?
+8. **Mútuo entre PJs:** juros, IOF e tratamento contábil (com o contador).
 
 ## Contratos a redigir
 
-Contrato social da OpCo; mútuo conversível ou contrato de investidor-anjo; acordo de sócios/investimento (opção de compra, penhor de cotas, saída, não concorrência, confidencialidade, impasse); sublocação ou cessão de uso; licença de marca; comodato ou locação de bens; licença de fichas técnicas e POPs com cessão de direitos; prestação de serviços administrativos; instrumentos com a Oca (compra de ativos, entrega do ponto, indenização).
+Contrato social da OpCo; mútuo conversível ou contrato de investidor-anjo; acordo de sócios/investimento (opção de compra, penhor de cotas, saída, não concorrência, confidencialidade, impasse); cessão onerosa de uso do espaço (ou sublocação); licença de marca; comodato ou locação de bens; licença de fichas técnicas e POPs com cessão de direitos; prestação de serviços administrativos; instrumentos com a Oca (compra de ativos, entrega do ponto, indenização).
 
 ## Prazos
 
