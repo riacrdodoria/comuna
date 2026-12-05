@@ -1,0 +1,202 @@
+# Comuna | Modelo de negócio e evolução
+
+Versão 1, 05/12/2026. Documento de trabalho para discussão com os sócios.
+
+> **Resumo.** A Comuna reabre em janeiro operando como o restaurante anterior operava: **café e almoço em buffet**, com o mesmo cardápio base, o mesmo horário e parte do time que já conhece a casa (com o Ricardinho como sócio operador). O que muda na reabertura é só o necessário para operar com segurança e com a nova marca. As melhorias entram depois, uma camada por vez, cada uma com um gatilho claro para começar: **(1) café na praça**, **(2) marmitas para levar e marmitas fit**, **(3) eventos e coffee breaks da Aldeia**, **(4) delivery e dark kitchen no contraturno**, **(5) marmitas congeladas**. Novos pratos entram de forma contínua, testados no próprio buffet. A lógica é usar primeiro a capacidade que já está paga (a cozinha fica parada depois das 15h) antes de investir em capacidade nova.
+
+---
+
+## 1. O princípio: reabrir igual, melhorar em camadas
+
+Essa decisão (já tomada pelos sócios) é a mais acertada para janeiro, por quatro motivos:
+
+1. **A receita já existe.** O buffet do almoço tem clientela formada no Centro Cívico e na Aldeia. Reabrir com o mesmo produto reduz o tempo até o ponto de equilíbrio. Uma operação nova precisaria conquistar o público do zero.
+2. **O Ricardinho conhece a operação.** Fornecedores, volumes, preço do quilo, pratos que vendem e pratos que sobram. Esse conhecimento vale mais que qualquer projeção nossa e deve virar a base do plano financeiro.
+3. **O prazo não permite mais.** São cerca de 4 semanas úteis entre a entrega do ponto (16 ou 18/12) e a reabertura, com recesso no meio. Tudo o que não for essencial compete com licenças, cozinha e time.
+4. **Janeiro é mês fraco.** Férias no Centro Cívico e na Aldeia. É um bom mês para reabrir sem pressão e ajustar a operação, e um mês ruim para lançar produto novo.
+
+**Consequência para o plano atual:** a versão de 05/12 do [plano e cronograma](../plano/plano-e-cronograma.md) previa Mercearia, Casa e eventos já na inauguração de 01/02. Com essa decisão, eles passam para as camadas seguintes. A inauguração oficial pode continuar como marco de marca e comunicação, mas o escopo operacional dela fica igual ao da reabertura.
+
+---
+
+## 2. Fase 1: reabertura (janeiro a março de 2027)
+
+### O que a Comuna vende na fase 1
+
+| Linha | Como funciona | Observação |
+|---|---|---|
+| **Almoço em buffet** (âncora) | Mesmo formato de antes (a confirmar com o Ricardinho: por quilo ou preço fixo, preço atual, refeições por dia) | É de onde vem a maior parte da receita. Não mexer no preço nem no formato nos primeiros 60 dias sem dado. |
+| **Café** | Café, salgados e doces no balcão, manhã e tarde | Mantém a posição atual se a mudança para a frente exigir obra (ver seção 4). |
+| **Bebidas e sobremesas** | Junto do buffet e do caixa | Item de margem alta; vale padronizar a exposição. |
+
+### Adequações mínimas para reabrir
+
+Separadas entre o que impede a reabertura e o que só melhora.
+
+**Obrigatórias (sem elas não abre):**
+- Licenças no novo CNPJ: alvará, licença sanitária e Corpo de Bombeiros (frente C do plano).
+- Cozinha remontada e funcionando: fogão, coifa e exaustão, refrigeração, pia, caixa de gordura, gás. Depende do que fica no imóvel após a vistoria.
+- Buffet com réchauds e balcão refrigerado em condições, balança aferida (se for por quilo).
+- Sistema de caixa e balança funcionando (frente de sistemas).
+- Mobiliário suficiente para a capacidade que operava antes, com o que ficar no ponto mais o garimpo.
+- Manual de boas práticas e POPs atualizados para o novo operador.
+
+**Desejáveis para janeiro (fazer se couber no prazo e no orçamento):**
+- Nova identidade aplicada no essencial: fachada ou placa, cardápio, uniforme, comunicação no buffet.
+- Pequena alteração de layout já prevista pelos sócios, desde que não envolva hidráulica nem gás.
+- Iluminação e plantas para mudar a percepção do ambiente com pouco custo.
+
+**Para depois (fase 2 em diante):** mudança do café para a praça (se exigir obra), Mercearia, Casa, ultracongelador, estrutura de delivery.
+
+### Metas da fase 1
+- Voltar ao volume de refeições por dia que o restaurante anterior fazia até o fim de fevereiro.
+- CMV do buffet entre 30% e 35% (medido toda semana).
+- Ter, no fim de março, três meses de dados reais (refeições por dia, ticket médio, peso médio do prato, desperdício, vendas do café por hora). Esses dados decidem o ritmo das camadas seguintes.
+
+---
+
+## 3. As camadas de evolução
+
+Cada camada tem um gatilho (a condição para começar), o investimento esperado, do que depende e o indicador que diz se deu certo. A ordem proposta vai do menor para o maior investimento e do que usa estrutura existente para o que exige estrutura nova.
+
+### Por que a cozinha ociosa é o centro da estratégia
+
+Uma cozinha de buffet trabalha forte das 7h às 14h e fica praticamente parada à tarde, à noite e no fim de semana. Aluguel, equipamentos, gás e boa parte da folha já estão pagos nesse tempo. Marmitas, delivery e dark kitchen são formas de vender essa capacidade ociosa. Por isso elas vêm antes de qualquer investimento em área nova.
+
+### Camada 1: Café na praça
+
+**O que é:** levar o café para a frente, servindo a praça e a área externa, como está na planta nova. O café passa a ser a porta de entrada da Comuna e vende fora do horário do almoço (manhã, tarde, fim de semana).
+
+- **Por que primeiro:** é a melhoria mais visível para a marca, aproveita o verão e o pátio, e aumenta o faturamento em horários em que o salão está vazio.
+- **Gatilho:** buffet estável (volume e CMV dentro da meta por 4 semanas). Se a vistoria mostrar que a área frontal já tem água, esgoto e elétrica para a máquina de espresso, a mudança pode acontecer já na reabertura.
+- **Investimento:** balcão (garimpo), máquina de espresso e moinho (próprios ou em comodato com o fornecedor de café, o que é comum), vitrine, mobiliário externo, guarda-sóis. O custo maior é instalação de água e esgoto se não houver ponto.
+- **Depende de:** vistoria técnica, layout revisado, barista no time, decisão de horário estendido.
+- **Indicador:** vendas do café fora do horário do almoço; ticket médio do café; ocupação do pátio.
+- **Prazo sugerido:** fevereiro ou março.
+
+### Camada 2: Marmitas para levar e marmitas fit
+
+Começa simples e vai sofisticando:
+
+1. **Marmita do buffet para viagem:** o cliente monta no buffet e leva em embalagem, pesada no caixa. Custo quase zero, só embalagem. Pode começar já na reabertura se o restaurante anterior não fazia.
+2. **Marmita do dia porcionada:** prato montado pela cozinha, preço fixo, retirada no balcão, encomenda por WhatsApp. Atende quem não quer pegar fila no buffet (membros da Aldeia, servidores).
+3. **Linha fit:** cardápio próprio com porção, proteína e calorias definidas em ficha técnica. Precisa de nutricionista (pode ser consultoria pontual) para montar o cardápio e validar o que for anunciado como "fit" ou "low carb" na embalagem.
+
+- **Gatilho:** fase 1 estável e embalagem definida.
+- **Investimento:** baixo (embalagens, etiquetas, horas de nutricionista).
+- **Depende de:** fichas técnicas, sistema que aceite encomenda e venda por unidade.
+- **Indicador:** marmitas por dia, margem por marmita, quanto canibaliza o buffet (cliente que deixou de comer no salão).
+- **Prazo sugerido:** a marmita para viagem já em janeiro; porcionada e fit entre março e abril.
+
+### Camada 3: Eventos, Casa e parceria com a Aldeia
+
+Não estava na lista desta semana, mas estava no conceito e tem a melhor relação entre investimento e retorno: o público já está no andar de cima.
+
+- Coffee breaks e almoços para eventos da Aldeia e das empresas residentes.
+- A Casa (sala posterior, 47 m²) como espaço de reunião com almoço incluso.
+- Benefício para membros da Aldeia (desconto ou cartão fidelidade).
+- **Gatilho:** conversa comercial com a Aldeia; a Casa mobiliada.
+- **Investimento:** baixo (mobiliário da sala, louça para coffee break).
+- **Indicador:** eventos por mês, receita B2B.
+- **Prazo sugerido:** a partir de março. Os coffee breaks podem começar antes, porque saem da mesma cozinha.
+
+### Camada 4: Delivery e dark kitchen
+
+Aqui é importante separar duas coisas que costumam ser tratadas juntas:
+
+- **Delivery da própria Comuna:** o almoço e as marmitas da Comuna no iFood (e em canal próprio por WhatsApp). Usa a produção que já existe.
+- **Dark kitchen:** marcas virtuais, com cardápio e nome próprios, que só existem no aplicativo e operam na mesma cozinha, principalmente no **jantar e no fim de semana**, quando a cozinha está parada.
+
+**Recomendação de sequência:**
+1. Começar com o delivery do almoço da Comuna (marmita porcionada e linha fit) para aprender a operação de aplicativo: tempo de preparo, embalagem, avaliação, cancelamento.
+2. Depois lançar **uma** marca virtual de jantar com insumos que a cozinha já compra (por exemplo bowls, grelhados ou massas), para não criar estoque paralelo.
+3. Só criar uma segunda marca quando a primeira pagar o turno extra de cozinha.
+
+**Atenção à margem.** O aplicativo cobra comissão e taxa de pagamento sobre cada pedido, e o plano em que o aplicativo faz a entrega custa bem mais que o plano em que o restaurante entrega. Somando embalagem, a margem do delivery fica bem abaixo da do buffet. Exemplo ilustrativo, com percentuais a confirmar no contrato:
+
+| Por pedido de R$ 35 | Buffet no salão (referência) | Delivery, plano com entrega do app |
+|---|---|---|
+| CMV (33%) | R$ 11,55 | R$ 11,55 |
+| Embalagem | – | ~R$ 2,50 |
+| Comissão + taxa de pagamento (~26% a 30%) | – | ~R$ 9 a 10,50 |
+| **Sobra para pagar mão de obra, aluguel e lucro** | **~R$ 23,45** | **~R$ 10,50 a 12** |
+
+Por isso o delivery só faz sentido se usar mão de obra e estrutura que já estão pagas (contraturno) ou com preço próprio para o aplicativo. Em um turno novo de jantar, o turno precisa se pagar sozinho.
+
+- **Gatilho:** marmitas funcionando com ficha técnica e embalagem; equipe para um turno extra.
+- **Investimento:** baixo em equipamento; o custo real é o turno de jantar (cozinheiro, auxiliar) e marketing no aplicativo.
+- **Depende de:** sistema que integre o iFood ao caixa e ao estoque; CNAE compatível com delivery (validar com contador na abertura do CNPJ, para não ter que alterar depois).
+- **Indicador:** pedidos por noite, margem de contribuição por pedido, nota no aplicativo, custo do turno.
+- **Prazo sugerido:** delivery do almoço em abril ou maio; dark kitchen no segundo semestre.
+
+### Camada 5: Marmitas congeladas
+
+É a camada com mais exigências técnicas e por isso fica por último, mesmo parecendo simples:
+
+- **Equipamento:** ultracongelador (resfriador rápido) para congelar com segurança, freezer ou câmara de congelados para estoque, seladora.
+- **Regras:** rotulagem completa (ingredientes, alergênicos, validade, conservação) e, para produto embalado na ausência do consumidor, tabela nutricional nas regras atuais da Anvisa. Validar com a Vigilância Sanitária de Curitiba e com o contador se a venda de congelados para revenda ou em escala exige enquadramento diferente.
+- **Canais:** geladeira da Mercearia, membros da Aldeia (assinatura semanal), delivery e, no futuro, empresas.
+- **Gatilho:** linha fit com demanda comprovada; Mercearia montada.
+- **Investimento:** médio (equipamento de frio e rotulagem). Cotar no garimpo; ultracongelador usado aparece com frequência em restaurantes que fecham.
+- **Indicador:** giro de estoque, perdas por validade, recorrência de clientes (assinatura).
+- **Prazo sugerido:** segundo semestre de 2027.
+
+### Contínuo: novos pratos
+
+Novos pratos entram pelo buffet, que é o melhor laboratório: dá para testar um prato por dia, ver quanto sai e quanto sobra, sem mudar cardápio impresso.
+
+- Rodar dias temáticos (por exemplo um prato da casa por dia da semana) a partir de fevereiro.
+- Todo prato novo nasce com ficha técnica e custo antes de entrar.
+- Os pratos que performam no buffet viram candidatos para marmita, linha fit e marca virtual. Assim o desenvolvimento de cardápio serve a todas as camadas.
+- Se o time tiver cozinheiros venezuelanos, vale testar pratos da cozinha deles como especial do dia. Pode virar diferencial e até uma marca virtual.
+
+---
+
+## 4. Café na praça: decidir na vistoria
+
+A mudança do café para a frente é a única melhoria que pode entrar já na reabertura ou ficar para depois, dependendo do que a vistoria mostrar. A pergunta a responder no dia da entrega:
+
+1. A área frontal (bar de 14,6 m² e café e caixa de 16 m² da planta R02) tem ponto de água, esgoto e elétrica 220 V próximo de onde o balcão vai ficar?
+2. O caixa precisa ir junto ou continua perto do buffet?
+3. Como fica o fluxo: o cliente do almoço entra pela praça e passa pelo café antes do buffet?
+
+Se houver pontos, a mudança é mobiliário e pode ir para janeiro. Se exigir obra hidráulica, recomendo reabrir com o café onde está e fazer a mudança em fevereiro ou março, com a operação já rodando.
+
+---
+
+## 5. Linha do tempo proposta
+
+| Período | O que entra | Estrutura nova necessária |
+|---|---|---|
+| Jan/2027 | Reabertura: café + buffet no almoço; marmita do buffet para viagem | Licenças, cozinha, identidade básica |
+| Fev a mar | Café na praça; dias temáticos no buffet; coffee breaks da Aldeia | Balcão frontal, barista |
+| Mar a abr | Marmita porcionada e linha fit; Casa para reuniões e eventos | Nutricionista, embalagens, mobiliário da Casa |
+| Abr a mai | Delivery do almoço (iFood e WhatsApp) | Integração do sistema com o iFood |
+| 2º semestre | Dark kitchen no jantar (uma marca); marmitas congeladas e Mercearia | Turno de jantar, ultracongelador, rotulagem |
+
+As datas são indicativas. Cada camada só começa quando o gatilho dela for atingido.
+
+---
+
+## 6. Pontos que dependem das outras frentes
+
+- **Estrutura societária:** o papel do Ricardinho (sócio operador com pró-labore e metas?) e como as camadas novas entram na sociedade. Se a dark kitchen ou os congelados forem tocados por um sócio específico, vale prever isso no acordo.
+- **CNPJ e CNAE:** abrir já com as atividades de restaurante, lanchonete/café, fornecimento de refeições para consumo domiciliar (marmitas e delivery) e eventos/bufê, para não precisar alterar depois. Validar com o contador.
+- **Sistemas:** o sistema escolhido precisa atender as camadas futuras: balança, autoatendimento por totem, integração com iFood, venda por encomenda, estoque com ficha técnica.
+- **Plano financeiro:** modelar a fase 1 com os números reais do restaurante anterior e as camadas como cenários separados, cada uma com investimento e margem próprios.
+- **Garimpo:** além do mobiliário, buscar desde já ultracongelador, balcão de café e freezer em restaurantes que estão fechando, mesmo que entrem só depois.
+- **Time:** dimensionar a fase 1 no mínimo e prever as contratações de cada camada (barista, nutricionista, turno de jantar).
+
+---
+
+## 7. Perguntas para o Ricardinho e os sócios
+
+Estes dados destravam o plano financeiro e a ordem das camadas:
+
+1. Quantas refeições por dia o restaurante fazia, em média, e qual era o preço (por quilo ou fixo) e o ticket médio?
+2. Qual era o horário de funcionamento e quanto o café vendia fora do almoço?
+3. O restaurante já vendia marmita, para viagem ou por delivery? Em qual aplicativo, e quanto representava?
+4. Quais pratos vendiam mais e quais davam mais sobra?
+5. Qual era o CMV e quanto se desperdiçava por dia?
+6. Quais equipamentos ficam no ponto, e em que estado estão a coifa e as câmaras frias?
+7. Quais fornecedores continuariam atendendo a Comuna nas mesmas condições?

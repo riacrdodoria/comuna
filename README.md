@@ -9,6 +9,7 @@ Meta atual: soft opening em 18/01/2027 e inauguração oficial em 01/02/2027 (ve
 
 | Pasta | Conteúdo |
 |---|---|
+| [`negocio/`](negocio/) | Modelo de negócio, linhas de receita e evolução por camadas |
 | [`plano/`](plano/) | Plano do projeto, frentes de trabalho e cronograma de implantação |
 | [`financeiro/`](financeiro/) | Modelagem financeira, CAPEX, DRE e fluxo de caixa |
 | [`identidade/`](identidade/) | Marca, manual de identidade e aplicações |
@@ -19,3 +20,4 @@ Meta atual: soft opening em 18/01/2027 e inauguração oficial em 01/02/2027 (ve
 ## Documentos principais
 
 - [Plano do projeto e cronograma](plano/plano-e-cronograma.md)
+- [Modelo de negócio e evolução](negocio/modelo-de-negocio-e-evolucao.md)
