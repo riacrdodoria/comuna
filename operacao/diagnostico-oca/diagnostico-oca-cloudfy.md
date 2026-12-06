@@ -206,7 +206,7 @@ Curva ABC por grupo em janelas de 120 dias (o limite do sistema). Valores em R$ 
 | Bebidas geladas (cafés gelados, sucos) | 4,9 | 1,6 | 2,1 | 2,8 | 0,7 | 1,3 |
 | Doces, café avulso, revenda, picolé, pizza | 1,9 | 0,8 | 2,9 | 4,2 | 2,5 | 5,6 |
 
-- **O café caiu mais que o almoço:** café, bolos e salgados juntos foram de ~R$ 20 mil por mês em 2025 para ~R$ 9 a 12 mil por mês em 2026 (-45%). O almoço caiu ~25%.
+- **O café caiu mais que o almoço:** café, bolos e salgados juntos foram de ~R$ 20 mil por mês em 2025 para ~R$ 9 a 12 mil por mês em 2026 (-45%). O almoço caiu ~28%.
 - **Cerveja e chope** venderam R$ 12,7 mil entre dez/24 e mar/25 (havia algum movimento à noite ou em eventos) e praticamente zeraram depois.
 - **Pizza:** há 81 pizzas e porções cadastradas (um cardápio de pizzaria completo), mas a venda total foi de R$ 1,8 mil em 24 meses. Foi uma tentativa que não pegou.
 - **Eventos não passam pelo PDV:** o grupo "Serviços" tem venda quase zero no caixa, embora existam 75 serviços de evento cadastrados (seção 11).
@@ -236,7 +236,7 @@ O cadastro tem **403 produtos ativos**. A tabela completa, sem as pizzas e os se
 
 ## 11. Eventos, coffee breaks e convênios
 
-- **75 serviços de evento cadastrados** como produtos (um por evento), que somam R$ 111 mil em preços. São coffee breaks e almoços para empresas, para a própria Aldeia (várias dezenas de coffees em salas da Aldeia e da Estação) e para eventos privados. Vão de R$ 90 a R$ 10,7 mil, e a maioria fica entre R$ 200 e R$ 1.500.
+- **75 serviços de evento cadastrados** como produtos (um por evento), que somam R$ 111 mil em preços. São coffee breaks e almoços para empresas, para a própria Aldeia (mais de 20 coffees em salas da Aldeia e da Estação) e para eventos privados. Vão de R$ 90 a R$ 10,7 mil, e a maioria fica entre R$ 200 e R$ 1.500.
 - Como esse faturamento **não aparece nas vendas do caixa**, provavelmente era cobrado por fora (nota avulsa, boleto ou transferência). O faturamento real da Oca é, portanto, um pouco maior do que o dos relatórios de venda. Perguntar ao Ricardinho quanto os eventos rendem por mês.
 - Há **convênios de marmita** com duas organizações (marmita a R$ 23 e faturas mensais cadastradas de R$ 2,5 mil a R$ 9,3 mil).
 - **Para a Comuna:** isso confirma a demanda da camada "eventos Aldeia" do modelo de negócio. A Aldeia já é cliente recorrente de coffee break. Vale montar um cardápio fechado de coffee por pessoa, com o faturamento entrando no sistema.
