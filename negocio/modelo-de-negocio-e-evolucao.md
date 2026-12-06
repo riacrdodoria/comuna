@@ -1,8 +1,8 @@
 # Comuna | Modelo de negócio e evolução
 
-Versão 1.1, 05/12/2026 (atualizada com o horário real da operação e com a informação de que cozinha e buffet não ficam no ponto). Documento de trabalho para discussão com os sócios.
+Versão 1.2, 06/12/2026 (a Mercearia volta ao plano junto com o café na praça, e os congelados são antecipados). Documento de trabalho para discussão com os sócios.
 
-> **Resumo.** A Comuna reabre em janeiro operando como o restaurante anterior operava: **café e almoço em buffet**, com o mesmo cardápio base, o mesmo horário e parte do time que já conhece a casa (com o Ricardinho como sócio operador). O que muda na reabertura é só o necessário para operar com segurança e com a nova marca. As melhorias entram depois, uma camada por vez, cada uma com um gatilho claro para começar: **(1) café na praça**, **(2) marmitas para levar e marmitas fit**, **(3) eventos e coffee breaks da Aldeia**, **(4) noite e fim de semana: delivery, dark kitchen e locação do espaço para eventos**, **(5) marmitas congeladas**. Novos pratos entram de forma contínua, testados no próprio buffet. A lógica é usar primeiro a capacidade que já está paga (hoje a operação funciona de segunda a sexta, das 7h às 18h, e a cozinha fica parada à noite e no fim de semana) antes de investir em capacidade nova.
+> **Resumo.** A Comuna reabre em janeiro operando como o restaurante anterior operava: **café e almoço em buffet**, com o mesmo cardápio base, o mesmo horário e parte do time que já conhece a casa (com o Ricardinho como sócio operador). O que muda na reabertura é só o necessário para operar com segurança e com a nova marca. As melhorias entram depois, uma camada por vez, cada uma com um gatilho claro para começar: **(1) café e Mercearia na praça**, **(2) marmitas para levar e marmitas fit**, **(3) eventos e coffee breaks da Aldeia**, **(4) noite e fim de semana: delivery, dark kitchen e locação do espaço para eventos**, **(5) congelados (marmitas e blocos) no freezer da Mercearia**. Novos pratos entram de forma contínua, testados no próprio buffet. A lógica é usar primeiro a capacidade que já está paga (hoje a operação funciona de segunda a sexta, das 7h às 18h, e a cozinha fica parada à noite e no fim de semana) antes de investir em capacidade nova.
 
 ---
 
@@ -15,7 +15,7 @@ Essa decisão (já tomada pelos sócios) é a mais acertada para janeiro, por qu
 3. **O prazo não permite mais.** São cerca de 4 semanas úteis entre a entrega do ponto (16 ou 18/12) e a reabertura, com recesso no meio. Tudo o que não for essencial compete com licenças, cozinha e time.
 4. **Janeiro é mês fraco.** Férias no Centro Cívico e na Aldeia. É um bom mês para reabrir sem pressão e ajustar a operação, e um mês ruim para lançar produto novo.
 
-**Consequência para o plano atual:** a versão de 05/12 do [plano e cronograma](../plano/plano-e-cronograma.md) previa Mercearia, Casa e eventos já na inauguração de 01/02. Com essa decisão, eles passam para as camadas seguintes. A inauguração oficial pode continuar como marco de marca e comunicação, mas o escopo operacional dela fica igual ao da reabertura.
+**Consequência para o plano atual:** a versão de 05/12 do [plano e cronograma](../plano/plano-e-cronograma.md) previa Mercearia, Casa e eventos já na inauguração de 01/02. Com essa decisão, eles passam para as camadas seguintes. A Mercearia volta logo na camada 1, junto com o café na praça (decisão do Ricardo em 06/12). A inauguração oficial pode continuar como marco de marca e comunicação, mas o escopo operacional dela fica igual ao da reabertura.
 
 ---
 
@@ -67,7 +67,7 @@ Separadas entre o que impede a reabertura e o que só melhora.
 - Pequena alteração de layout já prevista pelos sócios, desde que não envolva hidráulica nem gás.
 - Iluminação e plantas para mudar a percepção do ambiente com pouco custo.
 
-**Para depois (fase 2 em diante):** mudança do café para a praça (se exigir obra), Mercearia, Casa, ultracongelador, estrutura de delivery.
+**Para depois (fase 2 em diante):** mudança do café para a praça com a Mercearia (se exigir obra), Casa, ultracongelador, estrutura de delivery.
 
 ### Metas da fase 1
 - Voltar ao volume de refeições por dia que o restaurante anterior fazia até o fim de fevereiro.
@@ -84,16 +84,22 @@ Cada camada tem um gatilho (a condição para começar), o investimento esperado
 
 Uma cozinha de buffet trabalha forte das 7h às 14h e fica praticamente parada à tarde, à noite e no fim de semana. Aluguel, equipamentos, gás e boa parte da folha já estão pagos nesse tempo. Marmitas, delivery e dark kitchen são formas de vender essa capacidade ociosa. Por isso elas vêm antes de qualquer investimento em área nova.
 
-### Camada 1: Café na praça
+### Camada 1: Café e Mercearia na praça
 
-**O que é:** levar o café para a frente, servindo a praça e a área externa, como está na planta nova. O café passa a ser a porta de entrada da Comuna e vende fora do horário do almoço (manhã, tarde, fim de semana).
+**O que é:** levar o café para a frente, servindo a rua e o pátio, como está na planta nova, com cara de **mercearia e padaria**. Na área de entrada (cerca de 19 m² na planta conceitual), o balcão de café divide espaço com prateleiras de pães, bolos, produtos locais e com geladeiras e freezers de autoatendimento. É a porta de entrada da Comuna e vende fora do horário do almoço.
 
-- **Por que primeiro:** é a melhoria mais visível para a marca, aproveita o verão e o pátio, e aumenta o faturamento em horários em que o salão está vazio.
-- **Gatilho:** buffet estável (volume e CMV dentro da meta por 4 semanas). Se a vistoria mostrar que a área frontal já tem água, esgoto e elétrica para a máquina de espresso, a mudança pode acontecer já na reabertura.
-- **Investimento:** balcão (garimpo), máquina de espresso e moinho (próprios ou em comodato com o fornecedor de café, o que é comum), vitrine, mobiliário externo, guarda-sóis. O custo maior é instalação de água e esgoto se não houver ponto.
-- **Depende de:** vistoria técnica, layout revisado, barista no time, decisão de horário estendido.
-- **Indicador:** vendas do café fora do horário do almoço; ticket médio do café; ocupação do pátio.
-- **Prazo sugerido:** fevereiro ou março.
+**O que a Mercearia vende, em ordem de entrada:**
+1. **Na abertura do café da praça:** café, pães, bolos e salgados (os destaques do café da Oca eram cappuccino, coado, pão de queijo e latte), bebidas na geladeira e alguns produtos locais de revenda (café em grão da torrefação parceira, geleias, granola).
+2. **Logo depois:** geladeira com **marmitas frescas para levar** e saladas do dia, feitas pela cozinha do buffet. Testa a demanda sem equipamento novo.
+3. **Na camada 5:** freezer expositor com **marmitas congeladas e congelados em blocos** (ver abaixo).
+
+- **Por que primeiro:** é a melhoria mais visível para a marca, aproveita o verão e o pátio, e vende em horários em que o salão está vazio. O café da Oca chegou a vender 47 cafés por dia em 2025 e caiu para cerca de 25, então há espaço para recuperar. A Mercearia ainda vende para quem passa na rua e para quem sai do almoço, sem comissão de aplicativo.
+- **Gatilho:** buffet estável (volume e CMV dentro da meta por 4 semanas). Se a vistoria mostrar que a área frontal já tem água, esgoto e elétrica, a mudança pode acontecer já na reabertura.
+- **Investimento:** balcão e prateleiras (garimpo ou marcenaria), máquina de espresso e moinho (em comodato com a torrefação, o que é comum), vitrine de pães e bolos, geladeira de bebidas e marmitas frescas, mobiliário externo e guarda-sóis. O custo maior é instalação de água e esgoto se não houver ponto.
+- **Licenças:** a venda de produtos de terceiros pode pedir um CNAE de comércio varejista além do de restaurante. Incluir na lista de CNAEs da abertura do CNPJ, com o contador.
+- **Depende de:** vistoria técnica, layout revisado, barista no time, fornecedores de pães (próprio ou parceiro) e de produtos locais.
+- **Indicador:** vendas do café e da Mercearia fora do horário do almoço; tíquete médio; venda de marmitas frescas por dia; ocupação do pátio.
+- **Prazo sugerido:** fevereiro ou março para o café e a Mercearia; marmitas frescas na geladeira em março e abril.
 
 ### Camada 2: Marmitas para levar e marmitas fit
 
@@ -162,17 +168,22 @@ Por isso o delivery só faz sentido se usar mão de obra e estrutura que já est
 - **Indicador da locação:** eventos por mês, receita por evento, custo de equipe e limpeza por evento.
 - **Prazo sugerido:** delivery do almoço em abril ou maio; locação para eventos fechados e dark kitchen no segundo semestre, com um cronograma conjunto desenhado junto com a operação.
 
-### Camada 5: Marmitas congeladas
+### Camada 5: Congelados no freezer da Mercearia (marmitas e blocos)
 
-É a camada com mais exigências técnicas e por isso fica por último, mesmo parecendo simples:
+Antecipada do segundo semestre para maio a julho, porque a Mercearia já estará montada e é o canal com mais margem (sem comissão). Dois produtos:
 
-- **Equipamento:** ultracongelador (resfriador rápido) para congelar com segurança, freezer ou câmara de congelados para estoque, seladora.
-- **Regras:** rotulagem completa (ingredientes, alergênicos, validade, conservação) e, para produto embalado na ausência do consumidor, tabela nutricional nas regras atuais da Anvisa. Validar com a Vigilância Sanitária de Curitiba e com o contador se a venda de congelados para revenda ou em escala exige enquadramento diferente.
-- **Canais:** geladeira da Mercearia, membros da Aldeia (assinatura semanal), delivery e, no futuro, empresas.
-- **Gatilho:** linha fit com demanda comprovada; Mercearia montada.
-- **Investimento:** médio (equipamento de frio e rotulagem). Cotar no garimpo; ultracongelador usado aparece com frequência em restaurantes que fecham.
-- **Indicador:** giro de estoque, perdas por validade, recorrência de clientes (assinatura).
-- **Prazo sugerido:** segundo semestre de 2027.
+- **Marmitas congeladas:** pratos completos do buffet, de 350 a 450 g.
+- **Congelados em blocos:** componentes separados (proteína, carboidrato, legume, massa, molho) congelados em blocos padronizados, para o cliente montar a refeição em casa. É o método popularizado pelos criadores Jo and Bart; no Brasil a referência de mercado é a Liv Up. O estudo de delivery (PR #11, `negocio/delivery/`) detalha a linha, os preços sugeridos e os canais.
+
+A produção sai da cozinha do buffet à tarde (14h às 18h), quando ela fica parada.
+
+- **Equipamento:** ultracongelador (congelamento rápido, exigido para segurança e textura), freezer expositor vertical com porta de vidro na Mercearia, seladora a vácuo e formas para os blocos. Cotar no garimpo; ultracongelador usado aparece com frequência em restaurantes que fecham.
+- **Regras:** rótulo completo (ingredientes, alergênicos, validade, lote, conservação e modo de preparo). Para o freezer de autoatendimento, o mais seguro é ter também a tabela nutricional. Confirmar com o contador e a Vigilância Sanitária se a produção cabe no CNAE de restaurante (5620-1/04) ou exige o de fabricação de pratos prontos (1096-1/00), que é alto risco e pode esbarrar no zoneamento (ver PR #6).
+- **Canais:** freezer da Mercearia, kit semanal para membros da Aldeia, iFood e WhatsApp (kits de 10 e 20 blocos) e, no segundo semestre, empórios do bairro.
+- **Gatilho:** marmitas frescas da geladeira vendendo bem (prova a demanda), fichas técnicas e teste de validade prontos, ultracongelador instalado, rótulos aprovados.
+- **Investimento:** médio (ultracongelador e freezer expositor são os itens caros).
+- **Indicador:** giro de estoque, perdas por validade, recorrência (kit semanal).
+- **Prazo sugerido:** maio a julho na Mercearia e para a Aldeia; segundo semestre no iFood e em empórios.
 
 ### Contínuo: novos pratos
 
@@ -202,10 +213,11 @@ Se houver pontos, a mudança é mobiliário e pode ir para janeiro. Se exigir ob
 | Período | O que entra | Estrutura nova necessária |
 |---|---|---|
 | Jan/2027 | Reabertura: café + buffet no almoço; marmita do buffet para viagem | Licenças, cozinha, identidade básica |
-| Fev a mar | Café na praça; dias temáticos no buffet; coffee breaks da Aldeia | Balcão frontal, barista |
-| Mar a abr | Marmita porcionada e linha fit; Casa para reuniões e eventos | Nutricionista, embalagens, mobiliário da Casa |
+| Fev a mar | Café e Mercearia na praça (café, pães, bolos, produtos locais, bebidas); dias temáticos no buffet; coffee breaks da Aldeia | Balcão e prateleiras na entrada, barista, geladeira |
+| Mar a abr | Marmitas frescas na geladeira da Mercearia; marmita porcionada e linha fit; Casa para reuniões e eventos | Nutricionista, embalagens, mobiliário da Casa |
 | Abr a mai | Delivery do almoço (iFood e WhatsApp) | Integração do sistema com o iFood |
-| 2º semestre | Noite e fim de semana: locação para eventos fechados e dark kitchen no jantar (uma marca), num cronograma único; marmitas congeladas e Mercearia | Turno de noite e fim de semana, regras de uso do espaço, ultracongelador, rotulagem |
+| Mai a jul | Congelados (marmitas e blocos) no freezer da Mercearia; kit semanal da Aldeia | Ultracongelador, freezer expositor, rótulos |
+| 2º semestre | Noite e fim de semana: locação para eventos fechados e dark kitchen no jantar (uma marca), num cronograma único; congelados no iFood e em empórios | Turno de noite e fim de semana, regras de uso do espaço, ultracongelador, rotulagem |
 
 As datas são indicativas. Cada camada só começa quando o gatilho dela for atingido.
 
