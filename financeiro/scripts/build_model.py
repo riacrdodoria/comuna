@@ -233,7 +233,7 @@ E["A2"] = "Azul = editável. Dimensionada para o volume real da Oca; gestão, co
 E["A2"].font = Font(name=F, italic=True)
 hdr_row(E, 4, ["Função", "Pessoas", "Salário (R$)", "Custo total/pessoa (R$)", "Custo mensal (R$)", "Observação"])
 team = [
-    ("Cozinheiro(a) líder / chef", 1, 4500, "Ver se a cozinheira atual da Oca vem."),
+    ("Cozinheira responsável (sem chef)", 1, 3800, "Sem chef (Ricardo, 06/12): a cozinheira comanda a cozinha. Ver se a cozinheira atual vem."),
     ("Cozinheiro(a)", 2, 2800, ""),
     ("Auxiliar de cozinha", 2, 2300, "Foco do recrutamento com imigrantes venezuelanos."),
     ("Copa, lava-louças e limpeza", 2, 2200, ""),
@@ -281,7 +281,7 @@ for item, v, obs in [
     ("Mobiliário do salão (garimpo OLX e lotes)", 18000, "Pátio fica como está na fase 1."),
     ("Louças, talheres e utensílios", 7000, ""),
     ("Iluminação", 4000, ""),
-    ("Identidade visual e comunicação (fachada, placas, cardápios)", 9000, "Frente de identidade estima ~R$ 9 mil."),
+    ("Produção de identidade (fachada, placas, cardápios impressos)", 4000, "Sem designer contratado (Ricardo, 06/12): identidade feita com Claude; fica só a produção física."),
     ("Instalações, fretes e imprevistos", 12000, ""),
 ]:
     I.cell(ir, 1, item).font = BLACK
