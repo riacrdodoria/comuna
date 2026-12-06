@@ -6,7 +6,7 @@ Versão 0.1, 06/12/2026. Preparado para o Ricardo e o Dr. Alberto. Valores de me
 
 - **O argumento forte não é o preço por m², é a capacidade de pagamento.** Pelo m², o aluguel do térreo (R$ 15 mil por cerca de 540 m² construídos, uns R$ 28/m²) está perto da mediana dos anúncios de lojas grandes do Centro (R$ 30/m²). Por isso o argumento não é "acima do mercado", e sim que o formato (10 m de frente, 68 m de fundo, recuo de 14 m) só serve a restaurante, então a régua é o que um restaurante paga. Mas a ocupação total, de R$ 24,5 mil por mês com IPTU e encargos, consome **31% do faturamento** que o ponto gerou nos últimos 12 meses e 22% do melhor ano. Restaurante saudável fica entre **8% e 12%**. Nesse nível, nenhum operador para em pé, e foi o que aconteceu com a operação anterior.
 - **A alavanca é o pacote.** A Aldeia é a inquilina dos três contratos. Para o proprietário, perder a Aldeia é perder o térreo, dois andares e o estacionamento de uma vez. Para a Aldeia, a alternativa real é devolver o térreo (verificar aviso e multa no contrato).
-- **Proposta para o térreo:** aluguel de **R$ 7,5 mil ou 8% do faturamento bruto, o que for maior**, com 3 meses de carência (obra e abertura), contrato de 5 anos e reajuste por IPCA. Meta de fechamento: R$ 9 a 10 mil de aluguel fixo. Teto: R$ 12 mil, só com carência e escalonamento.
+- **Proposta para o térreo (decisão do Ricardo, 06/12: só aluguel reduzido, sem percentual do faturamento):** aluguel fixo de **R$ 7,5 mil**, com 3 meses de carência (obra e abertura), contrato de 5 anos e reajuste por IPCA. Meta de fechamento: R$ 9 a 10 mil de aluguel fixo. Teto: R$ 12 mil, só com carência e escalonamento.
 - **Aldeia e estacionamento:** a metodologia está pronta (seção 4), mas falta o valor e a área atuais para dizer se estão acima do mercado.
 - **Cuidado com o sigilo:** não citar a Oca nem mostrar os números dela à imobiliária. Usar referências do setor e "a operação anterior encerrou". E combinar o momento do contato, porque os sócios da Oca ainda não sabem da transição.
 
@@ -58,7 +58,6 @@ Leitura honesta: R$ 15 mil por cerca de 540 m² está dentro do que se pede no m
 1. **Vacância.** Havia pelo menos 30 lojas acima de 300 m² anunciadas só no Centro em 06/12 (primeira página do ZAP). Espaço grande demora a alugar, e cada mês vazio custa ao proprietário o aluguel inteiro mais IPTU e condomínio.
 2. **O ponto sai sem cozinha.** Quem entrar precisa investir mais de R$ 100 mil para remontar. Um novo inquilino vai pedir carência e desconto do mesmo jeito.
 3. **Histórico.** O ponto não sustentou o aluguel atual com a operação anterior. Repetir o preço é repetir o resultado.
-4. **Aluguel percentual alinha os dois lados.** Se a Comuna crescer, o proprietário ganha junto.
 
 ## 4. Aldeia e estacionamento: como chegar ao preço
 
@@ -82,7 +81,7 @@ O IGP-M acumulou **6,26%** em 12 meses até novembro de 2026; o IPCA, **4,63%** 
 
 **Pedidos:**
 
-1. **Térreo:** aluguel de R$ 7,5 mil ou 8% do faturamento bruto do operador, o que for maior. Carência de 3 meses (dezembro a fevereiro, obra e abertura). Alternativa sem percentual: escalonado, com R$ 7,5 mil no ano 1, R$ 9 mil no ano 2 e R$ 10,5 mil no ano 3, depois IPCA.
+1. **Térreo:** aluguel fixo de R$ 7,5 mil. Carência de 3 meses (dezembro a fevereiro, obra e abertura). Recuo possível: escalonado, com R$ 7,5 mil no ano 1, R$ 9 mil no ano 2 e R$ 10,5 mil no ano 3, depois IPCA.
 2. **Encargos:** abrir o IPTU e o condomínio e ratear pelo uso real entre os três contratos.
 3. **Andares e estacionamento:** manter o valor ou ajustar à faixa da seção 4, o que for menor.
 4. **Os três:** renovação conjunta por 5 anos, reajuste anual por IPCA e vencimentos alinhados.
@@ -99,7 +98,7 @@ O IGP-M acumulou **6,26%** em 12 meses até novembro de 2026; o IPCA, **4,63%** 
 
 | | Abertura | Meta | Teto |
 |---|---|---|---|
-| Aluguel fixo do térreo | R$ 7,5 mil (ou 8% do faturamento) | R$ 9 a 10 mil | R$ 12 mil, com carência e escalonamento |
+| Aluguel fixo do térreo | R$ 7,5 mil | R$ 9 a 10 mil | R$ 12 mil, com carência e escalonamento |
 | Ocupação total do térreo (com IPTU e encargos) | R$ 10 mil | R$ 12 a 13 mil | R$ 15 mil |
 | Carência no térreo | 3 meses | 2 meses | 1 mês |
 | Índice | IPCA | IPCA | IGP-M com teto |
@@ -138,7 +137,7 @@ Acima do teto, a Comuna não fecha a conta, e a melhor alternativa é devolver o
 >
 > A Aldeia Coworking ocupa hoje, sob três contratos com V.Sas., os dois andares do imóvel da Av. Cândido de Abreu, 381, o térreo comercial e o estacionamento contíguo. Com a desocupação do térreo pela operação de alimentação que ali funcionava, a Aldeia pretende instalar no espaço um novo projeto de alimentação, que exige investimento integral em cozinha, mobiliário e licenças.
 >
-> Para viabilizá-lo e garantir a ocupação contínua do térreo, propomos a renovação conjunta dos três contratos, por 60 meses, nas seguintes condições: (i) térreo: aluguel mensal de R$ 7.500 ou 8% do faturamento bruto da operação, o que for maior, com carência de três meses para obras e abertura; (ii) andares e estacionamento: [manutenção dos valores atuais / valores de R$ ___]; (iii) reajuste anual pelo IPCA nos três contratos; (iv) autorização para cessão ou sublocação do térreo a operador indicado pela Aldeia, para uso como restaurante, café, eventos e cozinha de delivery.
+> Para viabilizá-lo e garantir a ocupação contínua do térreo, propomos a renovação conjunta dos três contratos, por 60 meses, nas seguintes condições: (i) térreo: aluguel mensal de R$ 7.500, com carência de três meses para obras e abertura; (ii) andares e estacionamento: [manutenção dos valores atuais / valores de R$ ___]; (iii) reajuste anual pelo IPCA nos três contratos; (iv) autorização para cessão ou sublocação do térreo a operador indicado pela Aldeia, para uso como restaurante, café, eventos e cozinha de delivery.
 >
 > O custo de ocupação atual do térreo supera em muito o que uma operação de alimentação suporta, que fica entre 8% e 12% do faturamento. A proposta busca um valor sustentável, que mantenha o imóvel ocupado e preserve a relação de longo prazo entre as partes.
 >
