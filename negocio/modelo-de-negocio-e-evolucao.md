@@ -1,6 +1,6 @@
 # Comuna | Modelo de negócio e evolução
 
-Versão 1.2, 06/12/2026 (a Mercearia volta ao plano junto com o café na praça, e os congelados são antecipados). Documento de trabalho para discussão com os sócios.
+Versão 1.3, 06/12/2026 (Mercearia com o café na praça, congelados antecipados, sem obra e sem chef). Documento de trabalho para discussão com os sócios.
 
 > **Resumo.** A Comuna reabre em janeiro operando como o restaurante anterior operava: **café e almoço em buffet**, com o mesmo cardápio base, o mesmo horário e parte do time que já conhece a casa (com o Ricardinho como sócio operador). O que muda na reabertura é só o necessário para operar com segurança e com a nova marca. As melhorias entram depois, uma camada por vez, cada uma com um gatilho claro para começar: **(1) café e Mercearia na praça**, **(2) marmitas para levar e marmitas fit**, **(3) eventos e coffee breaks da Aldeia**, **(4) noite e fim de semana: delivery, dark kitchen e locação do espaço para eventos**, **(5) congelados (marmitas e blocos) no freezer da Mercearia**. Novos pratos entram de forma contínua, testados no próprio buffet. A lógica é usar primeiro a capacidade que já está paga (hoje a operação funciona de segunda a sexta, das 7h às 18h, e a cozinha fica parada à noite e no fim de semana) antes de investir em capacidade nova.
 
@@ -28,7 +28,7 @@ O restaurante anterior operava como **Oca Cozinha e Café**, no mesmo endereço.
 - **O que derrubou a nota:** quase todas as avaliações negativas recentes vêm de **um único evento de Dia dos Namorados** (fila de até 2 horas, pratos que não chegavam, reserva não cumprida) e de **atendimento destreinado** no dia a dia. Uma avaliação também cita preço "no limite".
 
 **O que isso muda no plano:**
-1. **Manter o que o cliente elogiava:** o buffet, o padrão da comida e, se possível, a chef. Vale confirmar se ela segue no time.
+1. **Manter o que o cliente elogiava:** o buffet e o padrão da comida. A Comuna não terá chef (decisão de 06/12); haverá uma cozinheira responsável, então vale saber se quem fazia a comida elogiada segue no time.
 2. **Treinamento de atendimento é obrigatório na reabertura**, não um extra. Padrão de recepção, regra clara de mesas reservadas, quem resolve reclamação.
 3. **Eventos só depois de a operação estar madura.** O fiasco de Dia dos Namorados mostra o risco de vender um evento que a operação não aguenta. Isso reforça deixar eventos para a camada 3, começando pelos coffee breaks e reuniões da Aldeia (previsíveis e pequenos) antes de datas comemorativas abertas ao público.
 4. **A troca de nome é um recomeço de reputação.** Decidido (05/12): os perfis da Oca no Google e no Instagram não serão herdados e provavelmente serão encerrados. A Comuna cria perfis novos, o que também ajuda a separar os negócios (ponto importante porque a Oca tem dívida trabalhista).
@@ -47,7 +47,7 @@ O mesmo de hoje: **segunda a sexta, das 7h às 18h**, com café da manhã, almo�
 | Linha | Como funciona | Observação |
 |---|---|---|
 | **Almoço em buffet** (âncora) | Mesmo formato de antes (a confirmar com o Ricardinho: por quilo ou preço fixo, preço atual, refeições por dia) | É de onde vem a maior parte da receita. Não mexer no preço nem no formato nos primeiros 60 dias sem dado. |
-| **Café** | Café, salgados e doces no balcão, manhã e tarde | Mantém a posição atual se a mudança para a frente exigir obra (ver seção 4). |
+| **Café** | Café, salgados e doces no balcão, manhã e tarde | Mantém a posição atual se não houver pontos de água e esgoto na frente (ver seção 4). |
 | **Bebidas e sobremesas** | Junto do buffet e do caixa | Item de margem alta; vale padronizar a exposição. |
 
 ### Adequações mínimas para reabrir
@@ -67,7 +67,7 @@ Separadas entre o que impede a reabertura e o que só melhora.
 - Pequena alteração de layout já prevista pelos sócios, desde que não envolva hidráulica nem gás.
 - Iluminação e plantas para mudar a percepção do ambiente com pouco custo.
 
-**Para depois (fase 2 em diante):** mudança do café para a praça com a Mercearia (se exigir obra), Casa, ultracongelador, estrutura de delivery.
+**Para depois (fase 2 em diante):** mudança do café para a praça com a Mercearia, Casa, ultracongelador, estrutura de delivery.
 
 ### Metas da fase 1
 - Voltar ao volume de refeições por dia que o restaurante anterior fazia até o fim de fevereiro.
@@ -95,7 +95,7 @@ Uma cozinha de buffet trabalha forte das 7h às 14h e fica praticamente parada �
 
 - **Por que primeiro:** é a melhoria mais visível para a marca, aproveita o verão e o pátio, e vende em horários em que o salão está vazio. O café da Oca chegou a vender 47 cafés por dia em 2025 e caiu para cerca de 25, então há espaço para recuperar. A Mercearia ainda vende para quem passa na rua e para quem sai do almoço, sem comissão de aplicativo.
 - **Gatilho:** buffet estável (volume e CMV dentro da meta por 4 semanas). Se a vistoria mostrar que a área frontal já tem água, esgoto e elétrica, a mudança pode acontecer já na reabertura.
-- **Investimento:** balcão e prateleiras (garimpo ou marcenaria), máquina de espresso e moinho (em comodato com a torrefação, o que é comum), vitrine de pães e bolos, geladeira de bebidas e marmitas frescas, mobiliário externo e guarda-sóis. O custo maior é instalação de água e esgoto se não houver ponto.
+- **Investimento:** balcão e prateleiras (garimpo ou marcenaria), máquina de espresso e moinho (em comodato com a torrefação, o que é comum), vitrine de pães e bolos, geladeira de bebidas e marmitas frescas, mobiliário externo e guarda-sóis. Sem obra: o balcão usa os pontos que já existem.
 - **Licenças:** a venda de produtos de terceiros pode pedir um CNAE de comércio varejista além do de restaurante. Incluir na lista de CNAEs da abertura do CNPJ, com o contador.
 - **Depende de:** vistoria técnica, layout revisado, barista no time, fornecedores de pães (próprio ou parceiro) e de produtos locais.
 - **Indicador:** vendas do café e da Mercearia fora do horário do almoço; tíquete médio; venda de marmitas frescas por dia; ocupação do pátio.
@@ -204,7 +204,7 @@ A mudança do café para a frente é a única melhoria que pode entrar já na re
 2. O caixa precisa ir junto ou continua perto do buffet?
 3. Como fica o fluxo: o cliente do almoço entra pela praça e passa pelo café antes do buffet?
 
-Se houver pontos, a mudança é mobiliário e pode ir para janeiro. Se exigir obra hidráulica, recomendo reabrir com o café onde está e fazer a mudança em fevereiro ou março, com a operação já rodando.
+Decisão do Ricardo (06/12): **não haverá projeto com arquiteto nem obra**, só redecoração e mudança de móveis, usando os pontos existentes. Então: se houver pontos na frente, a mudança é só mobiliário e pode ir para janeiro ou fevereiro. Se não houver, o café da praça funciona sem ponto de água (máquina com reservatório, pia móvel ou apoio na copa) ou fica onde está, e a Mercearia (prateleiras, geladeira e freezer, que só precisam de tomada) vai para a frente do mesmo jeito.
 
 ---
 
