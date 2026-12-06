@@ -1,17 +1,19 @@
 # Sistemas: PDV, autoatendimento, balança, delivery e fiscal
 
-_Versão 2, 05/12/2026. Avaliação aberta: a Comuna não precisa ficar no sistema atual (Cloudfy). A pesquisa usou sites públicos dos fornecedores e comparativos independentes. Nenhum preço foi cotado formalmente: são preços de tabela publicados ou estimativas, marcados como tal._
+_Versão 3, 06/12/2026. Avaliação aberta: a Comuna não precisa ficar no sistema atual (Cloudfy). A pesquisa usou sites públicos dos fornecedores e comparativos independentes. Nenhum preço foi cotado formalmente: são preços de tabela publicados ou estimativas, marcados como tal._
 
 ## 1. Recomendação
 
-**Fazer demonstração com três sistemas, nesta ordem: Sischef, Saipos e Cloudfy. O Sischef é o favorito antes das demos.** O Consumer fica como plano B barato. Decidir até 19/12, assinar quando o CNPJ novo existir.
+_Versão 3 (06/12): ver também o [comparativo visual](comparativo-pdv.html) ([artefato](https://claude.ai/artifact/FXqaYAWViQeNWPMa48hEAN))._
+
+**Fazer demonstração com Cloudfy e Sischef. No papel, os dois atendem a Comuna: Cloudfy 87% e Sischef 80% de aderência ponderada (buffet com peso 3).** O Saipos é bom em delivery, mas não mostra autopesagem com autopagamento de buffet (58%). O Consumer fica como plano B barato (45%). O desempate é o que o Ricardinho conta do Cloudfy no dia a dia e o que cada um faz ao vivo no roteiro da demo. Escolher em dezembro, assinar quando o CNPJ novo existir (depois do encerramento do contrato com a Oca).
 
 | | Por que está na lista |
 |---|---|
-| **Sischef** (favorito) | Feito para self-service: autopesagem pelo cliente e **totem de checkout** na saída, que é exatamente o autopagamento do buffet. Também tem convênio com empresas (público da Aldeia e do Centro Cívico), financeiro forte (DRE, DFC, conciliação), KDS com vários pontos de produção, TEF incluído nos planos maiores, suporte 7 dias. É "super integradora recomendada pelo iFood", o que serve à dark kitchen |
-| **Saipos** | O mais forte em delivery (mais de 50 integrações, roteirização, robô de WhatsApp). É o melhor se a dark kitchen e as marmitas virarem uma parte grande da receita. Ponto a provar na demo: autopagamento de comanda de buffet por quilo, que o site não mostra |
-| **Cloudfy** (atual) | Tem todos os módulos (autopesagem, self-checkout, totem, KDS, 26 apps de delivery, offline) e suporte em Curitiba. Entra como comparação honesta e pela vantagem de o Ricardinho já conhecer. Contra: preço não é público e só dá para avaliar de verdade depois de saber como ele funciona hoje no dia a dia |
-| Consumer (plano B) | Preço baixo e transparente (R$ 59,90 a R$ 269,90/mês). Serve se o orçamento apertar, mas o totem é só de pedido e não há autopagamento de comanda de buffet |
+| **Cloudfy** (atual) | Cobre mais itens: autopesagem, self-checkout, totem, KDS, 26 apps de delivery, offline, NF-e de entrada para mercearia, suporte em Curitiba. Ricardinho já conhece. Abordar como cliente novo, por sigilo |
+| **Sischef** | Melhor alternativa: autopesagem e **totem de checkout** na saída, convênio com empresas, financeiro forte, KDS com vários pontos, suporte 7 dias, recomendado pelo iFood. Ponto a provar: funcionamento sem internet |
+| Saipos | Mais forte em delivery (50+ apps, roteirização, WhatsApp). Mas a página de peso dinâmico mostra o operador pesando, o totem é só de pedido, a contingência não cobre queda da internet do restaurante e a nota em reclamações caiu para 6,6/10. Reconsiderar se delivery passar de um terço da receita |
+| Consumer (plano B) | R$ 59,90 a R$ 269,90/mês, mas sem autopesagem e sem autopagamento de buffet |
 
 Fora da lista, e por quê:
 
@@ -110,7 +112,7 @@ Esse valor e a mensalidade entram no CAPEX e no custo fixo do plano financeiro.
 
 ## 6. Riscos e prazos
 
-**NFC-e e CNPJ (crítico).** O CNPJ novo vai ser aberto depois de 18/12. Para emitir nota é preciso CNPJ ativo, inscrição estadual no PR, certificado A1 e CSC da Sefaz-PR, e isso cai no meio das festas. Se o soft opening for em 18/01, o contador precisa protocolar tudo no primeiro dia útil possível. O sistema pode ser configurado antes (cadastro, cardápio, preços, balanças em teste) e só ligar a emissão quando a inscrição sair. Se a inscrição atrasar, o soft opening precisa atrasar junto: vender sem nota não é opção.
+**NFC-e e CNPJ (crítico).** A empresa nova só será aberta depois do encerramento do contrato com a Oca. Para emitir nota é preciso CNPJ ativo, inscrição estadual no PR, certificado A1 e CSC da Sefaz-PR, e isso cai no meio das festas. Se o soft opening for em 18/01, o contador precisa protocolar tudo no primeiro dia útil possível. O sistema pode ser configurado antes (cadastro, cardápio, preços, balanças em teste) e só ligar a emissão quando a inscrição sair. Se a inscrição atrasar, o soft opening precisa atrasar junto: vender sem nota não é opção.
 
 **Sigilo com os sócios atuais.** Até o distrato com a Oca, não falar com o Cloudfy em nome do restaurante atual nem pedir exportação de dados. O Cloudfy pode ser abordado como cliente novo, sem citar o ponto. Os dados de hoje (cardápio, preços, vendas por dia, ticket médio) devem vir pelo Ricardinho, com o que ele já usa no trabalho, e a cessão desses dados pode entrar no distrato.
 
@@ -118,7 +120,7 @@ Esse valor e a mensalidade entram no CAPEX e no custo fixo do plano financeiro.
 
 ## 7. Perguntas para cada demonstração
 
-1. Rodar o roteiro da seção 1 ao vivo.
+1. Rodar o roteiro da seção 1 ao vivo, mais a venda de um item de mercearia por código de barras.
 2. Preço mensal com: 2 caixas, 2 autopesagens, 2 totens de checkout, 1 totem de pedido, 2 telas de cozinha, delivery (apps + próprio), NFC-e, financeiro e convênio.
 3. Custo de implantação e treinamento. Conseguem instalar entre 04 e 08/01?
 4. Hardware: vendem, alugam ou indicam? Quais balanças e totens são homologados?
@@ -133,9 +135,9 @@ Esse valor e a mensalidade entram no CAPEX e no custo fixo do plano financeiro.
 | Quando | O quê | Quem |
 |---|---|---|
 | Esta semana | Na reunião com o Ricardinho: o que funciona e o que não funciona no Cloudfy, quanto pagam, volume de almoços e cafés por dia, picos de fila | Ricardo |
-| 09 a 13/12 | Demos de Sischef, Saipos e Cloudfy (este como cliente novo) com o roteiro acima; Ricardinho junto | Ricardo e Ricardinho |
+| 09 a 13/12 | Demos de Cloudfy (como cliente novo) e Sischef com o roteiro acima; Ricardinho junto | Ricardo e Ricardinho |
 | Até 19/12 | Escolher o sistema e negociar | Sócios |
-| Logo após 18/12 | Abrir CNPJ, pedir inscrição estadual e certificado A1 | Contador |
+| Logo após o encerramento com a Oca | Abrir CNPJ, pedir inscrição estadual e certificado A1 | Contador |
 | 04 a 08/01 | Instalar PDV, balanças, totens e telas | Fornecedor |
 | 11 a 16/01 | Teste completo e treinamento do time | Time |
 
