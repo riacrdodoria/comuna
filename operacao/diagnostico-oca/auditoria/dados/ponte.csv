@@ -1,0 +1,8 @@
+ordem,etapa,valor_mil,tipo
+1,Jan–nov/2025,1242.5,total
+2,Sábados fechados (inclui evento de mar/25),-45.7,delta
+3,4 dias úteis a menos,-21.1,delta
+4,Quedas de abr–mai e set/2026,-70.6,delta
+5,Menos clientes por dia (157 → 120),-278.4,delta
+6,"Tíquete maior (R$ 33,49 → 35,54)",55.1,delta
+7,Jan–nov/2026,881.7,total
