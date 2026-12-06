@@ -16,7 +16,7 @@ Levantamento feito em 05/12/2026 no Cloudfy da Oca Cozinha Ancestral, com o aces
 | Tíquete médio | **R$ 35,40** em 2026 (R$ 33,70 em 2025) | faturamento ÷ cupons |
 | Dias de operação | seg a sex, ~20 dias por mês, sem sábado e domingo | |
 | Almoço (11h às 14h) | **88% do faturamento** e 81% dos cupons | jun a nov/26 |
-| Preço médio do buffet por quilo | **R$ 86,48/kg** | ago a nov/26 |
+| Preço do buffet por quilo | **R$ 88,90/kg** no cadastro atual; R$ 86,48 de média realizada | ago a nov/26 |
 | Buffet livre | R$ 45,55 em média (R$ 46,90 no preço atual) | ago a nov/26 |
 | Mix (ago a nov/26) | refeições 74%, salgados e doces 11%, bebidas frias 7,5%, café e quentes 7,3% | curva ABC |
 | Compras de mercadoria lançadas | ~26% do faturamento em 2025; nada lançado depois de abr/26 | relatório de compras |
@@ -180,16 +180,83 @@ Pauta: `negocio/pauta-reuniao-ricardinho.md`.
 |---|---|---|
 | 1.1 Faturamento mensal 12 a 24 meses por categoria | Seção 1 (mensal) e seção 4 (mix de ago a nov/26) | Mix de anos anteriores, se interessar (relatórios de até 120 dias) |
 | 1.2 Refeições por dia, dia forte e fraco, meses fracos | ~115 cupons por dia; semana uniforme; dezembro, abril e maio fracos | Recorde de refeições num dia |
-| 1.3 Preço do kg, peso médio, tíquete | R$ 86,48/kg na média; livre a R$ 46,90; tíquete R$ 35 | Data do último reajuste; peso médio pela balança |
+| 1.3 Preço do kg, peso médio, tíquete | R$ 88,90/kg no cadastro (R$ 86,48 de média realizada); livre a R$ 46,90; tíquete R$ 35 | Data do último reajuste; peso médio pela balança |
 | 1.4 Café: vendas e tíquete de manhã e à tarde | Manhã ~R$ 4 mil por mês (tíquete ~R$ 17); tarde ~R$ 5,7 mil por mês | Por que o café é tão pequeno |
 | 1.6 Delivery e para viagem | Delivery irrelevante; marmita ~120 por mês | Se a marmita é para viagem no balcão ou por encomenda |
-| 1.7 Eventos e coffee breaks | Aparecem pouco (buffet reserva, térmicas) | Faturamento fora do sistema? |
+| 1.7 Eventos e coffee breaks | 75 eventos cadastrados (R$ 111 mil em preços), cobrados fora do caixa; a Aldeia é cliente recorrente | Quanto os eventos rendem por mês e como são cobrados |
 | 1.9 Itens mais rentáveis do café | Cappuccinos, coados, pão de queijo e latte lideram em valor | Custos (não cadastrados no sistema) |
-| 2.1 CMV e fornecedores | Compras lançadas = 26% do faturamento em 2025; parou em abr/26 | CMV real e os principais fornecedores |
+| 2.1 CMV e fornecedores | Compras lançadas = 26% do faturamento em 2025; parou em abr/26; 47 fornecedores (seção 12) | CMV real e quais fornecedores ele recomenda manter |
 | 2.4 Taxas de cartão e vouchers | Cartão = 70%; "Outros" e "Cheque" = 19% (provavelmente PIX e vouchers) | Adquirente, taxas, peso de cada voucher |
 | 5.1 e 5.2 Sistema atual | Confirmado: Cloudfy, um PDV, certificado vencido, sem custos nem conferência de caixa | Mensalidade, fidelidade, satisfação |
 | — Queda de 2026 | -29% contra 2025 | **Pergunta nova:** o que mudou em 2026? |
 
+## 9. Mix por grupo ao longo de 24 meses
+
+Curva ABC por grupo em janelas de 120 dias (o limite do sistema). Valores em R$ mil.
+
+| Grupo | dez/24-mar/25 | abr-jul/25 | ago-nov/25 | dez/25-mar/26 | abr-jul/26 | ago-nov/26 |
+|---|---:|---:|---:|---:|---:|---:|
+| **Total** | **460,6** | **440,1** | **413,5** | **327,8** | **284,4** | **326,1** |
+| Almoço | 323,5 | 327,8 | 304,7 | 258,5 | 227,2 | 242,4 |
+| Bebidas em lata e água | 44,9 | 30,4 | 31,8 | 26,0 | 18,8 | 24,7 |
+| Bebidas quentes (café) | 25,1 | 35,2 | 31,8 | 14,8 | 15,2 | 22,6 |
+| Bolos | 26,3 | 20,4 | 16,4 | 9,7 | 10,2 | 14,1 |
+| Salgados | 18,9 | 20,2 | 19,0 | 9,0 | 7,9 | 12,1 |
+| Cerveja e chope | 12,7 | 0,3 | 0,3 | 0,2 | 0,1 | 0,0 |
+| Bebidas geladas (cafés gelados, sucos) | 4,9 | 1,6 | 2,1 | 2,8 | 0,7 | 1,3 |
+| Doces, café avulso, revenda, picolé, pizza | 1,9 | 0,8 | 2,9 | 4,2 | 2,5 | 5,6 |
+
+- **O café caiu mais que o almoço:** café, bolos e salgados juntos foram de ~R$ 20 mil por mês em 2025 para ~R$ 9 a 12 mil por mês em 2026 (-45%). O almoço caiu ~25%.
+- **Cerveja e chope** venderam R$ 12,7 mil entre dez/24 e mar/25 (havia algum movimento à noite ou em eventos) e praticamente zeraram depois.
+- **Pizza:** há 81 pizzas e porções cadastradas (um cardápio de pizzaria completo), mas a venda total foi de R$ 1,8 mil em 24 meses. Foi uma tentativa que não pegou.
+- **Eventos não passam pelo PDV:** o grupo "Serviços" tem venda quase zero no caixa, embora existam 75 serviços de evento cadastrados (seção 11).
+
+## 10. Cardápio e preços atuais
+
+O cadastro tem **403 produtos ativos**. A tabela completa, sem as pizzas e os serviços de evento, está em [`cardapio-precos-oca.csv`](cardapio-precos-oca.csv). Principais preços:
+
+| Item | Preço |
+|---|---:|
+| Buffet por kg | R$ 88,90/kg |
+| Buffet livre | R$ 46,90 |
+| Buffet especial | R$ 49,90 |
+| Marmita ou prato feito | R$ 27,90 |
+| Marmita de convênio (dois convênios cadastrados) | R$ 23,00 |
+| Sobremesa por kg | R$ 79,90/kg |
+| Espresso, duplo, coado | R$ 7 / R$ 9 / R$ 10 |
+| Latte, cappuccino, mocca | R$ 12 / R$ 15 / R$ 15 |
+| Métodos (V60) e gelados | R$ 15 a R$ 19 |
+| Pão de queijo, coxinha | R$ 3,50 / R$ 3 |
+| Salgados assados e fritos | R$ 7 a R$ 18 |
+| Bolo (fatia simples, especial, premium) | R$ 9 / R$ 17 / R$ 20 |
+| Refrigerante em lata, água | R$ 6 / R$ 4,50 |
+
+- O custo cadastrado existe para parte dos itens, mas muitas vezes é igual ao preço ou um valor redondo. Não serve como ficha técnica. Não há fichas técnicas cadastradas.
+- Insumos do café com custo: café para espresso a R$ 72/kg, café para filtrado a R$ 188/kg, leite a R$ 5/L, leite de aveia a R$ 12,90/L, xaropes a R$ 90 a garrafa.
+
+## 11. Eventos, coffee breaks e convênios
+
+- **75 serviços de evento cadastrados** como produtos (um por evento), que somam R$ 111 mil em preços. São coffee breaks e almoços para empresas, para a própria Aldeia (várias dezenas de coffees em salas da Aldeia e da Estação) e para eventos privados. Vão de R$ 90 a R$ 10,7 mil, e a maioria fica entre R$ 200 e R$ 1.500.
+- Como esse faturamento **não aparece nas vendas do caixa**, provavelmente era cobrado por fora (nota avulsa, boleto ou transferência). O faturamento real da Oca é, portanto, um pouco maior do que o dos relatórios de venda. Perguntar ao Ricardinho quanto os eventos rendem por mês.
+- Há **convênios de marmita** com duas organizações (marmita a R$ 23 e faturas mensais cadastradas de R$ 2,5 mil a R$ 9,3 mil).
+- **Para a Comuna:** isso confirma a demanda da camada "eventos Aldeia" do modelo de negócio. A Aldeia já é cliente recorrente de coffee break. Vale montar um cardápio fechado de coffee por pessoa, com o faturamento entrando no sistema.
+
+## 12. Fornecedores cadastrados
+
+São 47 fornecedores, todos pessoa jurídica. Por tipo:
+
+- **Carnes e frios:** Aroma da Carne, Primaz Frigorífico, GT Foods, Friosete, Lacto Minas, Sol de Minas, De Marchi.
+- **Hortifrúti:** Cia da Verdura, Verde Distribuidora.
+- **Mercearia e distribuidores:** Itapuí, Mega Brasil, Light Distribuidora, Copal Alimentos, S.O.S Alimentos, Comercial S.L.M, Condor (atacarejo).
+- **Congelados e salgados prontos:** Leve Sabor Congelados, Chefs Factory, Stampa Food, Beca Indústria.
+- **Café:** Royalty Quality Coffee, Baristo CWB, Klas Cafeteria.
+- **Bebidas:** Spal (Coca-Cola), Red Bull, Adega.
+- **Embalagens e descartáveis:** Casa Nova, CP Embalagens, Copapel, Comercial Barbante & Papel.
+- **Gás:** Consigaz (GLP a granel).
+- **Utensílios e outros:** Oxford Porcelanas, Mirai Utilidades, Balaroti, Kalunga, Tecnopar, Genialgraph, Confeitar, Trentini, OESA, All Serviços.
+
+O valor comprado de cada fornecedor não sai nos relatórios disponíveis. Os itens mais comprados (seção 7) são carnes bovinas e suínas, e GLP.
+
 ## Como os dados foram obtidos
 
-Relatórios do Cloudfy consultados (só leitura): resumo de vendas (mensal, diário e por hora; total de vendas e total de clientes), curva ABC de vendas por produto, fechamento por operador e forma de pagamento, cancelamento e estorno, compras mensais (2025 e 2026), monitor da empresa e alerta da página inicial. Os relatórios foram lidos na própria tela do navegador. Nenhum arquivo foi enviado a terceiros e nenhum cadastro foi alterado.
+Relatórios do Cloudfy consultados (só leitura): cadastro de produtos e de fornecedores, curva ABC por grupo (24 meses), resumo de vendas (mensal, diário e por hora; total de vendas e total de clientes), curva ABC de vendas por produto, fechamento por operador e forma de pagamento, cancelamento e estorno, compras mensais (2025 e 2026), monitor da empresa e alerta da página inicial. Os relatórios foram lidos na própria tela do navegador. Nenhum arquivo foi enviado a terceiros e nenhum cadastro foi alterado.
