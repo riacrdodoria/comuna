@@ -208,3 +208,27 @@ O sistema começa em jun/2024. No 2º semestre de 2024 a casa já faturava R$ 98
 5. A casa fechou de 7 a 9/09 por quê? O que houve em 24 e 28/09?
 
 Inventário do que foi salvo do Cloudfy: `../inventario-cloudfy.md`.
+
+## Cenário: e se os estornos de abr–mai não fossem perda de venda? (06/12, a confirmar com Ricardinho)
+
+Hipótese do Ricardo: nos estornos em lote de 09/04 a 19/06/2026, o dinheiro entrou — a comanda é que não foi fechada direito. Ou seja, não foram vendas perdidas. Para testar, somamos esses estornos de volta ao faturamento e mantemos só a taxa normal de estorno dos outros meses (~3,2%, média de 2025) como cancelamento de verdade.
+
+| Mês | Faturamento registrado | Estornos | **Faturamento ajustado** | Fat/dia registrado | Fat/dia ajustado |
+|---|---:|---:|---:|---:|---:|
+| abr/26 | R$ 60.298 | R$ 36.319 | **R$ 93.525** | R$ 3.015 | R$ 4.676 |
+| mai/26 | R$ 56.681 | R$ 33.778 | **R$ 87.564** | R$ 2.834 | R$ 4.378 |
+| jun/26 | R$ 77.511 | R$ 7.268 | **R$ 82.066** | R$ 3.691 | R$ 3.908 |
+
+Com o ajuste, abr e mai deixam de ser meses de crise e voltam ao patamar normal de 2026 (o fat/dia de abril, R$ 4.676, fica igual ao de março, R$ 4.694). Isso bate com o que já tínhamos visto: a venda bruta por dia de abril e maio era igual à de um mês normal.
+
+**No ano (jan–nov):**
+
+| Cenário | Faturamento jan–nov/26 | Queda vs 2025 |
+|---|---:|---:|
+| Registrado | R$ 881,7 mil | −29,0% |
+| **Ajustado (estorno = venda real, taxa normal mantida)** | **R$ 950,4 mil** | **−23,5%** |
+| Ajustado (100% dos estornos como venda) | R$ 959,1 mil | −22,8% |
+
+Ou seja: tratando esses estornos como venda que entrou, a queda do ano cai de **29% para cerca de 23,5%**. Os estornos em lote distorceram cerca de **R$ 69 mil** (uns 5,5 pontos da queda). O resto da queda — cerca de R$ 292 mil, ou 23,5% — continua real e vem de menos clientes, do café e da tarde que despencaram e dos sábados fechados.
+
+**Para confirmar com o Ricardinho:** esses lotes da manhã nas comandas 1 e 2 eram consumo que foi pago (dinheiro/cartão) mas ficou com a comanda aberta e foi estornado no fechamento do dia seguinte? Se sim, o dinheiro entrou no caixa e a venda é real — só não foi registrada como venda fechada. Dados do cenário em `dados/faturamento_cenario_estorno.csv`.
