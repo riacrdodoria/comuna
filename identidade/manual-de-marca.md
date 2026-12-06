@@ -43,7 +43,7 @@ O motivo é societário e jurídico (ver a frente societária). Na dúvida sobre
 
 | Público | O que procura | Mensagem |
 |---|---|---|
-| Membros e equipes da Aldeia | Praticidade, um lugar para encontros e reuniões | "Desce, almoça, volta. E quando precisar, a Casa é sua." |
+| Membros e equipes da Aldeia | Praticidade, um lugar para encontros e reuniões | "Desce, almoça, volta. E quando precisar, a Sala do Comuna é sua." |
 | Servidores e escritórios do Centro Cívico | Almoço rápido e confiável, preço justo, café bom | "Chegou almoço novo no Centro Cívico. Por quilo, rápido e com café na praça." |
 | Quem passa na praça | Um café, um doce, um lugar para sentar | "Café de rua, aberto para a praça." |
 | Quem não tem tempo de cozinhar | Comida pronta para a semana | "Comida de verdade para a sua semana." (marmitas) |
@@ -51,7 +51,7 @@ O motivo é societário e jurídico (ver a frente societária). Na dúvida sobre
 ### Pilares (o que a marca sempre comunica)
 
 1. **Comida de verdade.** Feita aqui, todo dia, com ingrediente fresco. Mostrar a cozinha, o preparo, a mão de quem faz.
-2. **Lugar de encontro.** Praça, mesa grande, café na calçada. A Comuna é ponto de referência do bairro.
+2. **Lugar de encontro.** Pátio, mesas coletivas, café na calçada. A Comuna é ponto de referência do bairro.
 3. **Preço justo e rapidez.** O almoço cabe no dia e no bolso. Fila andando, pagamento sem espera.
 4. **Gente da casa.** O time é a cara da Comuna. Pessoas com nome e história, de Curitiba e de outros lugares.
 
@@ -69,10 +69,10 @@ A Comuna fala como **o dono do lugar do bairro que conhece todo mundo pelo nome*
 
 **Regras práticas**
 
-- Tratar por "você". Falar "a gente" no lugar de "nós" em redes, lousas e cartazes. Em contratos, propostas para empresas e cardápio da Casa, um tom um pouco mais formal ("nós").
+- Tratar por "você". Falar "a gente" no lugar de "nós" em redes, lousas e cartazes. Em contratos, propostas para empresas e cardápio da Sala do Comuna, um tom um pouco mais formal ("nós").
 - Uma ideia por frase. Lousa e cartaz têm no máximo 8 palavras por linha.
 - Nomear as coisas pelo que são: "frango assado", não "ave dourada ao forno". Pode ter um detalhe gostoso ("frango assado com limão e alecrim").
-- Usar os nomes dos ambientes como lugares do bairro: "te vejo na Praça", "reservamos a Mesa Grande".
+- Usar os nomes dos ambientes como lugares do bairro: "te vejo no Pátio", "reservamos a Sala do Comuna".
 - Nada de inglês desnecessário ("fit" e "delivery" tudo bem, porque o público usa).
 - O time tem pessoas de outros países, inclusive da Venezuela. Isso é motivo de orgulho e pode aparecer com naturalidade (apresentar quem cozinha, um prato da casa de alguém), nunca como exotismo ou caridade.
 
@@ -94,26 +94,26 @@ A Comuna fala como **o dono do lugar do bairro que conhece todo mundo pelo nome*
 
 ## 5. Logotipo
 
-Base: o estudo do concept book. Palavra COMUNA em letras grossas condensadas com textura de carimbo, um traço de pincel terracota sob "MUN" e "COZINHA URBANA" em caixa alta bem espaçada.
+**O logo é o que já estava definido no concept book** (painel [01_identidade](../referencias/concept-book/imagens/01_identidade.png)): COMUNA em letras grossas com textura de carimbo, o traço de pincel terracota sob "MUN" e COZINHA URBANA em caixa alta espaçada. Nada foi redesenhado.
 
-**Arquivos:** o logo v1 já existe em vetor, desenhado com Claude a partir do estudo do concept book, em [`arquivos/`](arquivos/): SVG e PDF (vetor puro, sem fonte embutida) e PNG transparente de 2000 px, em todas as versões abaixo. Veja a [prancha](arquivos/prancha-logos.png). Os arquivos são gerados pelo script [`scripts/gerar_logo.py`](scripts/gerar_logo.py), a partir da Anton (com 12% mais largura) e da Jost Medium, ambas com licença livre. Qualquer ajuste (espessura do traço, espaçamento, textura) é feito no script e todos os arquivos saem de novo, iguais entre si.
+**Arquivos:** o logo original foi vetorizado direto do painel do concept book, com o mesmo desenho de letra, traço e textura. Os arquivos estão em [`arquivos/`](arquivos/): SVG e PDF (vetor puro) e PNG transparente de 2000 px. Veja a [prancha](arquivos/prancha-logos.png). Scripts: [`scripts/vetorizar_logo_original.py`](scripts/vetorizar_logo_original.py) extrai o desenho e [`scripts/gerar_logo.py`](scripts/gerar_logo.py) monta as versões e as cores. Como o painel original tem resolução limitada, numa fachada muito grande vale conferir a prova impressa em escala antes de produzir.
 
-**Versões**
+**Versões** (todas saem do mesmo desenho)
 
 | Versão | Uso |
 |---|---|
-| Principal: COMUNA + traço + COZINHA URBANA | Fachada, cardápio, redes, embalagem grande |
-| Compacta: COMUNA + traço | Avental, copo, adesivo, bordado pequeno |
-| Selo: "C" com traço dentro de um círculo ou carimbo redondo | Avatar das redes, lacre de marmita, carimbo de saco kraft, ícone do app |
-| Monocromática | Carimbo, bordado de uma cor, gravação a laser em madeira |
-| Com textura (principal) | Fachada pintada, lousa, cartaz, avental grande |
+| Principal com textura (como no concept book) | Fachada, placa, cardápio, lousa, cartaz, avental |
+| Principal limpa (mesmo desenho, sem a textura) | Tamanhos pequenos, telas, bordado, gravação a laser |
+| Compacta: COMUNA + traço, sem o descritor | Avental, copo, carimbo, adesivo, avatar das redes |
+| Creme sobre terracota, sem o traço | Como no painel original: faixas, capas e chamadas |
+| Monocromática (preto ou branco) | Carimbo, bordado de uma cor, documentos |
 
-**Cores do logo:** creme sobre carvão (principal), carvão sobre creme, creme sobre terracota. O traço é sempre terracota, exceto nas versões de uma cor.
+**Cores do logo** (as do painel original): carvão sobre creme, creme sobre carvão, creme sobre terracota (sem traço). O traço é terracota, exceto nas versões de uma cor e sobre fundo terracota.
 
 **Regras**
 
 - Área de respiro em volta do logo igual à altura do "O".
-- Tamanho mínimo: 25 mm de largura no impresso, 120 px na tela. Abaixo disso, usar a versão compacta ou o selo.
+- Tamanho mínimo: 25 mm de largura no impresso, 120 px na tela. Abaixo disso, usar a versão compacta.
 - A textura de carimbo é para peças grandes (fachada, lousa, cartaz, avental). Em tamanhos pequenos e no digital pequeno, usar a versão limpa para não virar borrão.
 - Não esticar, não inclinar, não trocar a fonte, não colocar sombra, não usar sobre foto com muito detalhe sem uma faixa de cor por trás.
 
@@ -127,21 +127,12 @@ Do concept book: oliva, terracota, mostarda, creme e madeira. Acrescentamos o **
 | Creme | `#F1E6D2` | 241, 230, 210 | Base clara, fundo | Cardápio, papelaria, fundo das redes |
 | Terracota | `#B8492B` | 184, 73, 43 | Cor de destaque da marca | Traço do logo, preços, chamadas, botões |
 | Oliva | `#5E6B32` | 94, 107, 50 | Cor de apoio | Balcão do café (azulejo verde), uniforme do café, linha fit |
-| Mostarda | `#E2A72E` | 226, 167, 46 | Acento pequeno | Selos, "novo", destaques pontuais. Nunca como fundo de texto creme |
+| Mostarda | `#E2A72E` | 226, 167, 46 | Acento pequeno | Etiquetas, "novo", destaques pontuais. Nunca como fundo de texto creme |
 | Madeira | `#7A4F2E` | 122, 79, 46 | Material, não tinta | Mobiliário, placas de madeira, couro do avental |
 
 **Proporção:** cerca de 60% carvão e creme, 25% materiais (madeira, cascalho, ferro, plantas), 10% terracota, 5% oliva e mostarda.
 
 **Contraste:** creme sobre carvão e carvão sobre creme passam com folga para leitura. Creme sobre terracota funciona para títulos e chamadas curtas, não para texto pequeno. Mostarda nunca leva texto creme.
-
-**Código de cor por linha de produto** (ajuda o cliente a achar as coisas no freezer e no cardápio):
-
-| Linha | Cor |
-|---|---|
-| Restaurante e buffet | Terracota |
-| Café da Praça | Oliva |
-| Marmitas da Semana (congeladas) | Carvão com etiqueta creme |
-| Marmitas Leves (fit) | Oliva claro, `#8A9A4F` |
 
 ## 7. Tipografia
 
@@ -149,35 +140,35 @@ Proposta com fontes gratuitas (Google Fonts, licença livre para uso comercial),
 
 | Uso | Fonte | Observação |
 |---|---|---|
-| Títulos e chamadas | **Anton** (a mesma base do logo) | Condensada e grossa, conversa com o logo. Só em caixa alta |
+| Títulos e chamadas | **Anton** | Condensada e grossa, conversa com o logo. Só em caixa alta |
 | Descritor e etiquetas | **Jost Medium**, caixa alta, espaçamento largo | Mesma lógica do "COZINHA URBANA" |
 | Texto, cardápio, preços | **Work Sans** (Regular e SemiBold) | Muito legível em tamanho pequeno e em tela |
 | Lousas | Letra à mão, giz branco | Escrita por alguém do time, com o logo pintado ou em adesivo no topo |
 
-O logotipo é desenho próprio e não usa nenhuma dessas fontes diretamente.
+O logotipo é o desenho do concept book e não usa nenhuma dessas fontes. As fontes são só para os textos das peças.
 
 ## 8. Elementos gráficos e fotografia
 
 - **Traço de pincel terracota:** elemento de marca para sublinhar preço, prato do dia, chamada. Usar um por peça.
 - **Ilustração botânica em traço** (como no cardápio do concept book): folhas e ervas em linha fina carvão, para cardápio, embalagem e parede.
-- **Carimbo:** selo da Comuna aplicado à mão no saco kraft, na tampa da marmita e no copo do café. Barato e com cara de feito aqui.
+- **Carimbo:** logo compacto da Comuna aplicado à mão no saco kraft, na tampa da marmita e no copo do café. Barato e com cara de feito aqui.
 - **Lousas pretas com moldura de madeira:** são a principal mídia dentro do salão e na calçada.
 - **Ícones** simples em traço (xícara, cesta, pessoas, calendário), como no painel da mercearia.
 - **Fotografia:** luz natural ou quente, comida de verdade no prato da casa, mãos do time, praça com gente. Nada de banco de imagem, nada de foto escura de restaurante de luxo.
 
 ## 9. Arquitetura da marca
 
-A Comuna é a marca-mãe. Tudo que o cliente vê no local leva o nome Comuna. As linhas novas entram como "sobrenomes", não como marcas soltas.
+A Comuna é a marca única. Os nomes das linhas e dos espaços são os que já estão no concept book e na planta nova, sem sub-marcas inventadas.
 
-| Camada | Nome | Quando |
-|---|---|---|
-| Marca-mãe | COMUNA Cozinha Urbana | Abertura (18/01) |
-| Ambientes | Praça, Varanda, Cantina, Mesa Grande, Casa | Sinalização a partir da inauguração (01/02) |
-| Café de rua | **Café da Praça** (por Comuna) | Quando o café for para a frente, servindo a praça, conforme a planta nova |
-| Marmitas congeladas | **Marmitas da Semana** | Fase 2 |
-| Marmitas fit | **Comuna Leve** | Fase 2 |
-| Delivery da própria comida | **Comuna** no iFood e no WhatsApp | Fase 2 |
-| Dark kitchen | **Marcas virtuais próprias**, sem o nome Comuna | Fase 3 |
+| Camada | Nomes (como nos materiais originais) |
+|---|---|
+| Marca | COMUNA Cozinha Urbana |
+| Frases | "Um bairro dentro da cidade." · "Um lugar que conecta cidade, comida e pessoas." · "Restaurante, café e vendinha em um só lugar. Comida de verdade, para agora e para a sua semana." |
+| O que a Comuna oferece | Mercearia · Café · Pão artesanal · Restaurante · Encontros |
+| Espaços (planta nova) | Pátio urbano · Mercearia + Café · Salão frontal · Buffet · Salão intermediário · Sala do Comuna |
+| Mercearia | Café de rua, marmitas congeladas, proteínas, snacks e produtos locais ("Comida de verdade para a sua semana") |
+| Delivery da própria comida | Comuna, no iFood e no WhatsApp (fase 2) |
+| Dark kitchen | Marcas virtuais próprias, sem o nome Comuna (fase 3, recomendação) |
 
 **Por que a dark kitchen fica fora da marca Comuna:** as marcas de delivery vivem de um produto único (ex.: só bowls, só parmegiana), concorrem por preço e recebem avaliação no app. Separar protege a reputação da Comuna se uma marca virtual não der certo, e permite testar e trocar conceitos sem mexer na fachada. O que sai da mesma cozinha com o nome Comuna (marmitas, pratos do buffet) é vendido como Comuna.
 

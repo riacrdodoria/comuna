@@ -8,6 +8,6 @@ Marca da Comuna | Cozinha Urbana, a partir do [concept book](../referencias/conc
 | [Aplicações da abertura](aplicacoes-lancamento.md) | O que precisa estar pronto para o soft opening (18/01) e a inauguração (01/02): fachada, cardápio, uniforme, redes, prazos e orçamento estimado |
 | [Painel da marca](painel-da-marca.html) ([imagem](painel-da-marca.png)) | Prancha visual com logo, paleta, tipografia, voz e exemplos de aplicação |
 
-| [Arquivos do logo](arquivos/) ([prancha](arquivos/prancha-logos.png)) | Logo v1 em SVG, PDF e PNG: principal, compacta, selo, monocromática e com textura. Gerado por [`scripts/gerar_logo.py`](scripts/gerar_logo.py) |
+| [Arquivos do logo](arquivos/) ([prancha](arquivos/prancha-logos.png)) | Logo original do concept book vetorizado, em SVG, PDF e PNG: principal com textura, limpa, compacta, creme sobre terracota e monocromática. Scripts em [`scripts/`](scripts/) |
 
 Toda a identidade é feita com Claude, sem designer contratado.

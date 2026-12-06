@@ -2,14 +2,14 @@
 
 Versão de 06/12/2026. Complementa o [manual de marca](manual-de-marca.md) e segue as datas do [plano](../plano/plano-e-cronograma.md): entrega do ponto em 16 ou 18/12, soft opening em 18/01/2027 e inauguração em 01/02/2027.
 
-> **Resumo.** Para o soft opening precisamos de pouca coisa, mas bem feita: logo em vetor, fachada legível, lousas e plaquinhas do buffet, um cartaz que explique o pagamento por token, aventais e perfis nas redes. O resto (sinalização dos ambientes, Café da Praça, embalagens de marmita, delivery) entra na inauguração ou depois. A criação é toda feita com Claude, sem designer, e o logo em vetor já está pronto. Estimativa de produção de P0 e P1 somados: **R$ 6,7 mil a R$ 15 mil** (faixa larga porque nada foi cotado), contra R$ 5 mil previstos no orçamento preliminar. Com as economias da seção 7, dá para fechar perto de R$ 7 mil.
+> **Resumo.** Para o soft opening precisamos de pouca coisa, mas bem feita: logo em vetor, fachada legível, lousas e plaquinhas do buffet, um cartaz que explique o pagamento por token, aventais e perfis nas redes. O resto (sinalização dos espaços, café na frente, embalagens de marmita, delivery) entra na inauguração ou depois. A identidade é a do concept book. As peças são feitas com Claude, sem designer, e o logo original já está em vetor. Estimativa de produção de P0 e P1 somados: **R$ 6,7 mil a R$ 15 mil** (faixa larga porque nada foi cotado), contra R$ 5 mil previstos no orçamento preliminar. Com as economias da seção 7, dá para fechar perto de R$ 7 mil.
 
 ## Prioridades
 
 | Prioridade | Quando precisa estar pronto | O que entra |
 |---|---|---|
 | **P0** | Soft opening, 18/01 | Arquivos da marca, fachada, tapume "em breve", buffet e lousas, cartaz do pagamento, aventais e camisetas, Instagram, Google e WhatsApp |
-| **P1** | Inauguração, 01/02 | Placa bandeira, sinalização dos ambientes, identidade do Café da Praça, copos e saquinhos, material de eventos para a Aldeia |
+| **P1** | Inauguração, 01/02 | Placa bandeira, sinalização dos espaços, identidade do café e da Mercearia, copos e saquinhos, material de eventos para a Aldeia |
 | **P2** | Fevereiro em diante | Rótulos e etiquetas das marmitas, adesivo do freezer, perfil do iFood, sacola de delivery, site simples |
 | **P3** | Quando a dark kitchen começar | Marcas virtuais próprias, fora da marca Comuna (ver manual, seção 9) |
 
@@ -19,7 +19,7 @@ Versão de 06/12/2026. Complementa o [manual de marca](manual-de-marca.md) e seg
 
 Não haverá designer contratado: toda a identidade é feita com Claude, e as peças saem prontas para a gráfica, o bordado e o letrista.
 
-- **Feito:** logo em vetor (principal, compacta, selo, monocromática e com textura) em SVG, PDF e PNG, em [`arquivos/`](arquivos/).
+- **Feito:** o logo original do concept book vetorizado (principal com textura, limpa, compacta, creme sobre terracota e monocromática) em SVG, PDF e PNG, em [`arquivos/`](arquivos/).
 - **A fazer com Claude, nesta ordem:**
   1. Arquivo do tapume (até 14/12).
   2. Modelos de post, story e destaques do Instagram e avatar (até 11/12).
@@ -65,7 +65,7 @@ Base: avental do [painel de identidade](../referencias/concept-book/imagens/01_i
 | Peça | Para quem | Especificação | Quantidade (time pequeno) | Estimativa |
 |---|---|---|---|---|
 | Avental de peito | Salão, buffet, café | Brim carvão, alça de couro ou lona caramelo, logo compacto bordado em creme com traço terracota | 12 a 15 | R$ 70 a R$ 120 cada |
-| Camiseta | Todo o time | Malha carvão (salão e cozinha) e oliva (café), logo compacto em silk creme no peito, selo nas costas | 2 a 3 por pessoa | R$ 40 a R$ 60 cada |
+| Camiseta | Todo o time | Malha carvão (salão e cozinha) e oliva (café), logo compacto em silk creme no peito | 2 a 3 por pessoa | R$ 40 a R$ 60 cada |
 | Cozinha | Cozinheiros | Dólmã ou camiseta carvão, avental de cintura, touca ou bandana carvão, conforme exigência da Vigilância Sanitária | Conforme o time | Incluir na conta acima |
 | Crachá | Todo o time | Pequeno, madeira ou acrílico, com o primeiro nome. Reforça o pilar "gente da casa" | 1 por pessoa | R$ 15 a R$ 30 cada |
 
@@ -100,16 +100,16 @@ A lógica é a de qualquer restaurante novo: criar curiosidade antes, abrir com 
 ## 5. Itens P1 (inauguração, 01/02)
 
 - **Placa bandeira** de ferro e chapa pintada, perpendicular à fachada, como no painel de identidade. R$ 800 a R$ 1.500.
-- **Sinalização dos ambientes:** Praça, Varanda, Cantina e Mesa Grande (Casa entra quando a sala for ativada), em placas de madeira com letra pintada ou gravada a laser. R$ 400 a R$ 900.
-- **Café da Praça** (só quando o café for para a área externa; a [frente de licenças](https://github.com/riacrdodoria/comuna/pull/6) recomenda deixar isso para a fase 2, então este item pode passar para P2): identidade do balcão externo (azulejo verde oliva, lousa, logo "Café da Praça por Comuna"), copo de papel kraft com carimbo, guardanapo e saquinho de pão com carimbo. Carimbo de borracha com o selo: R$ 80 a R$ 150. Copos e saquinhos lisos carimbados à mão custam muito menos que impressos.
-- **Material de eventos para a Aldeia:** PDF de uma página com cardápio de coffee break e almoço para grupos. A sinalização e o material da Casa e da Mercearia ficam para depois, porque o [modelo de negócio](https://github.com/riacrdodoria/comuna/pull/1) tira essas duas linhas do escopo de 01/02.
+- **Sinalização dos espaços:** Pátio urbano, Mercearia + Café, Salão frontal, Buffet e Salão intermediário (a Sala do Comuna entra quando for ativada), em placas de madeira com letra pintada ou gravada a laser. R$ 400 a R$ 900.
+- **Café e Mercearia na frente** (só quando o café for para a área externa; a [frente de licenças](https://github.com/riacrdodoria/comuna/pull/6) recomenda deixar isso para a fase 2, então este item pode passar para P2): balcão externo como no concept book (azulejo verde oliva, lousa com café, sucos e doces, logo Comuna), copo de papel kraft com carimbo, guardanapo e saquinho de pão com carimbo. Carimbo de borracha com o logo compacto: R$ 80 a R$ 150. Copos e saquinhos lisos carimbados à mão custam muito menos que impressos.
+- **Material de eventos para a Aldeia:** PDF de uma página com cardápio de coffee break e almoço para grupos. A sinalização e o material da Sala do Comuna e da Mercearia ficam para depois, porque o [modelo de negócio](https://github.com/riacrdodoria/comuna/pull/1) tira essas duas linhas do escopo de 01/02.
 
 ## 6. Itens P2 (fevereiro em diante)
 
-- **Marmitas da Semana e Comuna Leve:** tampa com carimbo ou adesivo do selo, etiqueta com prato, data de produção, validade, modo de preparo, ingredientes e alérgenos, e tabela nutricional na linha fit (conferir as exigências de rotulagem da Anvisa antes de vender embalado).
+- **Marmitas congeladas e fit:** tampa com carimbo ou adesivo do logo compacto, etiqueta com prato, data de produção, validade, modo de preparo, ingredientes e alérgenos, e tabela nutricional na linha fit (conferir as exigências de rotulagem da Anvisa antes de vender embalado).
 - **Adesivo do freezer** da vendinha: "Marmitas congeladas. Comida de verdade para a sua semana."
-- **iFood e delivery:** perfil da Comuna com fotos próprias, sacola kraft com carimbo, lacre de segurança com o selo.
-- **Site simples:** uma página com cardápio, horário, Casa e eventos, e link do WhatsApp.
+- **iFood e delivery:** perfil da Comuna com fotos próprias, sacola kraft com carimbo, lacre de segurança com o logo compacto.
+- **Site simples:** uma página com cardápio, horário, Sala do Comuna e eventos, e link do WhatsApp.
 
 ## 7. Orçamento estimado (não cotado)
 
@@ -121,7 +121,7 @@ A lógica é a de qualquer restaurante novo: criar curiosidade antes, abrir com 
 | 3. Uniforme (aventais, camisetas, crachás) | 2.000 | 5.000 |
 | 4. Redes | 0 | 300 |
 | **Total P0** | **5.350** | **12.400** |
-| P1 (placa bandeira, ambientes, carimbo, Café da Praça) | 1.300 | 2.550 |
+| P1 (placa bandeira, espaços, carimbo, café na frente) | 1.300 | 2.550 |
 
 O orçamento preliminar reservou R$ 5 mil para identidade. Para caber perto disso: lousas e cavaletes vindos do garimpo, letreiro pintado à mão no lugar de chapa, camisetas só para quem atende o público e uniformes da cozinha reaproveitados no primeiro mês. Sem designer, o mais realista é prever cerca de R$ 7 mil e tirar a diferença da linha de imprevistos.
 
