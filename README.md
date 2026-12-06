@@ -12,6 +12,7 @@ Meta atual: soft opening em 18/01/2027 e inauguração oficial em 01/02/2027 (ve
 | [`negocio/`](negocio/) | Modelo de negócio, linhas de receita e evolução por camadas |
 | [`plano/`](plano/) | Plano do projeto, frentes de trabalho e cronograma de implantação |
 | [`societario/`](societario/) | Estrutura societária, acordo de sócios e riscos de sucessão |
+| [`juridico/`](juridico/) | Societário, contratos e licenças (alvará, Vigilância Sanitária, Bombeiros) |
 | [`financeiro/`](financeiro/) | Modelagem financeira, CAPEX, DRE e fluxo de caixa |
 | [`identidade/`](identidade/) | Marca, manual de identidade e aplicações |
 | [`operacao/`](operacao/) | Cardápio, time, processos, checklists e fornecedores |
@@ -28,3 +29,4 @@ Meta atual: soft opening em 18/01/2027 e inauguração oficial em 01/02/2027 (ve
 - [Comparativo visual de sistemas de PDV](operacao/sistemas/comparativo-pdv.html)
 - [Manual de marca](identidade/manual-de-marca.md) e [aplicações da abertura](identidade/aplicacoes-lancamento.md)
 - [Time: estrutura da fase 1, perfis de vaga e recrutamento](operacao/time/README.md)
+- [Licenças para reabrir](juridico/licencas-curitiba.md)
