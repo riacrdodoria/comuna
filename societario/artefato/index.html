@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comuna estrutura societária</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..900&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work document for partners and their lawyer: calm, exact, decision first
+   IDEA a stamped site plan of the business: who owns the ground, who runs the kitchen
+   PICTURE one large flow diagram, Aldeia's assets on the left feeding the operator on the right, Oca walled off below
+   COLOUR Comuna brand: olive field, terracotta accent for money/risk, mustard for decisions, white ground
+   TYPE Archivo condensed heavy (stamp lettering) + Instrument Sans
+   LAYOUT olive title band with the diagram full width under it; then decisions, flows, options, risks in ruled sections */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141611);--ink:light-dark(#1d1f17,#ecebe3);--mut:light-dark(#5c5f52,#a9ab9d);--ol:light-dark(#4f5a2a,#a7b46a);--olf:light-dark(#3f4822,#262c16);--te:light-dark(#b9532f,#e98a62);--mu:light-dark(#c9961f,#e3b74b);--line:light-dark(#d9d8cc,#34372b);--soft:light-dark(#f4f3ea,#1c1f17)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:80%;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px);font-weight:850;text-wrap:balance}
+h2{font-size:clamp(24px,3vw,32px);font-weight:800;text-wrap:balance;margin-bottom:14px}
+h3{font-size:19px;font-weight:750;margin-bottom:6px}
+p{margin:0 0 12px;max-width:70ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.top{background:var(--olf);color:#f3f1e4}
+.top .lead{font-size:18px;max-width:62ch;color:#e4e2d2;margin-top:14px}
+.tag{display:inline-block;border:1.5px solid #e4e2d2;color:#e4e2d2;padding:2px 10px;border-radius:3px;font-size:13px;margin-bottom:16px}
+.nav{display:flex;gap:6px 18px;flex-wrap:wrap;margin-top:22px;font-size:14px}
+.nav a{color:#f3f1e4;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#8d9660}
+.diag{background:var(--soft);border-bottom:1px solid var(--line)}
+figure{margin:0}
+.svgwrap{overflow-x:auto}
+.svgwrap svg{display:block;width:100%;min-width:640px;height:auto;max-height:640px}
+figcaption{font-size:14px;color:var(--mut);margin-top:10px;max-width:80ch}
+section{border-top:1px solid var(--line)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.dec{border-top:4px solid var(--mu);padding-top:12px}
+.dec .q{font-weight:600}
+.opt{display:flex;gap:10px;align-items:baseline;margin:6px 0;font-size:15px}
+.opt b{flex:none;font-family:Archivo,sans-serif;font-stretch:80%;font-size:13px;padding:1px 7px;border-radius:3px;background:var(--soft);border:1px solid var(--line)}
+.opt.rec b{background:var(--ol);color:var(--bg);border-color:var(--ol)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{font-weight:600;text-align:left;color:var(--mut);font-size:13px;border-bottom:2px solid var(--ink);padding:8px 10px 6px 0}
+td{border-bottom:1px solid var(--line);padding:10px 10px 10px 0;vertical-align:top}
+td.n{white-space:nowrap}
+.v{font-weight:600}
+.ok{color:var(--ol);font-weight:600}
+.no{color:var(--te);font-weight:600}
+.phase{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);border-radius:4px;overflow:hidden;margin:6px 0 10px}
+.phase div{padding:14px 16px;color:#fff}
+.phase .a{background:var(--te)}
+.phase .b{background:var(--ol)}
+.phase strong{display:block;font-family:Archivo,sans-serif;font-stretch:80%;font-size:20px}
+:root[data-theme=dark] .phase div{color:#141611}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .phase div{color:#141611}}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.steps .w{font-family:Archivo,sans-serif;font-stretch:80%;font-weight:750;font-size:17px;color:var(--ol)}
+.warn{border-left:4px solid var(--te);padding:10px 16px;background:var(--soft);margin:14px 0;max-width:80ch}
+ul.tight{margin:0;padding-left:20px}
+ul.tight li{margin:4px 0}
+.small{font-size:14px;color:var(--mut)}
+footer{font-size:14px;color:var(--mut)}
+a{color:var(--ol)}
+html{scroll-padding-top:20px}
+@media(max-width:900px){.grid3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.grid2{grid-template-columns:minmax(0,1fr)}.phase{grid-template-columns:minmax(0,1fr)}.steps li{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mut);font-size:12px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band top"><div class="in">
+<span class="tag">Rascunho para discussão · 06/12/2026 · validar com o Dr. Alberto e o contador</span>
+<h1>A Aldeia empresta, é dona da marca e do ponto. A operadora do Ricardinho explora o restaurante.</h1>
+<p class="lead">A operação vive num CNPJ novo do Ricardinho, que emprega o time. A Aldeia entra só como mutuante, sem ser sócia, presta o BPO e, por um contrato de exploração, cede o espaço, a marca, os equipamentos e as receitas. Assim ela controla o negócio e pode trocar de operador sem fechar o restaurante. O mesmo pacote serve para as próximas marcas e para novos parceiros. Nenhuma empresa é aberta antes do encerramento do contrato com a Oca.</p>
+<nav class="nav" aria-label="Seções">
+<a href="#decisoes">Decisões</a><a href="#exploracao">Marca e exploração</a><a href="#plataforma">Plataforma</a><a href="#dinheiro">Fluxos de dinheiro</a><a href="#simples">Simples</a><a href="#troca">Troca de operador</a><a href="#oca">Sem sucessão da Oca</a><a href="#riscos">Riscos</a><a href="#contratos">Contratos</a><a href="#proximos">Próximos passos</a>
+</nav>
+</div></header>
+
+<div class="band diag"><div class="in">
+<figure>
+<div class="svgwrap">
+<svg viewBox="0 0 1000 560" role="img" aria-label="A Aldeia detém ponto, marca, equipamentos, receitas e canais digitais e os cede à operadora do Ricardinho; a operadora devolve o aporte, paga a cessão e a participação no resultado; a Oca fica separada por um distrato.">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
+<marker id="art" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--te)"/></marker>
+</defs>
+<g font-family="Instrument Sans, sans-serif" fill="currentColor" style="color:var(--ink)">
+<!-- Aldeia -->
+<rect x="20" y="20" width="300" height="400" rx="6" fill="var(--ol)"/>
+<text x="40" y="58" fill="var(--bg)" font-family="Archivo, sans-serif" font-size="26" font-weight="800" style="font-stretch:80%">Aldeia Coworking</text>
+<text x="40" y="80" fill="var(--bg)" font-size="13">locatária do imóvel · lucro real</text>
+<g font-size="15" font-weight="600">
+<rect x="40" y="100" width="260" height="50" rx="4" fill="var(--bg)"/><text x="56" y="131">Ponto (Cândido de Abreu, 381)</text>
+<rect x="40" y="160" width="260" height="50" rx="4" fill="var(--bg)"/><text x="56" y="191">Marca Comuna (INPI)</text>
+<rect x="40" y="220" width="260" height="50" rx="4" fill="var(--bg)"/><text x="56" y="251">Equipamentos e mobiliário</text>
+<rect x="40" y="280" width="260" height="50" rx="4" fill="var(--bg)"/><text x="56" y="311">Fichas técnicas e POPs</text>
+<rect x="40" y="340" width="260" height="50" rx="4" fill="var(--bg)"/><text x="56" y="371">Perfis digitais e sistemas</text>
+</g>
+<!-- OpCo -->
+<rect x="680" y="20" width="300" height="400" rx="6" fill="var(--soft)" stroke="currentColor" stroke-width="2"/>
+<text x="700" y="58" font-family="Archivo, sans-serif" font-size="26" font-weight="800" style="font-stretch:80%">Operadora Comuna</text>
+<text x="700" y="80" font-size="13" fill="var(--mut)">CNPJ novo do Ricardinho · Simples</text>
+<g font-size="15">
+<text x="700" y="124" font-weight="600">Ricardinho, titular e operador</text>
+<text x="700" y="146" fill="var(--mut)">pró-labore quando o caixa permitir</text>
+<text x="700" y="190" font-weight="600">Time CLT (cozinheira, salão, café)</text>
+<text x="700" y="212" fill="var(--mut)">contratados por seleção própria</text>
+<text x="700" y="256" font-weight="600">Clientes, caixa, fornecedores</text>
+<text x="700" y="278" fill="var(--mut)">contratos todos novos</text>
+<text x="700" y="322" font-weight="600">Alvará, LISA, Bombeiros, NFC-e</text>
+<text x="700" y="344" fill="var(--mut)">ficam no CNPJ: por isso a troca de</text>
+<text x="700" y="364" fill="var(--mut)">operador é pela venda das cotas</text>
+</g>
+<!-- arrows Aldeia -> OpCo -->
+<g font-size="13.5" stroke-width="2">
+<line x1="330" y1="110" x2="670" y2="110" stroke="currentColor" marker-end="url(#ar)"/>
+<text x="500" y="100" text-anchor="middle">mútuo (+ investidor-anjo, se participar do lucro)</text>
+<line x1="330" y1="170" x2="670" y2="170" stroke="currentColor" marker-end="url(#ar)"/>
+<text x="500" y="160" text-anchor="middle">contrato de exploração: espaço e padrões</text>
+<line x1="330" y1="230" x2="670" y2="230" stroke="currentColor" marker-end="url(#ar)"/>
+<text x="500" y="220" text-anchor="middle">uso da marca, dos bens e das receitas</text>
+<line x1="330" y1="290" x2="670" y2="290" stroke="currentColor" marker-end="url(#ar)"/>
+<text x="500" y="280" text-anchor="middle">BPO administrativo e financeiro</text>
+<!-- back -->
+<line x1="670" y1="340" x2="330" y2="340" stroke="var(--te)" marker-end="url(#art)"/>
+<text x="500" y="330" text-anchor="middle" fill="var(--te)" font-weight="600">repagamento do aporte (cash sweep)</text>
+<line x1="670" y1="378" x2="330" y2="378" stroke="var(--te)" marker-end="url(#art)"/>
+<text x="500" y="368" text-anchor="middle" fill="var(--te)" font-weight="600">fixo do espaço (repasse do custo do aluguel)</text>
+<line x1="670" y1="414" x2="330" y2="414" stroke="var(--te)" marker-end="url(#art)"/>
+<text x="500" y="404" text-anchor="middle" fill="var(--te)" font-weight="600">BPO a custo e, só se houver lucro, até 50% dele</text>
+</g>
+<!-- Oca wall -->
+<line x1="20" y1="462" x2="980" y2="462" stroke="var(--te)" stroke-width="5" stroke-dasharray="14 8"/>
+<text x="20" y="452" font-size="13.5" font-weight="600" fill="var(--te)">distrato assinado pelas duas partes · nada é transferido</text>
+<rect x="20" y="480" width="960" height="62" rx="6" fill="none" stroke="var(--mut)" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="40" y="508" font-family="Archivo, sans-serif" font-size="20" font-weight="800" style="font-stretch:80%" fill="var(--mut)">Oca Cozinha (sai em 16 a 18/12)</text>
+<text x="40" y="530" font-size="13.5" fill="var(--mut)">leva cozinha, buffet e bens · demite e paga todos · encerra contratos, Google e Instagram · responde pelas próprias dívidas</text>
+</g>
+</svg>
+</div>
+<figcaption>Quem tem o quê e o que circula entre as empresas. Em preto, o que a Aldeia entrega; em terracota, o que volta para ela. Abaixo da linha, a Oca, que sai sem transferir nada.</figcaption>
+</figure>
+</div></div>
+
+<section class="band" id="decisoes"><div class="in">
+<h2>Decisões: duas tomadas, uma para a conversa com o Dr. Alberto</h2>
+<div class="grid3">
+<div class="dec">
+<h3>1. Como a Aldeia entra?</h3>
+<p class="q">Decidido pelo Ricardo em 06/12, a validar com o Dr. Alberto.</p>
+<div class="opt rec"><b>Decidido</b><span>Mútuo com cláusula de investidor-anjo: até 50% do lucro após o repagamento, sem ser sócia, operadora no Simples.</span></div>
+<div class="opt rec"><b>Decidido</b><span>Contrato de exploração do restaurante, incluindo a marca. A Aldeia continua dona; a operadora vende em nome próprio.</span></div>
+</div>
+<div class="dec">
+<h3>2. Quanto a Aldeia recebe?</h3>
+<p class="q">Decidido pelo Ricardo: nada sobre a receita.</p>
+<div class="opt rec"><b>Decidido</b><span>Fixo do espaço (repasse do custo) e BPO a preço de custo. Marca sem taxa.</span></div>
+<div class="opt rec"><b>Decidido</b><span>Variável só se houver lucro: até 50% via investidor-anjo, depois de quitar o mútuo, com investimentos aprovados em conjunto.</span></div>
+</div>
+<div class="dec">
+<h3>3. Quando contar aos sócios da Oca?</h3>
+<p class="q">Eles ainda não sabem que o Ricardinho assume.</p>
+<div class="opt rec"><b>Sugerido</b><span>Antes de negociar o distrato, conduzido pelo Dr. Alberto, com a assinatura deles. Transição às claras é a melhor defesa contra fraude.</span></div>
+<div class="opt"><b>Risco</b><span>Transição às escondidas pode virar acusação de concorrência desleal contra o Ricardinho.</span></div>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="exploracao"><div class="in">
+<h2>Licenciar não é abrir mão da marca: o operador explora, a Aldeia continua dona</h2>
+<p>Para alguém vender com o nome Comuna, a Aldeia precisa autorizar por contrato. A pergunta é quem vende ao cliente. O desenho recomendado junta tudo num contrato de exploração, como num restaurante de shopping ou corporativo: a Aldeia cede espaço, marca, bens e padrões, e a operadora vende em nome próprio.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th></th><th>A. Contrato de exploração (decidido)</th><th>B. Operador presta serviço à Aldeia</th><th>C. Licença + cessão separadas</th></tr></thead>
+<tbody>
+<tr><td class="v">Quem vende e emite nota</td><td>Operadora</td><td class="no">Aldeia</td><td>Operadora</td></tr>
+<tr><td class="v">Imposto sobre as vendas</td><td class="ok">Simples da operadora</td><td class="no">Lucro real da Aldeia</td><td class="ok">Simples da operadora</td></tr>
+<tr><td class="v">Licenças e consumidor</td><td>Operadora</td><td class="no">Aldeia</td><td>Operadora</td></tr>
+<tr><td class="v">Folha</td><td>Operadora</td><td class="no">Operadora, com a Aldeia responsável subsidiária por lei</td><td>Operadora</td></tr>
+<tr><td class="v">Dono da marca</td><td>Aldeia</td><td>Aldeia</td><td>Aldeia</td></tr>
+<tr><td class="v">Ricardinho é</td><td>Empreendedor</td><td>Fornecedor da Aldeia</td><td>Empreendedor</td></tr>
+<tr><td class="v">Contratos</td><td>Um principal</td><td>Um de serviço</td><td>Vários</td></tr>
+</tbody></table>
+</div>
+<p class="small">No desenho B, o operador emitir nota de serviço para a Aldeia é legal. O problema é que a Aldeia vira o restaurante, com receita no lucro real, licença sanitária, responsabilidade perante o consumidor e pela folha (Lei 6.019, art. 5º-A). Na troca de operador, a opção de compra das cotas fica a favor de um terceiro indicado pela Aldeia, para que ela nunca entre no quadro.</p>
+<div class="warn"><strong>Retomada.</strong> A Aldeia pode encerrar a exploração e retomar espaço, marca, bens e canais. Em falta grave (risco sanitário, fraude, salário atrasado, dano à marca, falta de pagamento), a rescisão é imediata. Em descumprimento comum, a operadora recebe um prazo para corrigir. Por desempenho, valem metas objetivas no contrato. Sem motivo, só com aviso prévio e compensação. Na retomada, o mútuo vence na hora e o novo operador indicado compra as cotas, para o restaurante não fechar. Cuidado para o contrato não virar locação com direito à renovação depois de 5 anos.</div>
+</div></section>
+
+<section class="band" id="plataforma"><div class="in">
+<h2>Uma plataforma: a Aldeia guarda o que dura, cada operadora vende e emprega</h2>
+<div class="grid2">
+<div>
+<p>Cada nova marca (a dark kitchen, por exemplo) nasce registrada em nome da Aldeia e é cedida dentro do contrato de exploração. Cada operação tem a sua operadora, um CNPJ do parceiro com o nome que ele quiser; "Comuna" é só o nome fantasia autorizado pela Aldeia. Se o Ricardinho for bem, ele recebe novas operações. Se não, outros parceiros entram com o mesmo pacote de contratos.</p>
+<p><strong>Regra:</strong> o que precisa sobreviver a uma troca de operador fica na Aldeia. O que serve para vender, emitir nota e empregar fica na operadora. Passar disso (Aldeia contratando gente, comprando insumos ou recebendo vendas) a tornaria operadora de fato, com os riscos que o modelo quer evitar.</p>
+<div class="warn"><strong>Franquia.</strong> Licenciar marca, transferir receitas e métodos e dar apoio mediante remuneração é a definição legal de franquia (Lei 13.966/2019). Nesse caso, a Aldeia precisa entregar uma Circular de Oferta de Franquia 10 dias antes da assinatura, ou o parceiro pode pedir a anulação. Não cobrar taxa pela marca nem percentual da receita enfraquece essa leitura, mas a participação no lucro pode contar como remuneração indireta. Decisão do Dr. Alberto.</div>
+<p class="small">Dark kitchen com o mesmo operador: nova linha e nova marca dentro da mesma operadora. Em outro CNPJ dele, o Simples soma as receitas e não há ganho. Com outro parceiro: nova operadora.</p>
+</div>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Contrato ou ativo</th><th>Fica com</th></tr></thead>
+<tbody>
+<tr><td>Locação do imóvel</td><td class="ok">Aldeia</td></tr>
+<tr><td>Marcas no INPI (Comuna e futuras)</td><td class="ok">Aldeia</td></tr>
+<tr><td>Equipamentos e mobiliário</td><td class="ok">Aldeia</td></tr>
+<tr><td>Fichas técnicas, POPs, cardápios</td><td class="ok">Aldeia</td></tr>
+<tr><td>Domínio, Instagram, Google, WhatsApp</td><td class="ok">Aldeia</td></tr>
+<tr><td>Energia, água, gás, internet (com rateio)</td><td class="ok">Aldeia</td></tr>
+<tr><td>Clientes B2B, coffee breaks, eventos</td><td class="ok">Aldeia</td></tr>
+<tr><td>Funcionários CLT</td><td class="v">Operadora</td></tr>
+<tr><td>Fornecedores de insumos (Aldeia negocia acordos de preço)</td><td class="v">Operadora</td></tr>
+<tr><td>Alvará, licença sanitária, Bombeiros, NFC-e</td><td class="v">Operadora</td></tr>
+<tr><td>Maquininha, banco, iFood (Aldeia com acesso de gestão)</td><td class="v">Operadora</td></tr>
+<tr><td>Sistema de PDV (plano multi-loja administrado pela Aldeia)</td><td class="v">Operadora</td></tr>
+</tbody></table>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="dinheiro"><div class="in">
+<h2>O aporte volta primeiro; depois, meio a meio</h2>
+<div class="phase" role="img" aria-label="Fase 1: repagamento do aporte; fase 2: resultado dividido meio a meio">
+<div class="a"><strong>Fase 1 · repagamento</strong>Parte fixa do caixa livre mensal (por exemplo, 50% a 70%) devolve o aporte da Aldeia antes de qualquer distribuição.</div>
+<div class="b"><strong>Fase 2 · meio a meio</strong>Aporte quitado: o lucro se divide 50% Aldeia, 50% Ricardinho.</div>
+</div>
+<p class="small">O modelo financeiro (v0.1, premissas estimadas) projeta aporte de cerca de R$ 403 mil e quitação em abril de 2028. Será recalibrado com os números reais da Oca.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Fluxo</th><th>De → para</th><th>Base</th><th>Valor hoje</th><th>Instrumento</th></tr></thead>
+<tbody>
+<tr><td class="v">Aporte</td><td>Aldeia → operadora</td><td>CAPEX (cozinha e buffet saem com a Oca) + capital de giro</td><td class="n">a definir</td><td>Mútuo</td></tr>
+<tr><td class="v">Repagamento</td><td>Operadora → Aldeia</td><td>% do caixa livre mensal</td><td class="n">até quitar</td><td>Cash sweep no contrato</td></tr>
+<tr><td class="v">Exploração: espaço</td><td>Operadora → Aldeia</td><td>Repasse do custo: aluguel R$ 15 mil + IPTU e encargos</td><td class="n">≈ R$ 24–25 mil/mês</td><td>Contrato de exploração (Dr. Alberto renegocia o aluguel)</td></tr>
+<tr><td class="v">Marca e padrões</td><td>—</td><td>Sem taxa: vem com o espaço</td><td class="n">R$ 0</td><td>Contrato de exploração</td></tr>
+<tr><td class="v">BPO</td><td>Operadora → Aldeia</td><td>Fixo modesto, a preço de custo</td><td class="n">a definir</td><td>Contrato de prestação de serviços</td></tr>
+<tr><td class="v">Lucro (fase 2)</td><td>Operadora → Aldeia e Ricardinho</td><td>Lucro definido no contrato, após reserva mínima: 50% / 50%. Sem lucro, nada.</td><td class="n">após quitação</td><td>Cláusula de investidor-anjo no contrato de investimento</td></tr>
+<tr><td class="v">Pró-labore</td><td>Operadora → Ricardinho</td><td>Compatível com o cargo, quando o caixa permitir</td><td class="n">a definir</td><td>Contrato social (ver INSS com o contador)</td></tr>
+</tbody></table>
+</div>
+<p class="small">A Aldeia só ganha além do custo se houver lucro. Some os fluxos (espaço, BPO, repagamento e metade do lucro) e mostre ao Ricardinho quanto sobra para ele em cada cenário. O acordo só se sustenta se fizer sentido para os dois.</p>
+</div></section>
+
+<section class="band" id="simples"><div class="in">
+<div class="grid2">
+<div>
+<h2>Com a Aldeia no lucro real, só o investidor-anjo preserva o Simples</h2>
+<p>A Aldeia fatura cerca de R$ 4,5 milhões por ano e o teto do Simples é R$ 4,8 milhões. A lei proíbe sócio pessoa jurídica e soma a receita de outras empresas dos sócios. Por isso, colocar a Aldeia ou o Ricardo como sócio tira a operadora do Simples.</p>
+<p class="small">Base: LC 123/2006, art. 3º, §4º, I e IV; investidor-anjo nos arts. 61-A e seguintes. Para bares e restaurantes, a reforma tributária reduz IBS/CBS em 40% fora do Simples a partir de 2027; o contador deve simular.</p>
+</div>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Caminho</th><th>Simples</th><th>Controle da Aldeia</th></tr></thead>
+<tbody>
+<tr><td class="v">Investidor-anjo (Aldeia PJ)</td><td class="ok">Mantém</td><td>Sem voto; vem dos contratos e ativos</td></tr>
+<tr><td class="v">Aldeia sócia 50%</td><td class="no">Perde</td><td>Voto e cotas, explícito</td></tr>
+<tr><td class="v">Ricardo PF sócio 50%</td><td class="no">Perde (soma receitas)</td><td>Voto e cotas, explícito</td></tr>
+<tr><td class="v">Mútuo simples, sem conversão</td><td class="ok">Mantém</td><td>Covenants; sem participação no lucro</td></tr>
+</tbody></table>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="troca"><div class="in">
+<div class="grid2">
+<div>
+<h2>Trocar de operador sem fechar o restaurante</h2>
+<p>Alvará, licença sanitária, Bombeiros, Simples e contratos de trabalho ficam presos ao CNPJ. Se o próximo operador abrir outra empresa, tudo recomeça do zero. Por isso a troca acontece pela compra das cotas do Ricardinho pelo novo operador, por um preço combinado desde já.</p>
+<div class="warn">O Ricardinho assume titularidade, folha e responsabilidade sem pró-labore no início. Para ser justo e defensável, ele precisa de contrapartidas: preço de saída justo, prazo mínimo antes de a Aldeia poder exercer sem justa causa, e gatilho objetivo para o pró-labore.</div>
+</div>
+<ol class="steps">
+<li><span class="w">Gatilho</span><span>Saída voluntária, descumprimento do contrato, metas não atingidas por um período, ou decisão da Aldeia após o prazo mínimo.</span></li>
+<li><span class="w">Opção de compra</span><span>Um terceiro indicado pela Aldeia (o novo operador) compra as cotas; a Aldeia não entra no quadro. Penhor das cotas garante o mútuo.</span></li>
+<li><span class="w">Preço</span><span>Boa saída: valor justo por fórmula definida (por exemplo, múltiplo do resultado). Saída por justa causa: valor nominal ou com desconto.</span></li>
+<li><span class="w">Continuidade</span><span>Mesmo CNPJ, licenças, time e contratos. Ponto, marca, bens e receitas nunca saíram da Aldeia.</span></li>
+</ol>
+</div>
+</div></section>
+
+<section class="band" id="oca"><div class="in">
+<h2>Sem sucessão da Oca: o que precisa estar no papel</h2>
+<p>Mesmo ponto, mesmo formato e parte do time são sinais de continuidade, e a Oca tem dívida trabalhista. Não dá para zerar o risco, mas os fatos precisam mostrar um negócio novo, que não comprou nada da Oca. A favor: cozinha e buffet saem com ela, há cerca de um mês sem operação, a Oca está há menos de 4 anos no ponto e não tem direito a ele.</p>
+<ol class="steps">
+<li><span class="w">Agora</span><span>Levantar o vínculo do Ricardinho com a Oca, o valor e a lista da dívida trabalhista, e as certidões da Oca e dos sócios. Definir com o Dr. Alberto como contar aos sócios dela.</span></li>
+<li><span class="w">Distrato · 16 a 18/12</span><span>Assinado pela Aldeia e pela Oca: vistoria, retirada de todos os bens, nenhum ponto, clientela ou marca transferidos, quitação recíproca, encerramento da atividade no endereço, indenização. Amarrar a entrega das chaves à quitação dos processos e do FGTS; se não der, garantia e responsabilidade pessoal dos sócios da Oca.</span></li>
+<li><span class="w">Time</span><span>A Oca demite e paga rescisão completa de todos. A operadora contrata depois, por seleção própria e novo contrato. Avaliar caso a caso quem tem processo contra a Oca; ninguém recebendo seguro-desemprego.</span></li>
+<li><span class="w">Depois do contrato da Oca</span><span>Só então abrir o CNPJ. Se o Ricardinho for sócio da Oca, sair dela antes, com alteração registrada. Contratos, sistema, maquininhas, iFood, Google e Instagram todos novos. Nenhuma menção à Oca na comunicação.</span></li>
+</ol>
+</div></section>
+
+<section class="band" id="riscos"><div class="in">
+<h2>Riscos que o desenho precisa aguentar</h2>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Risco</th><th>Por que existe</th><th>Mitigação</th></tr></thead>
+<tbody>
+<tr><td class="v">Grupo econômico</td><td>Aldeia financia, cede, administra e veta: pode responder pela folha da operadora (CLT, art. 2º).</td><td>Assumir o risco e manter a operação trabalhista impecável, acompanhada pelo próprio serviço administrativo.</td></tr>
+<tr><td class="v">Sócio oculto</td><td>Se a operadora parecer ser da Aldeia em nome do Ricardinho, a Receita pode excluir do Simples (LC 123, art. 29).</td><td>Autonomia operacional real do Ricardinho, participação econômica real, BPO cobrado como serviço e variável só sobre lucro, com regras escritas.</td></tr>
+<tr><td class="v">Sucessão da Oca</td><td>Mesmo ponto e formato, parte do time, dívida trabalhista conhecida.</td><td>Roteiro acima, com distrato, rescisões completas e nada comprado da Oca pela operadora.</td></tr>
+<tr><td class="v">Cronograma</td><td>CNPJ só depois do contrato da Oca; licenças dependem dele.</td><td>Deixar tudo pronto com o contador para protocolar no dia da abertura.</td></tr>
+<tr><td class="v">Cessão do espaço</td><td>O contrato de aluguel precisa permitir ceder o espaço.</td><td>Anuência do proprietário na renegociação que o Dr. Alberto já conduz.</td></tr>
+</tbody></table>
+</div>
+</div></section>
+
+<section class="band" id="contratos"><div class="in">
+<div class="grid2">
+<div>
+<h2>Contratos a redigir</h2>
+<ul class="tight">
+<li>Contrato social da operadora (unipessoal, pronto para receber sócio)</li>
+<li>Contrato de investimento: mútuo com cash sweep e covenants, e cláusula de investidor-anjo se a Aldeia participar do lucro</li>
+<li>Opção de compra das cotas a favor de terceiro indicado, penhor de cotas, saídas, não concorrência, confidencialidade</li>
+<li>Contrato de exploração do restaurante (espaço, marca, bens, fichas técnicas e padrões)</li>
+<li>Comodato ou locação de equipamentos e mobiliário</li>
+<li>Prestação de serviços de BPO</li>
+<li>Distrato Aldeia–Oca</li>
+<li>Circular de Oferta de Franquia padrão, se o formato for franquia</li>
+</ul>
+</div>
+<div id="proximos">
+<h2>Próximos passos</h2>
+<ol class="steps">
+<li><span class="w">Esta semana</span><span>Ricardo e Ricardinho: vínculo com a Oca, dívidas, time, contratos. Perguntas no repositório.</span></li>
+<li><span class="w">Até 10/12</span><span>Reunião com o Dr. Alberto sobre as três decisões.</span></li>
+<li><span class="w">16 a 18/12</span><span>Distrato com a Oca e entrega do ponto.</span></li>
+<li><span class="w">Após o contrato da Oca</span><span>CNPJ, Simples e licenças, no mesmo movimento.</span></li>
+<li><span class="w">Antes de abrir</span><span>Todos os contratos assinados.</span></li>
+</ol>
+</div>
+</div>
+</div></section>
+
+<footer class="band"><div class="in">
+<p>Detalhes e fontes no repositório: <a href="https://github.com/riacrdodoria/comuna/tree/claude/project-thread-6melfr/societario">societario/</a> (estrutura, plataforma, resumo para o advogado e estratégia anti-sucessão). Valores do modelo financeiro são estimativas. Este material não substitui parecer jurídico ou contábil.</p>
+</div></footer>
+
+</body>
+</html>

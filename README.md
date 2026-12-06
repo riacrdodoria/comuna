@@ -11,6 +11,7 @@ Meta atual: soft opening em 18/01/2027 e inauguração oficial em 01/02/2027 (ve
 |---|---|
 | [`negocio/`](negocio/) | Modelo de negócio, linhas de receita e evolução por camadas |
 | [`plano/`](plano/) | Plano do projeto, frentes de trabalho e cronograma de implantação |
+| [`societario/`](societario/) | Estrutura societária, acordo de sócios e riscos de sucessão |
 | [`financeiro/`](financeiro/) | Modelagem financeira, CAPEX, DRE e fluxo de caixa |
 | [`identidade/`](identidade/) | Marca, manual de identidade e aplicações |
 | [`operacao/`](operacao/) | Cardápio, time, processos, checklists e fornecedores |
@@ -22,3 +23,4 @@ Meta atual: soft opening em 18/01/2027 e inauguração oficial em 01/02/2027 (ve
 - [Plano do projeto e cronograma](plano/plano-e-cronograma.md)
 - [Modelo de negócio e evolução](negocio/modelo-de-negocio-e-evolucao.md)
 - [Pauta da reunião com o Ricardinho](negocio/pauta-reuniao-ricardinho.md)
+- [Estrutura societária](societario/estrutura-societaria.md), [resumo para o advogado](societario/resumo-para-advogado.md), [estratégia anti-sucessão](societario/estrategia-anti-sucessao.md) , [plataforma de marcas e operadores](societario/plataforma-aldeia.md) e [Aldeia mutuante e contrato de exploração](societario/desenho-mutuo-e-exploracao.md)
