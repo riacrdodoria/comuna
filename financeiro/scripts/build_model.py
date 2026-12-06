@@ -153,10 +153,10 @@ inp("ramp_novo", "Meses até a maturidade das fases 2 e 3", 4, NUM, "Crescimento
 
 sec("Forma de entrada da Aldeia e regime tributário")
 P.cell(r, 1, "Forma de entrada da Aldeia no CNPJ operador").font = BOLD
-c = P.cell(r, 2, "Investidor-anjo"); c.font = BLUE; c.fill = YFILL
-dv2 = DataValidation(type="list", formula1='"Investidor-anjo,Sócia com quotas,Mútuo sem participação"', allow_blank=False)
+c = P.cell(r, 2, "Mútuo com cláusula de anjo"); c.font = BLUE; c.fill = YFILL
+dv2 = DataValidation(type="list", formula1='"Mútuo com cláusula de anjo,Investidor-anjo,Sócia com quotas,Mútuo sem participação"', allow_blank=False)
 P.add_data_validation(dv2); dv2.add(c)
-P.cell(r, 4, "Investidor-anjo (LC 155/2016): aporta sem ser sócia, mantém o Simples, recebe até 50% dos lucros, resgate do aporte só após 2 anos. Sócia com quotas: Aldeia PJ (ou Ricardo PF, por ter mais de 10% da Aldeia, que fatura R$ 4,5 mi) tira o operador do Simples. Mútuo sem participação: mantém o Simples, mas a Aldeia não recebe lucros, só devolução do mútuo.").font = Font(name=F, size=9, color="555555")
+P.cell(r, 4, "Mútuo com cláusula de anjo (decisão do Ricardo, 06/12; PR 2, societario/desenho-mutuo-e-exploracao.md): mútuo devolvido por cash sweep desde o início e, depois de quitado, até 50% do lucro como investidor-anjo; a Aldeia não vira sócia e o operador segue no Simples. Investidor-anjo puro (LC 155/2016): aporta sem ser sócia, mantém o Simples, recebe até 50% dos lucros, resgate do aporte só após 2 anos. Sócia com quotas: Aldeia PJ (ou Ricardo PF, por ter mais de 10% da Aldeia, que fatura R$ 4,5 mi) tira o operador do Simples. Mútuo sem participação: mantém o Simples, mas a Aldeia não recebe lucros, só devolução do mútuo.").font = Font(name=F, size=9, color="555555")
 A["forma"] = f"Premissas!$B${r}"; r += 1
 P.cell(r, 1, "Regime tributário resultante").font = BOLD
 c = P.cell(r, 2, f'=IF({A["forma"]}="Sócia com quotas","Lucro Presumido","Simples")')
@@ -194,7 +194,7 @@ inp("part_aldeia_soc", "Participação da Aldeia nos lucros", 0.50, PCT, "Meio a
 P.cell(r, 1, "Participação da Aldeia nos lucros, efetiva").font = BOLD
 c = P.cell(r, 2, f'=IF({A["forma"]}="Mútuo sem participação",0,{A["part_aldeia_soc"]})'); c.number_format = PCT
 A["part_ef"] = f"Premissas!$B${r}"; r += 1
-inp("part_resultado", "Participação da Aldeia no resultado (apoio administrativo)", 0.10, PCT, "Remuneração do serviço de apoio administrativo, em % do lucro mensal positivo, paga antes da divisão entre sócios. % a definir.", True)
+inp("part_resultado", "Contrato de exploração: parcela variável à Aldeia (% da receita bruta)", 0.02, PCT, "Contrato de exploração (Ricardo, 06/12): fixo pelo espaço (repasse da cessão, em custos fixos) + % da receita pela marca, padrões e apoio administrativo. 2% é um marcador: % a definir com o Dr. Alberto. Substitui a antiga participação de 10% no lucro.", True)
 
 sec("Custos fixos mensais")
 fixed_keys = []
@@ -430,7 +430,8 @@ sect("Deduções")
 row("d_imp", "Impostos sobre a receita", "R$", lambda c, i: f"=-{ref('rb',c)}*{A['imposto']}", start_col=1)
 row("d_cartao", "Meios de pagamento", "R$", lambda c, i: f"=-{ref('rb',c)}*{A['taxa_cartao']}", start_col=1)
 row("d_app", "Comissão de aplicativos", "R$", lambda c, i: f"=-({ref('r_mar',c)}*{A['mar_app']}+{ref('r_dk',c)}*{A['dk_app']})*{A['comissao_app']}", start_col=1)
-row("rl", "Receita líquida", "R$", lambda c, i: f"={ref('rb',c)}+SUM({c}{R['d_imp']}:{c}{R['d_app']})", bold=True, start_col=1)
+row("d_expl", "Contrato de exploração: parcela variável (Aldeia)", "R$", lambda c, i: f"=-{ref('rb',c)}*{A['part_resultado']}", start_col=1)
+row("rl", "Receita líquida", "R$", lambda c, i: f"={ref('rb',c)}+SUM({c}{R['d_imp']}:{c}{R['d_expl']})", bold=True, start_col=1)
 
 sect("Custo da mercadoria vendida (CMV)")
 row("c_buffet", "CMV buffet", "R$", lambda c, i: f"=-{ref('r_buffet',c)}*({A['cmv_buffet']}+{A['CA']})", start_col=1)
@@ -461,9 +462,8 @@ sect("Resultado")
 row("ebitda", "EBITDA (resultado operacional de caixa)", "R$", lambda c, i: f"={ref('lb',c)}+{ref('pessoas',c)}+{ref('fixos',c)}", bold=True, start_col=1)
 row("ebitda_pct", "Margem EBITDA", "%", lambda c, i: f"=IF({ref('rb',c)}>0,{ref('ebitda',c)}/{ref('rb',c)},0)", fmt=PCT, totals=False, start_col=1)
 row("deprec", "Depreciação", "R$", lambda c, i: f"=-({A['capex']}+IF({ref('mes',c)}>={A['mar_inicio']},{A['mar_capex']},0)+IF({ref('mes',c)}>={A['dk_inicio']},{A['dk_capex']},0))/{A['deprec_meses']}", start_col=1)
-row("lai", "Lucro antes da participação da Aldeia", "R$", lambda c, i: f"={ref('ebitda',c)}+{ref('deprec',c)}", start_col=1)
-row("part", "Participação da Aldeia no resultado (apoio administrativo)", "R$", lambda c, i: f"=-MAX(0,{ref('lai',c)})*{A['part_resultado']}", start_col=1)
-row("ll", "Lucro líquido (Simples: IR/CSLL já no imposto)", "R$", lambda c, i: f"={ref('lai',c)}+{ref('part',c)}", bold=True, start_col=1)
+row("lai", "Lucro antes de IR (no Simples, já pago no imposto)", "R$", lambda c, i: f"={ref('ebitda',c)}+{ref('deprec',c)}", start_col=1)
+row("ll", "Lucro líquido (Simples: IR/CSLL já no imposto)", "R$", lambda c, i: f"={ref('lai',c)}", bold=True, start_col=1)
 row("ll_pct", "Margem líquida", "%", lambda c, i: f"=IF({ref('rb',c)}>0,{ref('ll',c)}/{ref('rb',c)},0)", fmt=PCT, totals=False, start_col=1)
 row("rb12", "Receita bruta acumulada 12 meses", "R$", lambda c, i: f"=SUM({opcols[max(0,i-12)]}{R['rb']}:{c}{R['rb']})", totals=False, start_col=1)
 
@@ -522,8 +522,7 @@ frow("aj_rec", "Ajuste de recebíveis (vendas a prazo)", lambda c, i: "=0" if is
      f"=-{dref('rb',c)}*{A['receb_lag']}" + ("" if i == 1 else f"+{dref('rb',prev(c))}*{A['receb_lag']}"))
 frow("aj_pag", "Ajuste de fornecedores (compras a prazo)", lambda c, i: "=0" if is0(i) else
      f"=-{dref('cmv',c)}*{A['pag_lag']}" + ("" if i == 1 else f"+{dref('cmv',prev(c))}*{A['pag_lag']}"))
-frow("part", "Participação da Aldeia no resultado (da DRE)", lambda c, i: "=0" if is0(i) else f"={dref('part',c)}")
-frow("op", "Caixa operacional", lambda c, i: f"=SUM({c}{Q['ebitda']}:{c}{Q['part']})", bold=True)
+frow("op", "Caixa operacional", lambda c, i: f"=SUM({c}{Q['ebitda']}:{c}{Q['aj_pag']})", bold=True)
 frow("capex", "Investimento de implantação (CAPEX)", lambda c, i: f"=-{A['capex']}" if is0(i) else "=0")
 frow("preop", "Pré-operacional (estoque, folha de treino, dezembro)", lambda c, i: f"=-{A['preop']}" if is0(i) else "=0")
 frow("capex_f", "Investimento das fases 2 e 3", lambda c, i: "=0" if is0(i) else
@@ -576,8 +575,8 @@ A["quit"] = f"'Fluxo de Caixa'!$C${fr}"; fr += 1
 FC.cell(fr, 1, "Saldo devedor do mútuo em dez/28").font = BLACK
 c = FC.cell(fr, 3, f"={opcols[-1]}{r_div}"); c.number_format = BRL
 A["divida_fim"] = f"'Fluxo de Caixa'!$C${fr}"; fr += 1
-FC.cell(fr, 1, "Total recebido pela Aldeia em 2027–2028 (cessão + participação + repagamento + lucros)").font = BOLD
-c = FC.cell(fr, 3, f"=-(DRE!{T27}{R['fx_aluguel']}+DRE!{T28}{R['fx_aluguel']}+DRE!{T27}{R['fx_cond']}+DRE!{T28}{R['fx_cond']})-(DRE!{T27}{R['part']}+DRE!{T28}{R['part']})-SUM(D{Q['repag']}:{opcols[-1]}{Q['repag']})+SUM(D{Q['dist_aldeia']}:{opcols[-1]}{Q['dist_aldeia']})")
+FC.cell(fr, 1, "Total recebido pela Aldeia em 2027–2028 (exploração fixa + variável + repagamento + lucros)").font = BOLD
+c = FC.cell(fr, 3, f"=-(DRE!{T27}{R['fx_aluguel']}+DRE!{T28}{R['fx_aluguel']}+DRE!{T27}{R['fx_cond']}+DRE!{T28}{R['fx_cond']})-(DRE!{T27}{R['d_expl']}+DRE!{T28}{R['d_expl']})-SUM(D{Q['repag']}:{opcols[-1]}{Q['repag']})+SUM(D{Q['dist_aldeia']}:{opcols[-1]}{Q['dist_aldeia']})")
 c.number_format = BRL; c.font = BOLD
 A["aldeia_rec"] = f"'Fluxo de Caixa'!$C${fr}"; fr += 1
 FC.cell(fr, 1, "Total recebido pelo Ricardinho em 2027–2028 (pró-labore + lucros)").font = BOLD
@@ -616,7 +615,7 @@ def brow(label, formula, fmt=BRL, bold=False, note=""):
     return f"B{br-1}"
 dias_med = brow("Dias úteis num mês típico", 20, "0")
 B[dias_med].font = BLUE
-ded = brow("Deduções (imposto + meios de pagamento)", f"={A['imposto']}+{A['taxa_cartao']}", PCT)
+ded = brow("Deduções (imposto + meios de pagamento + exploração variável)", f"={A['imposto']}+{A['taxa_cartao']}+{A['part_resultado']}", PCT)
 tk = brow("Receita por refeição (comida + bebida)", f"={A['preco_kg']}*{A['peso']}+{A['beb_attach']}*{A['beb_preco']}", BRL2)
 mc_ref = brow("Margem de contribuição por refeição", f"={A['preco_kg']}*{A['peso']}*(1-{ded}-{A['cmv_buffet']})+{A['beb_attach']}*{A['beb_preco']}*(1-{ded}-{A['cmv_beb']})", BRL2, note="Receita menos impostos, taxa de cartão e CMV.")
 mc_ref_pct = brow("Margem de contribuição %", f"={mc_ref}/{tk}", PCT)
@@ -763,7 +762,7 @@ section(RS, rr, "Estrutura societária (CNPJ operador do Ricardinho; Aldeia apor
 rrow("Aporte total da Aldeia", f"={A['aporte_tot']}", bold=True, note="Aportado conforme o caixa precisa, mantendo o caixa mínimo.")
 rrow("Mês em que o aporte termina de ser devolvido", f"={A['quit']}", "@")
 rrow("Saldo do aporte a devolver em dez/28", f"={A['divida_fim']}")
-rrow("Total recebido pela Aldeia em 2027–2028", f"={A['aldeia_rec']}", note="Cessão do espaço + participação pelo apoio administrativo + repagamento + 50% dos lucros.")
+rrow("Total recebido pela Aldeia em 2027–2028", f"={A['aldeia_rec']}", note="Contrato de exploração (fixo do espaço + % da receita) + repagamento do mútuo + até 50% dos lucros (cláusula de anjo).")
 rrow("Total recebido pelo Ricardinho em 2027–2028", f"={A['ric_rec']}", note="Pró-labore (a partir do mês definido) + 50% dos lucros.")
 rr += 1
 section(RS, rr, "Resultado", 3); rr += 1
