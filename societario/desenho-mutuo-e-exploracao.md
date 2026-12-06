@@ -1,6 +1,8 @@
 # Comuna | Aldeia só como mutuante: como o operador usa o espaço e a marca
 
-06/12/2026. Resposta à pergunta do Ricardo para levar ao Dr. Alberto. Complementa [plataforma-aldeia.md](plataforma-aldeia.md).
+06/12/2026. Resposta à pergunta do Ricardo para levar ao Dr. Alberto.
+
+**Decidido pelo Ricardo (06/12):** (1) desenho A, contrato de exploração do restaurante, incluindo a marca; (2) contrato de mútuo com cláusula de investidor-anjo (Aldeia com participação de até 50% do resultado após o repagamento). Falta validar com o Dr. Alberto e o contador. Complementa [plataforma-aldeia.md](plataforma-aldeia.md).
 
 > **Resumo.** Ficar só como mutuante e prestadora de BPO, sem ser sócia, **não é problema** e é o que mantém a operadora no Simples. O ponto de atenção é outro: um mútuo comum só devolve o dinheiro (com ou sem juros). Se a Aldeia quiser também **participar do resultado**, o instrumento que a lei criou para isso é o **contrato de investidor-anjo**, que é na prática um aporte sem virar sócio. Sobre a marca: **licenciar não é abrir mão dela.** A Aldeia continua dona e só autoriza, por contrato, que a operadora venda com aquele nome. O desenho recomendado é um **contrato de exploração do restaurante**: num só instrumento, a Aldeia cede o espaço, autoriza o uso da marca, fixa os padrões e recebe uma remuneração, e a operadora vende em nome próprio. Colocar o operador como prestador de serviço da Aldeia é legal, mas transforma a Aldeia no restaurante, com todo o risco e a tributação do lucro real.
 

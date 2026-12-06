@@ -48,6 +48,8 @@ A Aldeia quer ser a plataforma: dona das marcas (Comuna e futuras, como a dark k
 
 ## Atualização (06/12, tarde): Aldeia só como mutuante
 
+**Decisões do Ricardo:** contrato de exploração do restaurante (com a marca) e contrato de mútuo com cláusula de investidor-anjo. Pedimos ao senhor a validação e a redação.
+
 O Ricardo prefere que a Aldeia fique só como mutuante e prestadora de BPO, sem ser sócia, e dona da marca. Proposta em [desenho-mutuo-e-exploracao.md](desenho-mutuo-e-exploracao.md):
 - **Contrato de investimento:** mútuo devolvido por cash sweep + participação de até 50% do resultado via investidor-anjo (se a Aldeia quiser participar do lucro).
 - **Contrato de exploração do restaurante:** a Aldeia cede espaço, marca, bens e padrões; a operadora vende em nome próprio e paga fixo (espaço) + variável sobre a receita (marca e padrões).
