@@ -39,6 +39,13 @@
 7. **Serviço administrativo pago com participação no resultado:** risco de requalificação como sociedade de fato (sócio oculto ou conta de participação), somado ao mútuo conversível e aos vetos. Faz sentido usar percentual da receita, ou fixo mais variável sobre a receita, em vez de percentual do lucro?
 8. **Mútuo entre PJs:** juros, IOF e tratamento contábil (com o contador).
 
+## Visão de plataforma (06/12)
+
+A Aldeia quer ser a plataforma: dona das marcas (Comuna e futuras, como a dark kitchen), do ponto, dos ativos e das receitas, investindo e licenciando para operadoras de parceiros. O Ricardinho é o primeiro parceiro; outros podem entrar na mesma estrutura. Funcionários ficam sempre na operadora. Detalhe em [plataforma-aldeia.md](plataforma-aldeia.md). Perguntas adicionais:
+- A relação caracteriza **franquia** (Lei 13.966/2019)? Vale assumir o formato com uma COF padrão para todos os parceiros?
+- Pacote padrão de contratos por operador: está completo?
+- Quais contratos de terceiros podem ficar com a Aldeia (utilidades, B2B, PDV multi-loja) sem torná-la operadora de fato?
+
 ## Contratos a redigir
 
 Contrato social da OpCo; mútuo conversível ou contrato de investidor-anjo; acordo de sócios/investimento (opção de compra, penhor de cotas, saída, não concorrência, confidencialidade, impasse); cessão onerosa de uso do espaço (ou sublocação); licença de marca; comodato ou locação de bens; licença de fichas técnicas e POPs com cessão de direitos; prestação de serviços administrativos; instrumentos com a Oca (compra de ativos, entrega do ponto, indenização).

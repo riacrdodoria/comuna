@@ -20,4 +20,4 @@ Meta atual: soft opening em 18/01/2027 e inauguração oficial em 01/02/2027 (ve
 ## Documentos principais
 
 - [Plano do projeto e cronograma](plano/plano-e-cronograma.md)
-- [Estrutura societária](societario/estrutura-societaria.md), [resumo para o advogado](societario/resumo-para-advogado.md) e [estratégia anti-sucessão](societario/estrategia-anti-sucessao.md)
+- [Estrutura societária](societario/estrutura-societaria.md), [resumo para o advogado](societario/resumo-para-advogado.md), [estratégia anti-sucessão](societario/estrategia-anti-sucessao.md) e [plataforma de marcas e operadores](societario/plataforma-aldeia.md)
