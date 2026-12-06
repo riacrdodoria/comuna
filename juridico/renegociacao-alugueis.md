@@ -4,7 +4,7 @@ Versão 0.1, 06/12/2026. Preparado para o Ricardo e o Dr. Alberto. Valores de me
 
 ## Resumo
 
-- **O argumento forte não é o preço por m², é a capacidade de pagamento.** Pelo m², o aluguel do térreo (R$ 15 mil por cerca de 450 m², uns R$ 33/m²) está perto da mediana dos anúncios de lojas grandes do Centro (R$ 30/m²). Mas a ocupação total, de R$ 24,5 mil por mês com IPTU e encargos, consome **31% do faturamento** que o ponto gerou nos últimos 12 meses e 22% do melhor ano. Restaurante saudável fica entre **8% e 12%**. Nesse nível, nenhum operador para em pé, e foi o que aconteceu com a operação anterior.
+- **O argumento forte não é o preço por m², é a capacidade de pagamento.** Pelo m², o aluguel do térreo (R$ 15 mil por cerca de 540 m² construídos, uns R$ 28/m²) está perto da mediana dos anúncios de lojas grandes do Centro (R$ 30/m²). Por isso o argumento não é "acima do mercado", e sim que o formato (10 m de frente, 68 m de fundo, recuo de 14 m) só serve a restaurante, então a régua é o que um restaurante paga. Mas a ocupação total, de R$ 24,5 mil por mês com IPTU e encargos, consome **31% do faturamento** que o ponto gerou nos últimos 12 meses e 22% do melhor ano. Restaurante saudável fica entre **8% e 12%**. Nesse nível, nenhum operador para em pé, e foi o que aconteceu com a operação anterior.
 - **A alavanca é o pacote.** A Aldeia é a inquilina dos três contratos. Para o proprietário, perder a Aldeia é perder o térreo, dois andares e o estacionamento de uma vez. Para a Aldeia, a alternativa real é devolver o térreo (verificar aviso e multa no contrato).
 - **Proposta para o térreo:** aluguel de **R$ 7,5 mil ou 8% do faturamento bruto, o que for maior**, com 3 meses de carência (obra e abertura), contrato de 5 anos e reajuste por IPCA. Meta de fechamento: R$ 9 a 10 mil de aluguel fixo. Teto: R$ 12 mil, só com carência e escalonamento.
 - **Aldeia e estacionamento:** a metodologia está pronta (seção 4), mas falta o valor e a área atuais para dizer se estão acima do mercado.
@@ -14,7 +14,7 @@ Versão 0.1, 06/12/2026. Preparado para o Ricardo e o Dr. Alberto. Valores de me
 
 | Contrato | Hoje | Área | Falta |
 |---|---|---|---|
-| Térreo (restaurante) | R$ 15 mil de aluguel; cerca de R$ 24,5 mil com IPTU e encargos | Cerca de 450 m² cobertos, mais pátio e área externa (estimativa a partir da planta R02, que não traz a área total) | O que compõe os R$ 9,5 mil de encargos (IPTU, condomínio, seguro?); área do contrato; vencimento; índice |
+| Térreo (restaurante) | R$ 15 mil de aluguel; cerca de R$ 24,5 mil com IPTU e encargos | Cerca de 540 m² construídos (54 m × 10 m) mais pátio de cerca de 140 m² (medido na planta R02 em escala 1:100; confirmar no local) | O que compõe os R$ 9,5 mil de encargos (IPTU, condomínio, seguro?); área do contrato; vencimento; índice |
 | Aldeia (dois andares) | a preencher | a preencher | Valor, IPTU, condomínio, vencimento, índice |
 | Estacionamento ao lado | a preencher | a preencher (vagas ou m²) | Valor, uso (só Aldeia ou rotativo pago), vencimento |
 
@@ -53,7 +53,7 @@ Anúncios no ZAP Imóveis em 06/12/2026, preço pedido de aluguel por m² (sem c
 
 Exemplos: loja de 280 m² na Rua Mateus Leme (Centro Cívico) por R$ 7.500; espaço de 450 m² com salas na Cândido de Abreu, 526, por R$ 20 mil, já fora do ar ([Chaves na Mão](https://www.chavesnamao.com.br/imovel/ponto-comercial-para-alugar-com-garagem-pr-curitiba-centro-civico-450m2-RS20000/id-36742542/)); loja de 166 m² na Cândido de Abreu, 660, por R$ 17 mil mais R$ 3,6 mil de taxas ([Baggio](https://www.baggioimoveis.com.br/imovel/loja-em-centro-civico-para-aluguel-40632-002/)).
 
-Leitura honesta: R$ 15 mil por 450 m² está dentro do que se pede no mercado. Uma ação revisional (art. 19 da Lei do Inquilinato) dificilmente baixaria o aluguel do térreo, porque ela ajusta ao valor de mercado, e não à capacidade de pagamento. Então a negociação tem de ser comercial. Os argumentos que funcionam:
+Leitura honesta: R$ 15 mil por cerca de 540 m² está dentro do que se pede no mercado. Uma ação revisional (art. 19 da Lei do Inquilinato) dificilmente baixaria o aluguel do térreo, porque ela ajusta ao valor de mercado, e não à capacidade de pagamento. Então a negociação tem de ser comercial. Os argumentos que funcionam:
 
 1. **Vacância.** Havia pelo menos 30 lojas acima de 300 m² anunciadas só no Centro em 06/12 (primeira página do ZAP). Espaço grande demora a alugar, e cada mês vazio custa ao proprietário o aluguel inteiro mais IPTU e condomínio.
 2. **O ponto sai sem cozinha.** Quem entrar precisa investir mais de R$ 100 mil para remontar. Um novo inquilino vai pedir carência e desconto do mesmo jeito.

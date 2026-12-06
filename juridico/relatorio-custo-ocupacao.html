@@ -59,6 +59,18 @@ svg text{font:13px Inter,system-ui,sans-serif;fill:var(--mute);paint-order:strok
 .row .bar i.lt{background:color-mix(in srgb,var(--blue) 35%,var(--bg))}
 .row .bar i.rd{background:var(--red)}
 .row .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.lot{margin:12px 0 18px}
+.lotfig{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) minmax(0,5.4fr);height:110px;border:1px solid var(--rule)}
+.lotfig>div{padding:10px 12px;font-size:14px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.lotfig b{font-weight:600;display:block}
+.lotfig span{color:var(--mute);font-size:13px}
+.street{background:var(--soft);color:var(--mute);font-size:13px!important;border-right:3px solid var(--ink)}
+.patio{background:repeating-linear-gradient(135deg,var(--band) 0 6px,transparent 6px 12px)}
+.built{background:var(--band);border-left:2px solid var(--blue)}
+.lotaxis{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) minmax(0,5.4fr);font-size:13px;color:var(--mute)}
+.lotaxis span:nth-child(1){grid-column:2}.lotaxis span:nth-child(2){grid-column:3}.lotaxis span:nth-child(3){grid-column:3;justify-self:end}
+.lotaxis span{grid-row:1}
+@media(max-width:600px){.lotfig{height:150px;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,2.6fr)}.lotaxis{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,2.6fr)}}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:20px;margin:12px 0}
 .card{background:var(--soft);border:1px solid var(--rule);padding:18px 20px}
 .card h3{font:600 17px/1.3 Inter,system-ui,sans-serif;margin:0 0 8px}
@@ -86,10 +98,10 @@ ol.src a{color:var(--blue);overflow-wrap:anywhere}
 <main class="wrap">
 <div class="draft">Minuta para revisão do Dr. Alberto antes da assinatura. Os campos com traço são preenchidos por ele.</div>
 
-<h1>O custo de ocupação do térreo inviabiliza qualquer restaurante no ponto</h1>
+<h1>O custo de ocupação do térreo inviabiliza a única atividade que cabe nele</h1>
 <p class="sub">Relatório técnico para a renovação dos contratos de locação da Av. Cândido de Abreu, 381, Centro Cívico, Curitiba. Dezembro de 2026.</p>
 
-<p class="lead">Este relatório não discute o valor do imóvel. O aluguel de hoje está alinhado ao mercado. O que ele mostra é que o custo de ocupação do térreo, somado o IPTU e os encargos, consome uma fatia da receita que nenhuma operação de alimentação consegue pagar. O problema é de saúde do negócio, e piora em 2027.</p>
+<p class="lead">O térreo tem cerca de 10 metros de frente e 68 de fundo, com um recuo de 14 metros entre a calçada e a fachada. Nesse formato, ele só serve a uma operação de alimentação. Por isso, a régua para o aluguel não é o metro quadrado de uma loja comum, e sim o que um restaurante consegue pagar. Hoje, o custo de ocupação do térreo, somado o IPTU e os encargos, consome uma fatia da receita que nenhum restaurante sustenta, e a conta piora em 2027.</p>
 
 <div class="figs">
 <div><b>R$ 79 mil</b><small>faturamento médio mensal da operação de alimentação no ponto, de dez/2025 a nov/2026</small></div>
@@ -125,9 +137,19 @@ ol.src a{color:var(--blue);overflow-wrap:anywhere}
 <div class="rows" id="refs"></div>
 <p class="note">Escala de 0% a 35% do faturamento. Fontes 1 a 3 no fim do relatório.</p>
 
-<h2><span>3</span>O preço do imóvel é de mercado; a margem do restaurante é que não comporta</h2>
-<p>O aluguel de R$ 15 mil está em linha com o que se pede por lojas grandes na região: a mediana dos anúncios de lojas de 300 a 700 m² no Centro é de cerca de R$ 30 por m² (ZAP Imóveis, dezembro de 2026). Um escritório ou uma loja de varejo talvez pague esse valor. Um restaurante vive de margem curta: só 36% dos bares e restaurantes do país tiveram lucro em setembro de 2026, segundo a pesquisa mensal da Abrasel.</p>
-<p>O estudo de viabilidade da nova operação para o térreo mostra o efeito. Com o custo de ocupação de hoje, o restaurante precisaria servir 182 almoços por dia útil só para empatar. O ponto serviu em média 125 por dia em 2025 e serve cerca de 93 hoje.</p>
+<h2><span>3</span>O m² de uma loja comum não serve de régua para este imóvel</h2>
+<div class="lot" aria-label="Formato do térreo">
+<div class="lotfig">
+<div class="street">Calçada<br>Av. Cândido de Abreu</div>
+<div class="patio"><b>Recuo e pátio</b><span>cerca de 14 m sem fachada na calçada</span></div>
+<div class="built"><b>Área construída</b><span>cerca de 54 m de profundidade: salões, cozinha, apoio e banheiros</span></div>
+</div>
+<div class="lotaxis"><span>0 m</span><span>14 m</span><span>68 m</span></div>
+<p class="note">Formato aproximado do térreo, a partir da planta de layout em escala 1:100 (André Henning Studio, revisão R02, 28/09/2023). Cerca de 10 m de largura. Medidas a confirmar no local.</p>
+</div>
+<p>É um imóvel antigo, estreito e muito profundo, com a fachada recuada atrás de um pátio. Para o varejo, falta vitrine na calçada. Para escritório, a profundidade deixa a maior parte da área longe da luz e da entrada. Dividi-lo em lojas menores exigiria obra pesada, e o fundo continuaria sem frente para a rua. Na prática, a única atividade que aproveita o pátio, os salões em sequência e a cozinha ao fundo é a de alimentação.</p>
+<p>A engenharia de avaliações reconhece isso: áreas grandes e lotes muito profundos valem menos por metro quadrado do que a média, e se aplicam fatores de área e de profundidade na comparação. Por isso, os anúncios de lojas comuns da região, que pedem de R$&nbsp;30 a R$&nbsp;90 por m² conforme o tamanho, não dizem quanto vale este imóvel. Quando um imóvel só serve a uma atividade, o valor do aluguel é o que essa atividade consegue pagar.</p>
+<p>E um restaurante vive de margem curta: só 36% dos bares e restaurantes do país tiveram lucro em setembro de 2026, segundo a pesquisa mensal da Abrasel. O estudo de viabilidade da nova operação para o térreo mostra o efeito. Com o custo de ocupação de hoje, o restaurante precisaria servir 182 almoços por dia útil só para empatar. O ponto serviu em média 125 por dia em 2025 e serve cerca de 93 hoje.</p>
 <div id="need"></div>
 <p class="note">Fonte: estudo de viabilidade da nova operação (dezembro de 2026), com preço médio de R$ 86,48 por kg e equipe enxuta. Volumes históricos da série do item 1.</p>
 
@@ -179,6 +201,7 @@ ol.src a{color:var(--blue);overflow-wrap:anywhere}
 <li>FBHA, "TCU calcula CBS de 11,3% para 2027". <a href="https://fbha.portaldocomercio.org.br/juridico/tcu-calcula-cbs-de-113-para-2027-empresas-devem-observar-regras-de-transicao/">fbha.portaldocomercio.org.br</a></li>
 <li>Abrasel, cartilha da reforma tributária: redução de 40% para bares e restaurantes. <a href="https://abrasel.com.br/site/assets/files/104417/abrasel-resumo-executivo-reforma-tributaria.pdf">abrasel.com.br</a></li>
 <li>Atlas Público, IGP-M de novembro de 2026 e IPCA de outubro de 2026. <a href="https://atlaspublico.com.br/bcb/noticias/igp-m-sobe-1-24pct-em-novembro-e-acumula-6-26pct-em-12-105699">atlaspublico.com.br</a></li>
+<li>Abunahman, S. A., "Polêmicas do fator área em avaliações", IBAPE. <a href="https://ibape-nacional.com.br/biblioteca/wp-content/uploads/2020/02/Pol%C3%AAmicas-do-fator-%C3%A1rea-em-avalia%C3%A7%C3%B5es-S%C3%A9rgio-Ant%C3%B4nio-Abunahman.pdf">ibape-nacional.com.br</a></li>
 <li>ZAP Imóveis, anúncios de lojas para alugar no Centro de Curitiba com 300 m² ou mais, consulta em 06/12/2026.</li>
 </ol>
 
