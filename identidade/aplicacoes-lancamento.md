@@ -1,8 +1,8 @@
 # Comuna | Cozinha Urbana — Aplicações prioritárias da abertura
 
-Versão de 05/12/2026. Complementa o [manual de marca](manual-de-marca.md) e segue as datas do [plano](../plano/plano-e-cronograma.md): entrega do ponto em 16 ou 18/12, soft opening em 18/01/2027 e inauguração em 01/02/2027.
+Versão de 06/12/2026. Complementa o [manual de marca](manual-de-marca.md) e segue as datas do [plano](../plano/plano-e-cronograma.md): entrega do ponto em 16 ou 18/12, soft opening em 18/01/2027 e inauguração em 01/02/2027.
 
-> **Resumo.** Para o soft opening precisamos de pouca coisa, mas bem feita: logo em vetor, fachada legível, lousas e plaquinhas do buffet, um cartaz que explique o pagamento por token, aventais e perfis nas redes. O resto (sinalização dos ambientes, Café da Praça, embalagens de marmita, delivery) entra na inauguração ou depois. Estimativa de P0 e P1 somados: **R$ 8 mil a R$ 18 mil** (faixa larga porque nada foi cotado), acima dos R$ 5 mil previstos para identidade no orçamento preliminar. Com as economias da seção 7, dá para fechar perto de R$ 9 mil.
+> **Resumo.** Para o soft opening precisamos de pouca coisa, mas bem feita: logo em vetor, fachada legível, lousas e plaquinhas do buffet, um cartaz que explique o pagamento por token, aventais e perfis nas redes. O resto (sinalização dos ambientes, Café da Praça, embalagens de marmita, delivery) entra na inauguração ou depois. A criação é toda feita com Claude, sem designer, e o logo em vetor já está pronto. Estimativa de produção de P0 e P1 somados: **R$ 6,7 mil a R$ 15 mil** (faixa larga porque nada foi cotado), contra R$ 5 mil previstos no orçamento preliminar. Com as economias da seção 7, dá para fechar perto de R$ 7 mil.
 
 ## Prioridades
 
@@ -17,12 +17,19 @@ Versão de 05/12/2026. Complementa o [manual de marca](manual-de-marca.md) e seg
 
 ## 0. Arquivos da marca (P0, pré-requisito de tudo)
 
-O logo do concept book é uma imagem gerada. Sem o vetor, nenhuma gráfica produz fachada, bordado ou carimbo.
+Não haverá designer contratado: toda a identidade é feita com Claude, e as peças saem prontas para a gráfica, o bordado e o letrista.
 
-- **Entrega do designer:** logo em vetor (principal, compacta, selo e monocromática; com e sem textura), paleta calibrada com códigos de impressão (CMYK e Pantone aproximado) e de tinta, modelos editáveis (post, story, lousa, cardápio A4) e a versão final deste manual.
-- **Formato:** SVG, PDF, AI e PNG, numa pasta compartilhada; versões finais também em `identidade/arquivos/` neste repositório.
-- **Prazo:** contratar até 11/12; entregar até 18/12, para que a fachada seja pedida antes do recesso.
-- **Estimativa:** R$ 1.500 a R$ 3.000 (designer freelancer em Curitiba).
+- **Feito:** logo em vetor (principal, compacta, selo, monocromática e com textura) em SVG, PDF e PNG, em [`arquivos/`](arquivos/).
+- **A fazer com Claude, nesta ordem:**
+  1. Arquivo do tapume (até 14/12).
+  2. Modelos de post, story e destaques do Instagram e avatar (até 11/12).
+  3. Arquivo do letreiro na medida real da fachada, logo após a vistoria (até 19/12).
+  4. Arquivos de bordado e silk dos uniformes e arte do carimbo (até 21/12).
+  5. Plaquinhas do buffet, cartaz "como pagar" e cardápio do café (até 08/01).
+  6. Itens P1 e P2 (janeiro em diante).
+- **Como entregar à gráfica:** PDF em vetor na medida final, com 3 a 5 mm de sangria e cores indicadas em HEX e CMYK aproximado. Pedir sempre prova de cor (impressa ou digital) antes da produção. Para o bordado, mandar o SVG da versão compacta, sem textura; a bordadeira faz a matriz. Para o letrista, levar o PDF impresso em escala, ou projetar na parede.
+- **O que fica com o time:** tirar medidas e fotos da fachada na vistoria, levar os arquivos às gráficas e aprovar as provas.
+- **Custo:** zero de criação. Fica só a produção (seções 1 a 3).
 
 ## 1. Fachada (P0)
 
@@ -108,21 +115,21 @@ A lógica é a de qualquer restaurante novo: criar curiosidade antes, abrir com 
 
 | Bloco | Mínimo | Máximo |
 |---|---|---|
-| 0. Arquivos da marca (designer) | 1.500 | 3.000 |
+| 0. Arquivos da marca (feitos com Claude) | 0 | 0 |
 | 1. Fachada (tapume, letreiro, lousas de calçada, vidro) | 2.450 | 5.400 |
 | 2. Salão (plaquinhas, lousas, cartaz, cardápio do café) | 900 | 1.700 |
 | 3. Uniforme (aventais, camisetas, crachás) | 2.000 | 5.000 |
 | 4. Redes | 0 | 300 |
-| **Total P0** | **6.850** | **15.400** |
+| **Total P0** | **5.350** | **12.400** |
 | P1 (placa bandeira, ambientes, carimbo, Café da Praça) | 1.300 | 2.550 |
 
-O orçamento preliminar reservou R$ 5 mil para identidade. Para caber perto disso: lousas e cavaletes vindos do garimpo, letreiro pintado à mão no lugar de chapa, camisetas só para quem atende o público e uniformes da cozinha reaproveitados no primeiro mês. Mesmo assim, o mais realista é prever cerca de R$ 9 mil e tirar a diferença da linha de imprevistos.
+O orçamento preliminar reservou R$ 5 mil para identidade. Para caber perto disso: lousas e cavaletes vindos do garimpo, letreiro pintado à mão no lugar de chapa, camisetas só para quem atende o público e uniformes da cozinha reaproveitados no primeiro mês. Sem designer, o mais realista é prever cerca de R$ 7 mil e tirar a diferença da linha de imprevistos.
 
 ## 8. Cronograma da identidade
 
 | Data | Entrega |
 |---|---|
-| Até 11/12 | Designer contratado; perfis de Instagram, Google e WhatsApp criados; decisão sobre o logo final |
+| Até 11/12 | Logo v1 aprovado; modelos das redes prontos; Instagram e WhatsApp criados (Google quando o CNPJ sair) |
 | Até 18/12 | Vetores e modelos entregues; medidas da fachada tiradas na vistoria; tapume instalado |
 | Até 23/12 | Letreiro, uniformes, plaquinhas e carimbo pedidos |
 | 04–08/01 | Letreiro instalado; adesivos do vidro; lousas no lugar |

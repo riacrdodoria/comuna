@@ -1,6 +1,6 @@
-# Comuna | Cozinha Urbana — Manual de marca (v0.1)
+# Comuna | Cozinha Urbana — Manual de marca (v0.2)
 
-Versão de 05/12/2026. Ponto de partida: o [concept book](../referencias/concept-book/) e o painel de [identidade](../referencias/concept-book/imagens/01_identidade.png). Este documento transforma o estudo em regras para usar na abertura de janeiro de 2027. Painel visual: [`painel-da-marca.html`](painel-da-marca.html) (imagem em [`painel-da-marca.png`](painel-da-marca.png)).
+Versão de 06/12/2026. Ponto de partida: o [concept book](../referencias/concept-book/) e o painel de [identidade](../referencias/concept-book/imagens/01_identidade.png). Este documento transforma o estudo em regras para usar na abertura de janeiro de 2027. Painel visual: [`painel-da-marca.html`](painel-da-marca.html) (imagem em [`painel-da-marca.png`](painel-da-marca.png)).
 
 > **Em uma frase.** A Comuna é a nova cozinha do bairro no Centro Cívico: almoço por quilo rápido e honesto, café na praça e comida de verdade para levar para a semana.
 
@@ -96,7 +96,7 @@ A Comuna fala como **o dono do lugar do bairro que conhece todo mundo pelo nome*
 
 Base: o estudo do concept book. Palavra COMUNA em letras grossas condensadas com textura de carimbo, um traço de pincel terracota sob "MUN" e "COZINHA URBANA" em caixa alta bem espaçada.
 
-**O que fazer antes de produzir qualquer peça:** o logo do concept book é uma imagem gerada, não um arquivo vetorial. É preciso redesenhá-lo em vetor (SVG, PDF e AI), com uma versão com textura e uma versão limpa. Isso é o primeiro trabalho do designer (ver [aplicações](aplicacoes-lancamento.md), item 0).
+**Arquivos:** o logo v1 já existe em vetor, desenhado com Claude a partir do estudo do concept book, em [`arquivos/`](arquivos/): SVG e PDF (vetor puro, sem fonte embutida) e PNG transparente de 2000 px, em todas as versões abaixo. Veja a [prancha](arquivos/prancha-logos.png). Os arquivos são gerados pelo script [`scripts/gerar_logo.py`](scripts/gerar_logo.py), a partir da Anton (com 12% mais largura) e da Jost Medium, ambas com licença livre. Qualquer ajuste (espessura do traço, espaçamento, textura) é feito no script e todos os arquivos saem de novo, iguais entre si.
 
 **Versões**
 
@@ -106,6 +106,7 @@ Base: o estudo do concept book. Palavra COMUNA em letras grossas condensadas com
 | Compacta: COMUNA + traço | Avental, copo, adesivo, bordado pequeno |
 | Selo: "C" com traço dentro de um círculo ou carimbo redondo | Avatar das redes, lacre de marmita, carimbo de saco kraft, ícone do app |
 | Monocromática | Carimbo, bordado de uma cor, gravação a laser em madeira |
+| Com textura (principal) | Fachada pintada, lousa, cartaz, avental grande |
 
 **Cores do logo:** creme sobre carvão (principal), carvão sobre creme, creme sobre terracota. O traço é sempre terracota, exceto nas versões de uma cor.
 
@@ -118,7 +119,7 @@ Base: o estudo do concept book. Palavra COMUNA em letras grossas condensadas com
 
 ## 6. Cores
 
-Do concept book: oliva, terracota, mostarda, creme e madeira. Acrescentamos o **carvão**, que já aparece no logo e na fachada. Valores propostos, a calibrar com o designer e com amostras de tinta reais:
+Do concept book: oliva, terracota, mostarda, creme e madeira. Acrescentamos o **carvão**, que já aparece no logo e na fachada. Valores propostos. Antes de imprimir ou pintar, pedir prova de cor à gráfica e testar amostra de tinta na parede, porque tela e impresso nunca batem exatamente:
 
 | Cor | HEX | RGB | Papel | Onde |
 |---|---|---|---|---|
@@ -140,7 +141,7 @@ Do concept book: oliva, terracota, mostarda, creme e madeira. Acrescentamos o **
 | Restaurante e buffet | Terracota |
 | Café da Praça | Oliva |
 | Marmitas da Semana (congeladas) | Carvão com etiqueta creme |
-| Marmitas Leves (fit) | Oliva claro, a definir com o designer |
+| Marmitas Leves (fit) | Oliva claro, `#8A9A4F` |
 
 ## 7. Tipografia
 
@@ -148,7 +149,7 @@ Proposta com fontes gratuitas (Google Fonts, licença livre para uso comercial),
 
 | Uso | Fonte | Observação |
 |---|---|---|
-| Títulos e chamadas | **Anton** (ou **Archivo Black**, a escolher com o designer) | Condensada e grossa, conversa com o logo. Só em caixa alta |
+| Títulos e chamadas | **Anton** (a mesma base do logo) | Condensada e grossa, conversa com o logo. Só em caixa alta |
 | Descritor e etiquetas | **Jost Medium**, caixa alta, espaçamento largo | Mesma lógica do "COZINHA URBANA" |
 | Texto, cardápio, preços | **Work Sans** (Regular e SemiBold) | Muito legível em tamanho pequeno e em tela |
 | Lousas | Letra à mão, giz branco | Escrita por alguém do time, com o logo pintado ou em adesivo no topo |
@@ -183,5 +184,4 @@ A Comuna é a marca-mãe. Tudo que o cliente vê no local leva o nome Comuna. As
 ## 10. Questões em aberto
 
 1. **Perfis de outras empresas no Google Maps.** Se continuar ativo um perfil de outra empresa no mesmo endereço, a Comuna não interage com ele (não reivindica, não sugere edição, não responde avaliações). Como tratar isso fica com a frente societária e o advogado.
-2. **Designer.** Quem redesenha o logo em vetor e fecha este manual? Freelancer local ou estúdio? (Ver orçamento nas aplicações.)
-3. **Logo final.** Seguimos com o estudo do concept book como base (recomendado, para ganhar tempo) ou abrimos uma rodada de alternativas?
+2. **Aprovar o logo v1.** Está em [`arquivos/prancha-logos.png`](arquivos/prancha-logos.png). Aprovado até 11/12, dá tempo de pedir fachada, uniforme e carimbo antes do recesso.
