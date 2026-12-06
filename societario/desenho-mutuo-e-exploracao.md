@@ -58,3 +58,30 @@ Não, desde que fique claro o que é cada coisa:
 
 - **Franquia (Lei 13.966/2019):** um contrato de exploração com marca, métodos e apoio remunerados pode ser lido como franquia. O Dr. Alberto deve decidir se assume o formato (com Circular de Oferta padrão) ou se o contrato é desenhado para não se enquadrar.
 - **Grupo econômico e sócio oculto:** mútuo + investidor-anjo + BPO + contrato de exploração com padrões fortes dão muito controle à Aldeia. A autonomia do Ricardinho no dia a dia (contratar, comprar, escalar o time) precisa ser real e estar no contrato.
+
+## 5. Direito da Aldeia de retomar tudo (pedido do Ricardo, 06/12)
+
+**Nome do contrato.** Sugestão: "Contrato de exploração de restaurante, com cessão de uso de espaço, bens e marca". O nome não decide se é franquia: o que conta é o conteúdo (marca + métodos + apoio + remuneração). O que reduz o risco é a Aldeia não cobrar taxa pela marca ou pelo "sistema" (cobrar o espaço a preço de custo e o BPO como serviço), mas a participação de investidor-anjo pode ser vista como remuneração indireta. A decisão entre assumir a franquia (com Circular de Oferta) ou desenhar para fugir dela é do Dr. Alberto.
+
+**Cláusula de retomada.** A Aldeia pode e deve se reservar o direito de encerrar a exploração e retomar espaço, marca, bens e canais. Desenho sugerido:
+
+| Situação | Efeito |
+|---|---|
+| Falta grave: risco sanitário, fraude, atraso de salários ou FGTS, dano à marca, uso fora do padrão depois de advertência, falta de pagamento à Aldeia | **Rescisão imediata** (cláusula resolutiva expressa, Código Civil, art. 474), por notificação |
+| Descumprimento comum de padrão, meta ou obrigação | Notificação com **prazo para corrigir** (por exemplo, 15 a 30 dias); sem correção, rescisão |
+| Administração não funcionando (metas mínimas de faturamento, margem ou avaliação de clientes abaixo do combinado por X meses seguidos) | Rescisão por desempenho, com critérios objetivos escritos no contrato |
+| Decisão da Aldeia sem motivo | Possível, mas com **aviso prévio** (por exemplo, 90 dias) e **compensação** por fórmula. Quando a outra parte fez investimentos relevantes, a lei limita a rescisão sem motivo (Código Civil, art. 473, parágrafo único) |
+
+**O que acontece na retomada (tudo combinado de antemão):**
+1. Fim imediato do uso da marca, dos bens, das receitas e dos perfis.
+2. Devolução do espaço em prazo curto (por exemplo, 10 dias), com multa diária se não sair.
+3. Transferência ou encerramento da loja no iFood e entrega de acessos.
+4. **Vencimento antecipado do mútuo** e execução das garantias (penhor das cotas, recebíveis de cartão).
+5. Opção de compra das cotas pelo **terceiro indicado pela Aldeia**, para que o restaurante continue funcionando com o mesmo CNPJ, licenças e time, em vez de fechar.
+6. Transição assistida: o operador que sai colabora por um período (estoque, fornecedores, escalas).
+
+**Cuidados para o Dr. Alberto:**
+- **Não deixar virar locação comercial.** Se o contrato for lido como aluguel e chegar a 5 anos escritos (somando renovações seguidas), o operador pode pedir a renovação compulsória (Lei 8.245, art. 51). Desenhar como contrato atípico de exploração, com prazos e renovação pensados para isso.
+- **Saída forçada:** se o operador se recusar a sair, a Aldeia vai precisar da Justiça. Multa diária, garantias e a opção de compra das cotas encurtam o problema.
+- **Anuência do proprietário** do imóvel para a cessão (renegociação em curso).
+- **Equilíbrio:** cláusulas muito unilaterais sem contrapartida reforçam a leitura de que a operadora é da Aldeia (sócio oculto, grupo econômico). Critérios objetivos e prazo de correção ajudam.
