@@ -183,6 +183,23 @@ Crédito 49,8% · débito 21,7% · voucher 18,3% · PIX chave 5,7% · dinheiro 3
 
 O sistema começa em jun/2024. No 2º semestre de 2024 a casa já faturava R$ 98 mil a R$ 119 mil por mês, com o quilo perto de R$ 78,50. O pico foi mar/25 (R$ 150 mil). Série completa em `dados/faturamento_longo.csv`.
 
+### Comparação do mesmo período nos três anos (jun–nov, R$ mil)
+
+Como o sistema só tem jun/24 em diante, comparo os três anos apenas nos meses que existem nos três (jun–nov):
+
+| mês | 2024 | 2025 | 2026 |
+|---|---:|---:|---:|
+| jun* | 73,6 | 106,6 | 77,5 |
+| jul | 100,6 | 121,5 | 96,0 |
+| ago | 109,9 | 109,6 | 95,8 |
+| set | 98,5 | 105,3 | 64,3 |
+| out | 119,1 | 108,9 | 80,6 |
+| nov | 105,6 | 89,7 | 87,1 |
+| **jun–nov** | **607** | **642** | **501** |
+| **jul–nov** | **534** | **535** | **424** |
+
+\*jun/24 é mês parcial (o sistema entrou no meio do mês) e puxa 2024 para baixo. Tirando junho, **2024 e 2025 ficam praticamente iguais (~R$ 534–535 mil) e 2026 cai 21%**. Ou seja: 2025 não foi um ano inflado que 2026 corrigiu — o pico de fev–mar/25 foi compensado por um 2º semestre normal, e 2025 empatou com 2024. O normal da casa nesse período é ~R$ 534 mil, e foi **2026 que quebrou** (−21%, com set/26 o pior mês: R$ 64 mil).
+
 ## Anexo: cenário pelo número registrado no sistema (queda de 29%)
 
 Sem a premissa de tratar os estornos como venda real, a conta fica:
