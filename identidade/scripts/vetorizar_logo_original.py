@@ -41,6 +41,33 @@ pal_textura = suave(palavra, 2.0)
 pal_limpa = suave(morf(palavra, 31), 6.0)
 descritor = suave(descr, 1.5)
 
+# Decisão de 06/12: normalizar a altura das letras. No original, M, U, N e A eram mais curtos
+# embaixo (para caber o traço só sob "MUN"). Cada letra é esticada só na parte reta do meio
+# (as curvas e pontas ficam intactas) até a linha de base comum.
+def normalizar_alturas(limpa, texturas):
+    n, lab, st, _ = cv2.connectedComponentsWithStats(limpa)
+    letras = sorted([i for i in range(1, n) if st[i, cv2.CC_STAT_AREA] > 5000], key=lambda i: st[i, 0])
+    topo = int(np.median([st[i, 1] for i in letras]))
+    base = int(np.median(sorted([st[i, 1] + st[i, 3] for i in letras])[-2:]))  # as mais longas (C e O)
+    saidas = [np.zeros_like(limpa) for _ in [limpa] + texturas]
+    for i in letras:
+        x, y, w, hh = st[i, :4]
+        x0, x1 = max(0, x - 6), min(limpa.shape[1], x + w + 6)
+        y1 = y + hh
+        alvo = base - y                     # nova altura (topo fica onde está)
+        for k, m in enumerate([limpa] + texturas):
+            reg = m[y:y1, x0:x1]
+            if alvo <= hh + 2:
+                saidas[k][y:y1, x0:x1] |= reg
+                continue
+            c0, c1 = int(hh * 0.35), int(hh * 0.62)   # faixa reta do meio
+            meio = cv2.resize(reg[c0:c1], (x1 - x0, (c1 - c0) + (alvo - hh)), interpolation=cv2.INTER_NEAREST)
+            nova = np.vstack([reg[:c0], meio, reg[c1:]])
+            saidas[k][y:y + nova.shape[0], x0:x1] |= nova
+    return saidas
+
+pal_limpa, pal_textura = normalizar_alturas(pal_limpa, [pal_textura])
+
 # letra C = primeiro componente da palavra limpa (da esquerda para a direita)
 n, lab, stats, _ = cv2.connectedComponentsWithStats(pal_limpa)
 comps = sorted([i for i in range(1, n) if stats[i, cv2.CC_STAT_AREA] > 5000], key=lambda i: stats[i, cv2.CC_STAT_LEFT])
