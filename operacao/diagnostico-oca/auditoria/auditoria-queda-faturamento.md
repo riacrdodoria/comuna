@@ -117,3 +117,51 @@ As canetas de GLP-1 cresceram muito no Brasil desde o lançamento do Mounjaro, e
 - "Cupom de buffet a quilo" = cupons das 11h às 14h menos livres, especiais e marmitas.
 - "Menos clientes por dia" compara 2026 sem abr, mai e set com 2025.
 - Os relatórios gerados ficam marcados no Cloudfy como emitidos pelo usuário do Ricardinho.
+
+## Rodada 2: mercado, preço e café (06/12/2026)
+
+### Foi só a Oca?
+
+Sim. No mesmo período em que a Oca caiu 29%, o setor cresceu ou ficou estável.
+
+- **Faturamento nacional de bares e restaurantes:** R$ 455 bi em 2024, R$ 495 bi em 2025 ([O Hoje/Abrasel](https://ohoje.com/2026/09/09/alimentacao-fora-do-lar-fatura-mais-mas-custos-apertam-lucro/)).
+- **Índice Abrasel-Stone:** 1º tri/26 +2,8% contra o 1º tri/25. Março/26 foi o 6º mês seguido igual ou acima do ano anterior ([InfoMoney](https://www.infomoney.com.br/?p=3303321)).
+- **Jul/26:** 46% dos restaurantes faturaram mais, 28% faturaram menos. Em jan/26, 23% estavam no prejuízo.
+- **Canetas:** 61% dos restaurantes notam efeito, principalmente em porções menores, pratos divididos, menos sobremesa e menos álcool ([Correio Braziliense/Abrasel](https://blogs.correiobraziliense.com.br/capital-sa/2026/04/24/efeito-ozempic-61-dos-bares-e-restaurantes-identificam-reducao-no-consumo/)). É mudança no que se pede, não fuga de clientes.
+- **Café:** o consumo no Brasil caiu 2,3% em 2025, depois de o varejo subir 37% em 2024 ([CNN/ABIC](https://www.cnnbrasil.com.br/economia/cnn-money/consumo-de-cafe-no-brasil-cai-quase-3-em-2025-diz-industria/)). O cafezinho subiu 9,8% em 12 meses até set/26 ([IPCA](https://mercadoeconsumo.com.br/15/10/2026/foodservice/cafezinho-sobe-257-em-setembro-e-lidera-altas-da-alimentacao-fora-do-lar/)).
+- **Concorrência no Centro de Curitiba:** 662 cafés e similares abertos em jan–ago/26 (+23%) ([Prefeitura](https://www.curitiba.pr.gov.br/noticias/centro-de-curitiba-vive-boom-de-cafeterias-novos-negocios-crescem-23/84991)).
+- **Home office no Centro Cívico:** não há dado público. O melhor substituto é o movimento da própria Aldeia (check-ins e ocupação) mês a mês.
+
+### O preço veio antes da queda?
+
+Não. Ver `dados/indices.csv`, em índice com jan–abr/25 = 100.
+
+- **Jan/25:** o quilo subiu 6% e o movimento cresceu em fev–mar.
+- **Mai/25:** o quilo subiu mais 3% e o movimento ficou estável por quatro meses.
+- **Out/25:** a queda começa cinco meses depois do último reajuste, e o preço não mudou mais.
+
+### Canetas: quem fica é quem não toma?
+
+É uma hipótese possível: quem toma a caneta deixa de vir, e quem fica come igual ou mais doce. O livre subiu de 25,0% para 25,6% dos pratos, o que vai nessa direção. Mesmo assim, o efeito parece pequeno perto da queda:
+
+- A queda veio em degraus (out/25 e nov/25), e não aos poucos, acompanhando a adoção das canetas.
+- A Oca perdeu 24% dos clientes por dia, mais do que a fatia de usuários de caneta explicaria.
+- O setor cresceu no mesmo período.
+
+### Queda do café
+
+| Período | Cafés por dia | Observação |
+|---|---:|---|
+| mai–set/25 | 44 a 49 | — |
+| out/25 | 42 | — |
+| nov/25 | 27 | Preço igual; salgados e doces por dia caem junto |
+| fev/26 | 18 | — |
+| mai/26 | 15 | — |
+| jul/26 | 25 | Café sobe 25% (cappuccino R$ 12 → 15, coado R$ 8 → 10) |
+| ago–nov/26 | 24 a 30 | A venda não caiu depois do reajuste |
+
+Comparando jan–nov de 2025 e 2026, a manhã (9h às 10h) perdeu 50% dos cupons e a tarde (15h às 17h) perdeu 58%. O gatilho está dentro da casa ou do prédio, em nov/25.
+
+### Linha do tempo com perguntas
+
+Está em `dados/linha_tempo.csv` e no painel. Para cada período há o que aconteceu na Oca, o que aconteceu no mercado e a pergunta para o Ricardinho.
