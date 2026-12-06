@@ -186,15 +186,15 @@ inp("pl_inicio", "Mês de início do pró-labore (1 = jan/27)", 7, NUM, "Premiss
 
 sec("Estrutura societária (CNPJ operador do Ricardinho; Aldeia como sócia por mútuo conversível)")
 inp("caixa_min", "Caixa mínimo mantido no CNPJ operador (R$)", 30000, BRL, "A Aldeia aporta sempre que o caixa ficaria abaixo disso.")
-inp("mutuo_juros", "Correção do mútuo ao mês", 0.0, PCT, "0% = repaga só o principal. Ex.: 1% a.m. se o contrato prever correção. A definir com o jurídico.", True)
-inp("repag_pct", "% do caixa excedente destinado a repagar o mútuo", 0.70, PCT, "Proposta do Ricardinho: repagar conforme o caixa for sendo gerado. O resto fica de reserva.", True)
-inp("caixa_reserva", "Caixa de reserva antes de distribuir lucro (R$)", 80000, BRL, "Distribuição só depois de quitar o mútuo e manter essa reserva.")
+inp("mutuo_juros", "Correção do mútuo ao mês", 0.0, PCT, "Desenho final 06/12: sem juros, ou só IPCA (~0,37% a.m. para 4,5% a.a.). 0% = devolve só o principal.", True)
+inp("repag_pct", "% do caixa acima da reserva destinado a repagar o mútuo", 1.0, PCT, "Desenho final 06/12: ordem do caixa livre = reserva, depois sweep do mútuo, depois 50/50.", True)
+inp("reserva_meses", "Reserva mínima: meses de custo fixo + folha", 2, NUM, "Desenho final 06/12: reserva de 2 meses de custo fixo antes do sweep e da distribuição.", True)
 inp("dist_pct", "% do caixa acima da reserva distribuído por mês", 1.0, PCT, "")
 inp("part_aldeia_soc", "Participação da Aldeia nos lucros", 0.50, PCT, "Meio a meio Aldeia e Ricardinho. No investidor-anjo, o teto legal é 50%.", True)
 P.cell(r, 1, "Participação da Aldeia nos lucros, efetiva").font = BOLD
 c = P.cell(r, 2, f'=IF({A["forma"]}="Mútuo sem participação",0,{A["part_aldeia_soc"]})'); c.number_format = PCT
 A["part_ef"] = f"Premissas!$B${r}"; r += 1
-inp("part_resultado", "Contrato de exploração: parcela variável à Aldeia (% da receita bruta)", 0.02, PCT, "Contrato de exploração (Ricardo, 06/12): fixo pelo espaço (repasse da cessão, em custos fixos) + % da receita pela marca, padrões e apoio administrativo. 2% é um marcador: % a definir com o Dr. Alberto. Substitui a antiga participação de 10% no lucro.", True)
+inp("part_resultado", "Taxa sobre a receita à Aldeia (marca)", 0.0, PCT, "Desenho final (Ricardo, 06/12; PR 2, societario/desenho-mutuo-e-exploracao.md, seção 6): marca SEM taxa. A Aldeia recebe o fixo do espaço, o BPO a preço de custo e o variável só sobre o lucro (cláusula de anjo). Deixe 0%; serve só para testar.", False)
 
 sec("Custos fixos mensais")
 fixed_keys = []
@@ -212,6 +212,7 @@ for k, lab, v, note, ka in [
     ("limpeza", "Limpeza, descartáveis e uniformes", 1500, "Estimativa.", False),
     ("seguros", "Seguros", 500, "Estimativa.", False),
     ("outros", "Outros e imprevistos", 1000, "Estimativa.", False),
+    ("bpo", "Apoio administrativo (BPO) da Aldeia, a preço de custo", 0, "Desenho final 06/12: fixo modesto a preço de custo, valor a definir; pode ficar embutido no fixo do espaço. Hoje 0.", True),
 ]:
     inp(k, lab, v, BRL, note, ka)
     fixed_keys.append((k, lab))
@@ -430,7 +431,7 @@ sect("Deduções")
 row("d_imp", "Impostos sobre a receita", "R$", lambda c, i: f"=-{ref('rb',c)}*{A['imposto']}", start_col=1)
 row("d_cartao", "Meios de pagamento", "R$", lambda c, i: f"=-{ref('rb',c)}*{A['taxa_cartao']}", start_col=1)
 row("d_app", "Comissão de aplicativos", "R$", lambda c, i: f"=-({ref('r_mar',c)}*{A['mar_app']}+{ref('r_dk',c)}*{A['dk_app']})*{A['comissao_app']}", start_col=1)
-row("d_expl", "Contrato de exploração: parcela variável (Aldeia)", "R$", lambda c, i: f"=-{ref('rb',c)}*{A['part_resultado']}", start_col=1)
+row("d_expl", "Taxa sobre a receita à Aldeia (marca: sem taxa)", "R$", lambda c, i: f"=-{ref('rb',c)}*{A['part_resultado']}", start_col=1)
 row("rl", "Receita líquida", "R$", lambda c, i: f"={ref('rb',c)}+SUM({c}{R['d_imp']}:{c}{R['d_expl']})", bold=True, start_col=1)
 
 sect("Custo da mercadoria vendida (CMV)")
@@ -553,10 +554,10 @@ r_ini = fr; r_fim = fr + 5; r_div = fr + 6
 frow("ini", "Saldo de caixa no início do mês", lambda c, i: "=0" if s0(i) else f"={prev(c)}{r_fim}")
 frow("aporte", "Aporte da Aldeia (mútuo)", lambda c, i: f"=MAX(0,{A['caixa_min']}-({c}{r_ini}+{c}{Q['fluxo']}))")
 frow("repag", "Devolução do aporte à Aldeia", lambda c, i: "=0" if s0(i) else
-     f"=-IF(AND({A['forma']}=\"Investidor-anjo\",DRE!{c}{R['mes']}<={A['anjo_carencia']}),0,MIN({prev(c)}{r_div}*(1+{A['mutuo_juros']}),MAX(0,{c}{r_ini}+{c}{Q['fluxo']}-{A['caixa_min']})*{A['repag_pct']}))")
+     f"=-IF(AND({A['forma']}=\"Investidor-anjo\",DRE!{c}{R['mes']}<={A['anjo_carencia']}),0,MIN({prev(c)}{r_div}*(1+{A['mutuo_juros']}),MAX(0,{c}{r_ini}+{c}{Q['fluxo']}-MAX({A['caixa_min']},-{A['reserva_meses']}*({dref('fixos',c)}+{dref('pessoas',c)})))*{A['repag_pct']}))")
 frow("juros", "Correção do mútuo no mês (não sai do caixa)", lambda c, i: "=0" if s0(i) else f"={prev(c)}{r_div}*{A['mutuo_juros']}")
 frow("dist", "Distribuição de lucros aos sócios", lambda c, i: "=0" if s0(i) else
-     f"=-IF(OR({prev(c)}{r_div}+{c}{Q['juros']}+{c}{Q['repag']}<=0.5,AND({A['forma']}=\"Investidor-anjo\",DRE!{c}{R['mes']}<={A['anjo_carencia']})),MAX(0,{c}{r_ini}+{c}{Q['fluxo']}+{c}{Q['repag']}-{A['caixa_reserva']})*{A['dist_pct']},0)")
+     f"=-IF(OR({prev(c)}{r_div}+{c}{Q['juros']}+{c}{Q['repag']}<=0.5,AND({A['forma']}=\"Investidor-anjo\",DRE!{c}{R['mes']}<={A['anjo_carencia']})),MAX(0,{c}{r_ini}+{c}{Q['fluxo']}+{c}{Q['repag']}-MAX({A['caixa_min']},-{A['reserva_meses']}*({dref('fixos',c)}+{dref('pessoas',c)})))*{A['dist_pct']},0)")
 frow("fim", "Saldo de caixa no fim do mês", lambda c, i: f"={c}{r_ini}+{c}{Q['fluxo']}+{c}{Q['aporte']}+{c}{Q['repag']}+{c}{Q['dist']}", bold=True, totals=False)
 frow("divida", "Saldo do aporte a devolver à Aldeia", lambda c, i: f"={c}{Q['aporte']}" if s0(i) else
      f"={prev(c)}{r_div}+{c}{Q['juros']}+{c}{Q['aporte']}+{c}{Q['repag']}", bold=True, totals=False)
@@ -575,8 +576,8 @@ A["quit"] = f"'Fluxo de Caixa'!$C${fr}"; fr += 1
 FC.cell(fr, 1, "Saldo devedor do mútuo em dez/28").font = BLACK
 c = FC.cell(fr, 3, f"={opcols[-1]}{r_div}"); c.number_format = BRL
 A["divida_fim"] = f"'Fluxo de Caixa'!$C${fr}"; fr += 1
-FC.cell(fr, 1, "Total recebido pela Aldeia em 2027–2028 (exploração fixa + variável + repagamento + lucros)").font = BOLD
-c = FC.cell(fr, 3, f"=-(DRE!{T27}{R['fx_aluguel']}+DRE!{T28}{R['fx_aluguel']}+DRE!{T27}{R['fx_cond']}+DRE!{T28}{R['fx_cond']})-(DRE!{T27}{R['d_expl']}+DRE!{T28}{R['d_expl']})-SUM(D{Q['repag']}:{opcols[-1]}{Q['repag']})+SUM(D{Q['dist_aldeia']}:{opcols[-1]}{Q['dist_aldeia']})")
+FC.cell(fr, 1, "Total recebido pela Aldeia em 2027–2028 (espaço + BPO + repagamento + lucros)").font = BOLD
+c = FC.cell(fr, 3, f"=-(DRE!{T27}{R['fx_aluguel']}+DRE!{T28}{R['fx_aluguel']}+DRE!{T27}{R['fx_cond']}+DRE!{T28}{R['fx_cond']}+DRE!{T27}{R['fx_bpo']}+DRE!{T28}{R['fx_bpo']})-(DRE!{T27}{R['d_expl']}+DRE!{T28}{R['d_expl']})-SUM(D{Q['repag']}:{opcols[-1]}{Q['repag']})+SUM(D{Q['dist_aldeia']}:{opcols[-1]}{Q['dist_aldeia']})")
 c.number_format = BRL; c.font = BOLD
 A["aldeia_rec"] = f"'Fluxo de Caixa'!$C${fr}"; fr += 1
 FC.cell(fr, 1, "Total recebido pelo Ricardinho em 2027–2028 (pró-labore + lucros)").font = BOLD
@@ -615,7 +616,7 @@ def brow(label, formula, fmt=BRL, bold=False, note=""):
     return f"B{br-1}"
 dias_med = brow("Dias úteis num mês típico", 20, "0")
 B[dias_med].font = BLUE
-ded = brow("Deduções (imposto + meios de pagamento + exploração variável)", f"={A['imposto']}+{A['taxa_cartao']}+{A['part_resultado']}", PCT)
+ded = brow("Deduções (imposto + meios de pagamento + taxa sobre a receita)", f"={A['imposto']}+{A['taxa_cartao']}+{A['part_resultado']}", PCT)
 tk = brow("Receita por refeição (comida + bebida)", f"={A['preco_kg']}*{A['peso']}+{A['beb_attach']}*{A['beb_preco']}", BRL2)
 mc_ref = brow("Margem de contribuição por refeição", f"={A['preco_kg']}*{A['peso']}*(1-{ded}-{A['cmv_buffet']})+{A['beb_attach']}*{A['beb_preco']}*(1-{ded}-{A['cmv_beb']})", BRL2, note="Receita menos impostos, taxa de cartão e CMV.")
 mc_ref_pct = brow("Margem de contribuição %", f"={mc_ref}/{tk}", PCT)
@@ -762,7 +763,7 @@ section(RS, rr, "Estrutura societária (CNPJ operador do Ricardinho; Aldeia apor
 rrow("Aporte total da Aldeia", f"={A['aporte_tot']}", bold=True, note="Aportado conforme o caixa precisa, mantendo o caixa mínimo.")
 rrow("Mês em que o aporte termina de ser devolvido", f"={A['quit']}", "@")
 rrow("Saldo do aporte a devolver em dez/28", f"={A['divida_fim']}")
-rrow("Total recebido pela Aldeia em 2027–2028", f"={A['aldeia_rec']}", note="Contrato de exploração (fixo do espaço + % da receita) + repagamento do mútuo + até 50% dos lucros (cláusula de anjo).")
+rrow("Total recebido pela Aldeia em 2027–2028", f"={A['aldeia_rec']}", note="Fixo do espaço + BPO a preço de custo + repagamento do mútuo + até 50% dos lucros (cláusula de anjo). Marca sem taxa.")
 rrow("Total recebido pelo Ricardinho em 2027–2028", f"={A['ric_rec']}", note="Pró-labore (a partir do mês definido) + 50% dos lucros.")
 rr += 1
 section(RS, rr, "Resultado", 3); rr += 1

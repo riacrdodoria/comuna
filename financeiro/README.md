@@ -43,11 +43,11 @@ Fonte: [diagnóstico do Cloudfy](../operacao/diagnostico-oca/diagnostico-oca-clo
 
 ## O resultado: com os custos de hoje, a conta não fecha
 
-No cenário Base (voltar ao volume de 2025, mútuo com cláusula de anjo, Simples, 2% da receita à Aldeia pela exploração):
+No cenário Base (voltar ao volume de 2025, mútuo com cláusula de anjo, Simples, marca sem taxa):
 
-- **O almoço precisa de 187 refeições por dia para empatar.** A Oca faz ~93 hoje e fez ~125 em 2025. O pico foi ~200 cupons por dia em março de 2025.
-- **Custos fixos de R$ 88 mil por mês** (cessão R$ 24,5 mil + equipe R$ 38 mil + pró-labore R$ 7 mil + contas R$ 17 mil) contra **R$ 19,80 de margem por almoço**.
-- **EBITDA de −R$ 266 mil em 2027 e −R$ 126 mil em 2028.** O aporte da Aldeia passaria de R$ 700 mil sem retorno até 2028.
+- **O almoço precisa de 179 refeições por dia para empatar.** A Oca faz ~93 hoje e fez ~125 em 2025. O pico foi ~200 cupons por dia em março de 2025.
+- **Custos fixos de R$ 88 mil por mês** (cessão R$ 24,5 mil + equipe R$ 38 mil + pró-labore R$ 7 mil + contas R$ 17 mil) contra **R$ 20,50 de margem por almoço**.
+- **EBITDA de −R$ 232 mil em 2027 e −R$ 78 mil em 2028.** O aporte da Aldeia passaria de R$ 630 mil sem retorno até 2028.
 - **A cessão de R$ 24,5 mil pesa ~25% do faturamento atual da Oca.** Em restaurante, ocupação costuma ficar em até 10%.
 
 Premissas de 06/12 (Ricardo): sem arquiteto nem obra, sem designer contratado (identidade com Claude), sem chef (a cozinheira comanda a cozinha, R$ 3,8 mil), e a empresa só abre depois do encerramento do contrato com a Oca.
@@ -58,12 +58,12 @@ Cada linha soma uma alavanca à anterior (cenário Base, salvo indicação):
 
 | Configuração | Equilíbrio (almoços/dia) | EBITDA 2027 | EBITDA 2028 | Margem 2028 | Aporte da Aldeia |
 |---|---:|---:|---:|---:|---:|
-| 1. Como está | 187 | −R$ 266 mil | −R$ 126 mil | −5,3% | R$ 716 mil |
-| 2. Cessão cai para R$ 10 mil | 151 | −R$ 92 mil | R$ 48 mil | 2,0% | R$ 420 mil |
-| 3. + equipe de 8 (folha ~R$ 32 mil) | 131 | R$ 0 | R$ 141 mil | 5,9% | R$ 341 mil |
-| 4. + quilo a R$ 92 e pró-labore só em 2028 | **124** | R$ 75 mil | R$ 178 mil | 7,3% | R$ 321 mil |
-| 5. Igual a 4, com volume perto do pico | 124 | R$ 309 mil | R$ 481 mil | 15,8% | R$ 283 mil |
-| 6. Igual a 4, com o volume da Oca hoje | 124 | −R$ 187 mil | −R$ 162 mil | −9,2% | R$ 644 mil |
+| 1. Como está | 179 | −R$ 232 mil | −R$ 78 mil | −3,3% | R$ 632 mil |
+| 2. Cessão cai para R$ 10 mil | 144 | −R$ 58 mil | R$ 96 mil | 4,0% | R$ 379 mil |
+| 3. + equipe de 8 (folha ~R$ 32 mil) | 125 | R$ 34 mil | R$ 188 mil | 7,9% | R$ 321 mil |
+| 4. + quilo a R$ 92 e pró-labore só em 2028 | **118** | R$ 110 mil | R$ 227 mil | 9,3% | R$ 304 mil |
+| 5. Igual a 4, com volume perto do pico | 118 | R$ 353 mil | R$ 542 mil | 17,8% | R$ 280 mil |
+| 6. Igual a 4, com o volume da Oca hoje | 118 | −R$ 161 mil | −R$ 127 mil | −7,2% | R$ 584 mil |
 
 Leitura:
 
@@ -77,19 +77,19 @@ A aba **Equilibrio** tem duas tabelas para testar isso: lucro mensal por almoço
 
 ### Comparação das formas de entrada da Aldeia (configuração 4, Base)
 
-No Lucro Presumido (Aldeia ou Ricardo PF como sócios com quotas), a configuração 4 precisa de 141 almoços por dia em vez de 124, tem EBITDA de −R$ 31 mil em 2027 e R$ 58 mil em 2028 (2,4%), e o aporte sobe para R$ 387 mil. O Simples vale cerca de 17 almoços por dia.
+No Lucro Presumido (Aldeia ou Ricardo PF como sócios com quotas), a configuração 4 precisa de 135 almoços por dia em vez de 118, tem EBITDA de R$ 4 mil em 2027 e R$ 107 mil em 2028 (4,4%), e o aporte sobe para R$ 356 mil. O Simples vale cerca de 17 almoços por dia.
 
 ## Estrutura societária modelada
 
-Como o Ricardo decidiu em 06/12 (detalhe em `societario/desenho-mutuo-e-exploracao.md`, PR 2; a estruturar com o Dr. Alberto):
+Desenho final do Ricardo em 06/12 (detalhe em `societario/desenho-mutuo-e-exploracao.md`, seção 6, PR 2; a estruturar com o Dr. Alberto):
 
 - **CNPJ operador em nome do Ricardinho**, aberto depois de 18/12, com os funcionários e a operação.
 - **A Aldeia aporta todo o dinheiro.** No modelo, o aporte entra quando o caixa do operador cairia abaixo de R$ 30 mil.
-- **Devolução conforme o caixa é gerado:** 70% do caixa acima do mínimo, todo mês, até devolver tudo (no investidor-anjo puro, só a partir do mês 25; no mútuo com cláusula de anjo, desde o início).
-- **Contrato de exploração:** a operadora paga à Aldeia um fixo pelo espaço (repasse do aluguel, IPTU e condomínio) mais um percentual da receita pela marca, pelos padrões e pelo apoio administrativo. O modelo usa 2% como marcador (percentual a definir); cada ponto percentual custa cerca de 4 almoços por dia no equilíbrio.
+- **Ordem do caixa livre:** primeiro a reserva mínima de 2 meses de custo fixo e folha; depois todo o excedente devolve o mútuo (sem juros, ou só IPCA); depois de quitado, lucros 50/50.
+- **Contrato de exploração:** a operadora paga à Aldeia um fixo pelo espaço (repasse do custo, hoje ~R$ 24,5 mil) e o BPO a preço de custo (valor a definir, hoje 0 no modelo; pode ir embutido no fixo). **Marca sem taxa.** Não há percentual sobre a receita.
 - **Aldeia só como mutuante, com cláusula de investidor-anjo:** não entra no quadro de sócios, o operador fica no Simples, o mútuo é devolvido pelo caixa e, depois de quitado, a Aldeia recebe até 50% do lucro.
 - **Pró-labore do Ricardinho só depois que o negócio gerar caixa:** a partir de jul/27, R$ 7 mil/mês (valor e data a definir).
-- **Lucros meio a meio** entre Aldeia (como investidora-anjo) e Ricardinho, mantendo R$ 80 mil de reserva de caixa.
+- **Lucros meio a meio** entre Aldeia (como investidora-anjo, só sobre o lucro) e Ricardinho, depois de pró-labore, impostos e reserva.
 
 Todas essas alavancas estão em **Premissas**.
 
