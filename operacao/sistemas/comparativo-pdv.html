@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comuna: sistemas de PDV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a decision page for two partners, newspaper-desk calm
+   IDEA the Comuna menu board: chalk-dark band on top, cream paper below, prices in terracota
+   PICTURE the scorecard: each system as a column, its fit bar on top, every expectation as a row
+   COLOUR carvão ground band, creme paper, terracota accent, oliva for "atende", mostarda for "a confirmar"
+   TYPE Anton (brand titles, caps) + Work Sans
+   LAYOUT finding and figures in the dark band; matrix full width below; then Saipos verdict, demo script, costs, risks */
+:root{color-scheme:light dark;--bg:light-dark(#F1E6D2,#1d1a18);--paper:light-dark(#fbf6ec,#2B2724);--ink:light-dark(#2B2724,#F1E6D2);--mute:light-dark(#6b625a,#b8ab98);--rule:light-dark(#d9cbb2,#463f39);--terra:light-dark(#B8492B,#e07a5c);--oliva:light-dark(#5E6B32,#a3b56a);--most:#E2A72E;--dark:#2B2724}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.6vw,50px)}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:14px}
+.top{background:var(--dark);color:#F1E6D2}
+.top p{max-width:68ch;color:#e6d8bf;font-size:17px}
+.top b{color:#fff}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:0;margin-top:26px;border-top:1px solid #5a514a}
+.figs div{padding:14px 18px 4px 0}
+.figs strong{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(28px,3.4vw,40px);color:#f0a184;white-space:nowrap;line-height:1.1}
+.figs span{font-size:14px;color:#cdbfa8}
+.note{font-size:14px;color:var(--mute)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+.mx{background:var(--paper);border:1px solid var(--rule)}
+.mx th,.mx td{padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:middle}
+.mx thead th{text-align:center;font-weight:700;font-size:17px;vertical-align:bottom}
+.mx thead th:first-child{text-align:left;font-weight:600;font-size:14px;color:var(--mute)}
+.mx td:not(:first-child){text-align:center;width:16%}
+.grp td{background:color-mix(in srgb,var(--terra) 9%,transparent);font-weight:700;font-size:14px;color:var(--terra);padding-block:6px}
+.w{font-size:13px;color:var(--mute);white-space:nowrap}
+.fit{height:10px;background:var(--rule);border-radius:5px;margin:8px auto 4px;max-width:140px;overflow:hidden}
+.fit i{display:block;height:100%;background:var(--terra);border-radius:5px}
+.pct{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:28px;color:var(--terra);display:block;line-height:1}
+.lead th{background:color-mix(in srgb,var(--oliva) 12%,transparent)}
+.m{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;font-size:14px;font-weight:700}
+.m2{background:var(--oliva);color:#fff}
+.m1{background:transparent;border:2px solid var(--most);color:var(--ink)}
+.m0{background:transparent;border:2px solid var(--rule);color:var(--mute)}
+.c{display:block;font-size:12.5px;color:var(--mute);line-height:1.3;margin-top:3px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin:12px 0 0;font-size:14px;align-items:center}
+.key span{display:inline-flex;gap:8px;align-items:center}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:clamp(20px,3vw,40px)}
+.card{background:var(--paper);border:1px solid var(--rule);padding:20px 22px}
+.card h3{margin:0 0 6px;font-size:18px}
+.verdict{font-size:19px;font-weight:600;max-width:60ch}
+ol,ul{padding-left:1.2em;margin:8px 0}li{margin:5px 0}
+.t td,.t th{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.t th{font-size:14px;color:var(--mute);font-weight:600}
+.t td.n{text-align:right;white-space:nowrap}
+.risk{border-left:4px solid var(--terra);padding:4px 0 4px 16px;margin:14px 0}
+a{color:var(--terra)}
+@media(max-width:600px){.mx th,.mx td{padding:8px 4px}.mx thead th{font-size:13px}.pct{font-size:20px}.c{display:none}.m{width:22px;height:22px;font-size:12px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute)}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+<h1>Cloudfy e Sischef atendem a Comuna; o Saipos é bom em delivery, mas não prova o buffet</h1>
+<p>Comparei quatro sistemas com o que a Comuna precisa: <b>autopesagem e autopagamento no buffet</b>, café com totem, delivery e dark kitchen, marmitas e congelados, mercearia e gestão. No papel, o <b>Cloudfy</b> (o atual) cobre mais e o <b>Sischef</b> é a melhor alternativa. O desempate é o que o Ricardinho conta do Cloudfy no dia a dia e o que cada um mostra numa demonstração com o fluxo real.</p>
+<div class="figs">
+<div><strong>4 + 6</strong><span>sistemas comparados a fundo e descartados</span></div>
+<div><strong>R$ 25–45 mil</strong><span>equipamentos (estimativa; nada fica no ponto)</span></div>
+<div><strong>R$ 400–900</strong><span>por mês, sistema completo com totens (estimativa)</span></div>
+<div><strong>2 demos</strong><span>Sischef e Cloudfy, com o roteiro abaixo</span></div>
+</div>
+</div></header>
+
+<section class="band"><div class="wrap">
+<h2>Sistemas x expectativas da Comuna</h2>
+<p class="note">Aderência ponderada: o buffet pesa 3 vezes, café, delivery e gestão 2 vezes, o resto 1. Marcação pelo que o site do fornecedor e comparativos independentes mostram em dezembro de 2026.</p>
+<div class="scroll"><table class="mx" id="mx"></table></div>
+<div class="key">
+<span><i class="m m2">✓</i> atende (confirmado)</span>
+<span><i class="m m1">?</i> parcial, módulo à parte ou a confirmar na demo</span>
+<span><i class="m m0">✕</i> não atende</span>
+</div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap cols">
+<div>
+<h2>O Saipos é bom?</h2>
+<p class="verdict">É um bom sistema, mas para outra operação. É o mais forte do mercado em delivery. No coração da Comuna, o buffet com autopagamento, ele não mostra o que precisamos.</p>
+<ul>
+<li><b>Forte:</b> mais de 50 integrações de delivery, roteirização, robô de WhatsApp, tela de cozinha com tempos, totem de pedido próprio (Positivo Tupi, R$ 2.699 a R$ 4.499) e XML automático para o contador.</li>
+<li><b>Fraco para nós:</b> na página de peso dinâmico, quem pesa é o operador no caixa. O totem é de pedido e não lê comanda de buffet. Não aceita maquininha externa no totem.</li>
+<li><b>Risco:</b> análise independente diz que a contingência não cobre queda da internet do restaurante, e a nota em reclamações públicas caiu para 6,6/10. As queixas no Reclame Aqui falam de cobrança após cancelamento, falha no cupom fiscal e suporte por WhatsApp.</li>
+<li><b>Preço:</b> a partir de R$ 240,79/mês no mensal, mais R$ 179,90 pelo primeiro totem e R$ 89,90 pelos demais.</li>
+</ul>
+<p><b>Quando reconsiderar:</b> se a dark kitchen e as marmitas passarem de um terço da receita, ou se o Saipos provar ao vivo a autopesagem com autopagamento.</p>
+</div>
+<div class="card">
+<h3>Descartados, e por quê</h3>
+<ul>
+<li><b>Consumer:</b> barato e transparente (R$ 59,90 a R$ 269,90/mês), mas sem autopesagem e sem autopagamento de buffet. Plano B se o caixa apertar.</li>
+<li><b>Colibri, TOTVS Food Service, Teknisa:</b> robustos, feitos para redes. Preço só por revenda, implantação pesada para uma loja.</li>
+<li><b>Goomer, Anota AI:</b> canais de pedido (cardápio digital, totem, WhatsApp). Não emitem nota nem fazem estoque. Podem complementar depois.</li>
+<li><b>Zig:</b> cashless para bares e eventos. Pode servir aos eventos à noite e no fim de semana, mais tarde.</li>
+</ul>
+</div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap cols">
+<div>
+<h2>Roteiro da demonstração</h2>
+<p>Pedir para cada fornecedor rodar o fluxo da Comuna ao vivo, com o Ricardinho junto:</p>
+<ol>
+<li>O cliente pesa o prato sozinho, a comanda abre, ele pega um suco e um café, e paga sozinho no totem com Pix. Sai a nota.</li>
+<li>Um pedido do café da área externa, feito no totem, cai na tela da bancada com senha.</li>
+<li>Um pedido do iFood e um do delivery próprio caem numa tela separada da cozinha.</li>
+<li>Uma leva de marmitas congeladas é produzida, dá baixa nos insumos e entra no estoque com validade.</li>
+<li>Um item de mercearia é vendido pelo código de barras.</li>
+<li><b>A internet cai no meio do almoço.</b> O que continua funcionando?</li>
+<li>Relatório de comandas abertas no fechamento e o resultado do mês.</li>
+</ol>
+<p class="note">Ganha quem fizer os passos 1 e 6 sem gambiarra. Delivery e financeiro desempatam.</p>
+</div>
+<div>
+<h2>Equipamentos</h2>
+<div class="scroll"><table class="t stack">
+<thead><tr><th>Item</th><th>Qtde</th><th>Preço de referência</th></tr></thead>
+<tbody id="hw"></tbody>
+</table></div>
+<p class="note">Faixas marcadas com * são estimativas. Balança, computador e gaveta podem vir do garimpo; totem usado não vale o risco. Balança comercial precisa de verificação anual do Inmetro/IPEM-PR.</p>
+</div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>Riscos de prazo</h2>
+<div class="risk"><b>Nota fiscal sem empresa.</b> A empresa só vai ser aberta depois do encerramento do contrato com a Oca. Para emitir nota é preciso CNPJ ativo, inscrição estadual no Paraná, certificado digital e o código da Sefaz. Dá para escolher e configurar o sistema antes (cardápio, preços, balanças em teste) e ligar a emissão quando a inscrição sair. Sem a inscrição, a Comuna não pode vender, e isso define a data real do soft opening.</div>
+<div class="risk"><b>Sigilo.</b> Até o distrato, o Cloudfy deve ser procurado como cliente novo, sem citar o ponto. Os números de hoje (vendas por dia, ticket médio, cardápio) vêm pelo Ricardinho, e a cessão desses dados pode entrar no distrato.</div>
+<div class="risk"><b>Contrato.</b> Negociar em dezembro e assinar já no CNPJ novo, com teste e saída sem multa nos primeiros meses.</div>
+<p class="note">Fontes: <a href="https://sischef.com/sistema-para-restaurante-self-service/">Sischef</a>, <a href="https://saipos.com/planos-e-precos">Saipos planos</a>, <a href="https://saipos.com/sistema/totem-de-autoatendimento">Saipos totem</a>, <a href="https://saipos.com/sistema/leitura-de-peso-dinamico">Saipos peso dinâmico</a>, <a href="https://www.cloudfy.net.br/produtos-e-solucoes.html">Cloudfy produtos</a>, <a href="https://www.cloudfy.net.br/produtos/balanca-pesagem-automatica.html">Cloudfy autopesagem</a>, <a href="https://consumer.com.br/sistema-self-service">Consumer</a>, <a href="https://hackceleration.com/pt/labs/melhor/pdv-para-restaurante">Hackceleration</a>, <a href="https://nacao.digital/blog/sistema-para-restaurante/">Nação Digital</a>, <a href="https://www.reclameaqui.com.br/empresa/saipos/">Reclame Aqui Saipos</a>. Nenhum preço foi cotado formalmente. Detalhes em operacao/sistemas/pdv-e-autoatendimento.md no repositório.</p>
+</div></section>
+
+<script>
+{
+const S=["Sischef","Saipos","Cloudfy","Consumer"];
+const G=[
+["Buffet a quilo",3,[
+["Cliente pesa o próprio prato",[2,"Autopesagem com tara"],[1,"Site mostra operador pesando"],[2,"Toledo e Elgin"],[0,"Balança só no caixa"]],
+["Autopagamento da comanda no totem",[2,"Totem de checkout"],[1,"Totem só de pedido"],[2,"Self-checkout"],[0,""]],
+["Continua sem internet",[1,"Não informado"],[0,"Contingência não cobre"],[2,"Caixa local"],[2,""]]]],
+["Café na praça",2,[
+["Totem de pedido com senha",[2,""],[2,"Positivo Tupi"],[2,""],[1,"Só no plano mais caro"]],
+["Tela na bancada e na cozinha",[2,"Até 10 pontos"],[2,"Com tempos"],[2,""],[1,"Limitado"]]]],
+["Delivery e dark kitchen",2,[
+["iFood, 99Food e Keeta numa tela",[2,"Recomendada pelo iFood"],[2,"50+ apps"],[2,"26 apps"],[1,"Só no plano mais caro"]],
+["Delivery próprio e WhatsApp",[2,"Bot no Enterprise"],[2,"Robô e roteirização"],[2,"App próprio"],[1,""]]]],
+["Marmitas e congelados",2,[
+["Produção em lote com ficha técnica",[2,"Baixa de insumos"],[2,"CMV e estoque"],[2,"Lote com baixa"],[1,"Ficha técnica"]],
+["Estoque de pronto com validade",[1,"A confirmar"],[1,"A confirmar"],[1,"A confirmar"],[1,"A confirmar"]]]],
+["Mercearia",1,[
+["Código de barras e nota de entrada",[1,"A confirmar"],[1,"A confirmar"],[2,"NF-e de entrada"],[1,"A confirmar"]]]],
+["Gestão",2,[
+["Financeiro, DRE e conciliação",[2,"DRE, DFC, IA"],[1,"Básico"],[2,"DRE, Open Finance"],[0,""]],
+["Suporte no almoço",[1,"7 dias, remoto"],[0,"Nota 6,6/10"],[2,"Em Curitiba"],[1,"Remoto"]],
+["Convênio para empresas",[2,"Crédito pré-pago"],[1,"A confirmar"],[1,"A confirmar"],[1,"A confirmar"]],
+["Preço publicado",[0,"Sob consulta"],[1,"Só a entrada"],[0,"Sob proposta"],[2,"R$ 59,90 a 269,90"]]]]
+];
+const mk=["✕","?","✓"];
+let tot=[0,0,0,0],max=0;
+G.forEach(([_,w,rows])=>rows.forEach(r=>{max+=2*w;S.forEach((_,i)=>tot[i]+=r[i+1][0]*w)}));
+const pct=tot.map(t=>Math.round(100*t/max));
+const best=pct.indexOf(Math.max(...pct));
+let h='<thead><tr class="lead"><th>Expectativa</th>'+S.map((s,i)=>`<th>${s}${i==2?'<span class="c">atual</span>':''}<div class="fit"><i style="width:${pct[i]}%"></i></div><span class="pct">${pct[i]}%</span></th>`).join('')+'</tr></thead><tbody>';
+G.forEach(([g,w,rows])=>{
+h+=`<tr class="grp"><td colspan="5">${g} <span class="w">peso ${w}</span></td></tr>`;
+rows.forEach(r=>{h+=`<tr><td>${r[0]}</td>`+S.map((_,i)=>{const [v,c]=r[i+1];return `<td><i class="m m${v}" aria-label="${['não','a confirmar','sim'][v]}">${mk[v]}</i>${c?`<span class="c">${c}</span>`:''}</td>`}).join('')+'</tr>'});
+});
+document.getElementById('mx').innerHTML=h+'</tbody>';
+const HW=[
+["Balança com saída para o PDV","2","R$ 1.500–3.000*"],
+["Terminal de autopesagem","2","R$ 2.700–4.500"],
+["Totem de checkout na saída do buffet","2","R$ 4.499–9.900"],
+["Totem ou tablet de pedido do café","1","R$ 2.700–4.500"],
+["Caixa: computador, impressora, gaveta","2","R$ 3.000–5.000*"],
+["Tela de cozinha e bancada","2","R$ 1.000–2.000*"],
+["Maquininhas","2–3","Comodato"],
+["Certificado digital A1","1","≈ R$ 200/ano*"],
+["Comandas reutilizáveis","200–300","R$ 2–5*"]];
+document.getElementById('hw').innerHTML=HW.map(r=>`<tr><td data-l="Item">${r[0]}</td><td data-l="Qtde" class="n">${r[1]}</td><td data-l="Preço" class="n">${r[2]}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>

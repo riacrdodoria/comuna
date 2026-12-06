@@ -24,3 +24,5 @@ Meta atual: soft opening em 18/01/2027 e inauguração oficial em 01/02/2027 (ve
 - [Modelo de negócio e evolução](negocio/modelo-de-negocio-e-evolucao.md)
 - [Pauta da reunião com o Ricardinho](negocio/pauta-reuniao-ricardinho.md)
 - [Estrutura societária](societario/estrutura-societaria.md), [resumo para o advogado](societario/resumo-para-advogado.md), [estratégia anti-sucessão](societario/estrategia-anti-sucessao.md) , [plataforma de marcas e operadores](societario/plataforma-aldeia.md) e [Aldeia mutuante e contrato de exploração](societario/desenho-mutuo-e-exploracao.md)
+- [Sistemas: PDV, autoatendimento, balança e delivery](operacao/sistemas/pdv-e-autoatendimento.md)
+- [Comparativo visual de sistemas de PDV](operacao/sistemas/comparativo-pdv.html)
