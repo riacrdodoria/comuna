@@ -94,7 +94,9 @@ A Comuna fala como **o dono do lugar do bairro que conhece todo mundo pelo nome*
 
 ## 5. Logotipo
 
-**O logo é o que já estava definido no concept book** (painel [01_identidade](../referencias/concept-book/imagens/01_identidade.png)): COMUNA em letras grossas com textura de carimbo, o traço de pincel terracota sob "MUN" e COZINHA URBANA em caixa alta espaçada. Nada foi redesenhado.
+**O logo é o que já estava definido no concept book** (painel [01_identidade](../referencias/concept-book/imagens/01_identidade.png)): COMUNA em letras grossas com textura de carimbo, o traço de pincel terracota e COZINHA URBANA em caixa alta espaçada. As letras não foram redesenhadas.
+
+**Única mudança (decisão de 06/12):** no concept book o traço ficava só sob "MUN", o que sugeria uma sílaba ou sigla escondida. Agora o mesmo traço sublinha a palavra toda.
 
 **Arquivos:** o logo original foi vetorizado direto do painel do concept book, com o mesmo desenho de letra, traço e textura. Os arquivos estão em [`arquivos/`](arquivos/): SVG e PDF (vetor puro) e PNG transparente de 2000 px. Veja a [prancha](arquivos/prancha-logos.png). Scripts: [`scripts/vetorizar_logo_original.py`](scripts/vetorizar_logo_original.py) extrai o desenho e [`scripts/gerar_logo.py`](scripts/gerar_logo.py) monta as versões e as cores. Como o painel original tem resolução limitada, numa fachada muito grande vale conferir a prova impressa em escala antes de produzir.
 

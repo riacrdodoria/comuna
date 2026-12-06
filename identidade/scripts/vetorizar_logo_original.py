@@ -36,7 +36,7 @@ t_top, t_bot = ys.min(), ys.max()
 
 # separa palavra (acima do traço) e descritor (abaixo)
 palavra = dark.copy(); palavra[t_bot:, :] = 0
-descr = dark.copy(); descr[:t_bot, :] = 0
+descr = dark.copy(); descr[:t_bot + 4 * UP, :] = 0  # ignora sobras escuras na borda do traço
 pal_textura = suave(palavra, 2.0)
 pal_limpa = suave(morf(palavra, 31), 6.0)
 descritor = suave(descr, 1.5)
@@ -71,6 +71,8 @@ dados = {
     "c_limpo": trace(letra_c, 200), "c_textura": trace(letra_c_tex, 25),
     "caixa_palavra": caixa(pal_limpa), "caixa_descritor": caixa(descritor),
     "caixa_traco": caixa(traco), "caixa_c": caixa(letra_c),
+    # linha de base real das letras (ignora respingos isolados)
+    "base_palavra": float(np.nonzero(pal_limpa.sum(axis=1) > pal_limpa.shape[1] * 0.02)[0].max() / UP),
 }
 json.dump(dados, open(out, "w"))
 print({k: (len(v) if isinstance(v, str) else v) for k, v in dados.items()})
