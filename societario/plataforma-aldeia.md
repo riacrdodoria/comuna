@@ -1,6 +1,6 @@
 # Comuna | A Aldeia como plataforma de marcas e operadores
 
-06/12/2026. Documento de trabalho para o Dr. Alberto e o contador. Complementa [estrutura-societaria.md](estrutura-societaria.md).
+06/12/2026. Documento de trabalho para o Dr. Alberto e o contador. Complementa [estrutura-societaria.md](estrutura-societaria.md). **Atualização:** a Aldeia fica só como mutuante e a marca é cedida dentro de um contrato de exploração; ver [desenho-mutuo-e-exploracao.md](desenho-mutuo-e-exploracao.md).
 
 > **Resumo.** O modelo funciona como uma plataforma. A **Aldeia é dona das marcas** (Comuna e as próximas, como a dark kitchen), **do ponto e dos ativos**, investe e presta apoio. **Cada operação tem a sua operadora**, um CNPJ do operador parceiro (o nome da empresa pode ser qualquer um, como "Ricardo Monribo Alimentação"; "Comuna" é só o nome fantasia licenciado). Todo novo parceiro assina o **mesmo pacote de contratos**. A regra para decidir onde fica cada contrato é simples: **o que precisa sobreviver a uma troca de operador fica na Aldeia; o que serve para vender, emitir nota e empregar fica na operadora.** Dois alertas novos: com várias marcas licenciadas, apoio e know-how, a relação pode ser lida como **franquia** (Lei 13.966/2019); e se o mesmo operador tocar várias operações em CNPJs dele, **as receitas se somam para o Simples**.
 

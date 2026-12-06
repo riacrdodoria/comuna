@@ -46,6 +46,14 @@ A Aldeia quer ser a plataforma: dona das marcas (Comuna e futuras, como a dark k
 - Pacote padrão de contratos por operador: está completo?
 - Quais contratos de terceiros podem ficar com a Aldeia (utilidades, B2B, PDV multi-loja) sem torná-la operadora de fato?
 
+## Atualização (06/12, tarde): Aldeia só como mutuante
+
+O Ricardo prefere que a Aldeia fique só como mutuante e prestadora de BPO, sem ser sócia, e dona da marca. Proposta em [desenho-mutuo-e-exploracao.md](desenho-mutuo-e-exploracao.md):
+- **Contrato de investimento:** mútuo devolvido por cash sweep + participação de até 50% do resultado via investidor-anjo (se a Aldeia quiser participar do lucro).
+- **Contrato de exploração do restaurante:** a Aldeia cede espaço, marca, bens e padrões; a operadora vende em nome próprio e paga fixo (espaço) + variável sobre a receita (marca e padrões).
+- **Opção de compra das cotas a favor de terceiro indicado**, para trocar o operador sem a Aldeia entrar no quadro.
+- Descartado: operador como prestador de serviço da Aldeia (Aldeia viraria o restaurante, no lucro real, com responsabilidade subsidiária pela folha).
+
 ## Contratos a redigir
 
 Contrato social da OpCo; mútuo conversível ou contrato de investidor-anjo; acordo de sócios/investimento (opção de compra, penhor de cotas, saída, não concorrência, confidencialidade, impasse); cessão onerosa de uso do espaço (ou sublocação); licença de marca; comodato ou locação de bens; licença de fichas técnicas e POPs com cessão de direitos; prestação de serviços administrativos; instrumentos com a Oca (compra de ativos, entrega do ponto, indenização).
