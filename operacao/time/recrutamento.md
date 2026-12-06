@@ -40,7 +40,7 @@ Dedicação, organização e ética são exatamente o que o processo abaixo mede
 - Indicação do time que fica e da rede do Ricardinho (canal mais rápido e confiável em restaurante).
 - Mural de vagas do Sindehoteis Curitiba.
 - Escolas de gastronomia e cursos técnicos (Senac, Senai, faculdades), principalmente para auxiliares e baristas.
-- Indeed, LinkedIn (para o chef) e o Instagram da Comuna, com o tapume "em breve" avisando que estamos contratando.
+- Indeed e o Instagram da Comuna, com o tapume "em breve" avisando que estamos contratando.
 - Membros da Aldeia (indicações).
 
 ## 3. Etapas da seleção
@@ -51,12 +51,12 @@ As mesmas etapas para todas as pessoas, em qualquer canal.
 |---|---|---|---|
 | 1. Inscrição | Formulário curto em português e espanhol (nome, contato, função, experiência, disponibilidade de horário, bairro) ou entrega de currículo | Candidato | 5 min |
 | 2. Triagem | Conferir experiência mínima e disponibilidade de horário. Ligar ou mandar WhatsApp para os aprovados | Ricardinho ou pessoa designada | 5 min por candidato |
-| 3. Entrevista estruturada | Presencial, 30 minutos, com o roteiro abaixo e nota de 1 a 5 em cada critério | Ricardinho; chef nas vagas de cozinha | 30 min |
-| 4. Teste prático | Cozinha: preparar e organizar uma praça por 2 horas. Café: preparar espressos e bebidas com leite. Salão e caixa: simulação de atendimento e fechamento de caixa | Chef ou Ricardinho | 1 a 3 h |
+| 3. Entrevista estruturada | Presencial, 30 minutos, com o roteiro abaixo e nota de 1 a 5 em cada critério | Ricardinho; cozinheira líder nas vagas de cozinha | 30 min |
+| 4. Teste prático | Cozinha: preparar e organizar uma praça por 2 horas. Café: preparar espressos e bebidas com leite. Salão e caixa: simulação de atendimento e fechamento de caixa | Cozinheira líder ou Ricardinho | 1 a 3 h |
 | 5. Referências | Ligar para pelo menos 2 empregadores anteriores. Para migrantes, vale referência de trabalho no Brasil ou no país de origem e da organização que acompanha a pessoa | Ricardinho | 15 min |
 | 6. Proposta e admissão | Proposta por escrito, exame admissional e documentos | Ricardinho e contador | 3 a 5 dias |
 
-**Teste prático:** limitar a poucas horas e não usar o candidato para produzir comida vendida. Um "dia de teste" longo e sem pagamento pode ser entendido como trabalho não registrado. Para o chef, o teste de meio período deve ser remunerado.
+**Teste prático:** limitar a poucas horas e não usar o candidato para produzir comida vendida. Um "dia de teste" longo e sem pagamento pode ser entendido como trabalho não registrado. Para a cozinheira líder, o teste de meio período deve ser remunerado.
 
 ## 4. Critérios de avaliação
 

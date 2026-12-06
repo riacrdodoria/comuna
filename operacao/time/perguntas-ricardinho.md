@@ -48,4 +48,4 @@ Versão de 05/12/2026. Roteiro para entender como o time atual é usado e calibr
 
 28. O que ele mudaria no time se pudesse começar do zero?
 29. Quais funções poderiam ser cortadas ou unidas com os totens de autopagamento?
-30. Quem ele conhece que poderia ser o chef?
+30. Quem pode ser a cozinheira líder? Alguém do time atual tem perfil?

@@ -1,6 +1,6 @@
 # Anúncios de vaga (português e espanhol)
 
-Versão de 05/12/2026. Trocar os campos entre colchetes antes de publicar. Os textos servem para Instagram, WhatsApp, Sine, Agência do Migrante, Cáritas e murais. Salários só devem ser divulgados depois de o contador confirmar o piso da convenção coletiva.
+Versão de 06/12/2026. Trocar os campos entre colchetes antes de publicar. Os textos servem para Instagram, WhatsApp, Sine, Agência do Migrante, Cáritas e murais. Salários só devem ser divulgados depois de o contador confirmar o piso da convenção coletiva.
 
 ---
 
@@ -54,18 +54,18 @@ Estamos formando un equipo pequeño, unido y cuidadoso. Buscamos personas puntua
 
 ---
 
-## Vaga de chef de cozinha (português)
+## Vaga de cozinheiro(a) líder (português)
 
-**Chef de cozinha | Comuna, Centro Cívico, Curitiba**
+**Cozinheiro(a) líder | Comuna, Centro Cívico, Curitiba**
 
-A Comuna | Cozinha Urbana reabre em janeiro de 2027 o restaurante por quilo do térreo da Aldeia Coworking, com nova identidade e novos sócios. Procuramos um(a) chef para liderar a cozinha desde a montagem.
+A Comuna | Cozinha Urbana reabre em janeiro de 2027 o restaurante por quilo do térreo da Aldeia Coworking, com nova identidade e novos sócios. Procuramos uma pessoa para liderar a produção da cozinha.
 
-**O que você vai fazer:** montar o cardápio do buffet por quilo e as fichas técnicas com custo, liderar uma equipe de 6 pessoas, escolher fornecedores, implantar boas práticas e, a partir de 2027, criar a linha de marmitas (tradicional, congelada e fit) e novos pratos.
+**O que você vai fazer:** comandar a produção diária do buffet por quilo, liderar uma equipe de 6 pessoas, garantir as boas práticas e o padrão dos pratos e, ao longo de 2027, testar novas receitas e a linha de marmitas.
 
-**O que buscamos:** pelo menos 3 anos liderando cozinha de buffet, por quilo ou alto volume (acima de 200 refeições por dia); domínio de ficha técnica e CMV; experiência com Vigilância Sanitária.
+**O que buscamos:** pelo menos 3 anos em cozinha de buffet, por quilo ou alto volume (acima de 200 refeições por dia), com experiência liderando a produção; conhecimento de boas práticas.
 
-**Oferecemos:** CLT, salário compatível com a experiência, bônus por resultado e a chance de construir uma cozinha do zero, com autonomia.
+**Oferecemos:** CLT, segunda a sexta (sem noite e sem fim de semana), salário compatível com a experiência e bônus por resultado.
 
-**Início:** dezembro de 2026. **Candidaturas até [data]** pelo e-mail [e-mail] ou WhatsApp [número], com currículo e um exemplo de cardápio semanal que você já executou.
+**Início:** janeiro de 2027. **Candidaturas até [data]** pelo WhatsApp [número], com currículo ou um resumo da sua experiência.
 
 Vaga aberta a todas as pessoas, brasileiras e migrantes.

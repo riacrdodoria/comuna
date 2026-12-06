@@ -1,6 +1,6 @@
 # Perfis de vaga da fase 1
 
-Versão de 05/12/2026. Faixas salariais são referência para orçamento e devem respeitar o piso da convenção coletiva aplicável (a confirmar com o contador). Todas as vagas são CLT, com contrato de experiência de 45 + 45 dias.
+Versão de 06/12/2026. Faixas salariais são referência para orçamento e devem respeitar o piso da convenção coletiva aplicável (a confirmar com o contador). Todas as vagas são CLT, com contrato de experiência de 45 + 45 dias.
 
 Em todas as funções valem os mesmos comportamentos, que pesam tanto quanto a técnica:
 
@@ -13,36 +13,35 @@ Em todas as funções valem os mesmos comportamentos, que pesam tanto quanto a t
 
 ---
 
-## 1. Chef de cozinha
+## 1. Cozinheira líder
 
-**Prioridade máxima: contratar até 18/12.**
+**Prioridade máxima: escolher até 18/12.** Não haverá chef na fase 1. A cozinha é liderada por uma cozinheira experiente, que comanda a produção. Compras e custos ficam com o Ricardinho; fichas técnicas e novas linhas, com o Ricardo e o apoio do Claude. No anúncio, a vaga deve aparecer como "cozinheiro(a) líder", aberta a qualquer gênero.
 
-**Missão:** colocar a cozinha da Comuna para rodar no padrão do buffet que já existia, com custo sob controle, e preparar a cozinha para as próximas camadas (marmitas, fit, dark kitchen, novos pratos).
+**Missão:** colocar a cozinha da Comuna para rodar no padrão do buffet que já existia, todo dia no horário, com o sabor que a clientela conhece.
 
 **Responde a:** Ricardinho (sócio-administrador).
 **Lidera:** cozinheiros, auxiliares de cozinha e copa.
 
 **Responsabilidades:**
-- Montar o cardápio do buffet por quilo (rodízio semanal, dias temáticos, saladas, guarnições, proteínas, sobremesas) partindo do que funcionava antes.
-- Escrever as fichas técnicas com rendimento e custo por preparação; acompanhar o CMV junto com o administrador (meta de 30% a 35% no buffet).
-- Definir a lista de equipamentos e utensílios que faltam na cozinha e participar da vistoria do dia da entrega do ponto.
-- Escolher e negociar fornecedores (hortifruti, proteínas, secos), fazer pedidos e conferir recebimento.
-- Implantar o manual de boas práticas e os POPs exigidos pela Vigilância Sanitária; responder pela segurança dos alimentos.
-- Participar da seleção e treinar a equipe da cozinha; montar a escala.
-- Controlar estoque, produção e desperdício; usar sobras de forma segura e planejada.
-- Na fase 2, desenvolver a linha de marmitas (tradicional, congelada e fit) e os novos pratos.
+- Tocar o cardápio do buffet por quilo (rodízio semanal, saladas, guarnições, proteínas, sobremesas) partindo do que funcionava antes.
+- Comandar a produção diária e o padrão dos pratos; fazer o passe do buffet.
+- Passar ao Ricardinho a necessidade de compras do dia seguinte e conferir a qualidade do que chega.
+- Ajudar a validar as fichas técnicas (rendimento, porções e modo de preparo) e segui-las.
+- Garantir as boas práticas (RDC 216/2004) e os POPs da Vigilância Sanitária na cozinha.
+- Montar a escala da cozinha e treinar a equipe; participar da seleção.
+- Controlar sobras e desperdício.
+- Na fase 2, testar as receitas das marmitas e dos novos pratos.
 
 **Requisitos:**
-- Pelo menos 3 anos liderando cozinha de restaurante por quilo, buffet, refeição coletiva ou restaurante com volume acima de 200 refeições por dia.
-- Domínio de ficha técnica, custo de prato e controle de CMV.
-- Conhecimento da RDC 216/2004 (boas práticas) e experiência com fiscalização sanitária.
-- Formação em gastronomia ou curso técnico é desejável; experiência comprovada pesa mais.
+- Pelo menos 3 anos como cozinheira em restaurante por quilo, buffet ou refeição coletiva acima de 200 refeições por dia, com experiência liderando a produção.
+- Conhecimento de boas práticas e experiência com fiscalização sanitária.
+- Organização, liderança tranquila e firmeza com padrão e higiene.
 
-**Diferenciais:** experiência com congelados e marmitas, cozinha saudável ou fit, delivery; ter montado cozinha do zero.
+**Diferenciais:** ter trabalhado no restaurante anterior; experiência com congelados, marmitas ou cozinha fit.
 
-**Faixa de referência:** R$ 5.000 a R$ 8.000, mais possibilidade de bônus por meta de CMV e avaliação de clientes.
+**Faixa de referência:** R$ 3.500 a R$ 4.500, mais possibilidade de bônus por desperdício e avaliação de clientes.
 
-**Seleção específica:** entrevista com Ricardo e Ricardinho, conversa sobre cardápio e custos (levar um cardápio semanal de buffet com custo estimado) e teste de cozinha remunerado de meio período.
+**Seleção específica:** entrevista com Ricardo e Ricardinho e teste de cozinha remunerado de meio período (montar 3 preparações do buffet).
 
 ---
 
@@ -50,13 +49,13 @@ Em todas as funções valem os mesmos comportamentos, que pesam tanto quanto a t
 
 **Missão:** produzir as preparações quentes do buffet no padrão das fichas técnicas e no horário.
 
-**Responde a:** chef. Um dos dois atua como subchef e cobre folgas e férias do chef.
+**Responde a:** cozinheira líder. Um dos dois atua como braço direito e cobre folgas e férias dela.
 
 **Responsabilidades:** produção de proteínas, guarnições, arroz, feijão e molhos; pré-preparo e organização da praça; seguir fichas técnicas; etiquetar e armazenar; controlar temperatura de cocção e de espera; limpeza da praça; apoiar na reposição do buffet no pico.
 
 **Requisitos:** 2 anos ou mais como cozinheiro(a) em restaurante de volume; conhecimento de boas práticas; agilidade e organização.
 
-**Faixa de referência:** R$ 2.600 a R$ 3.200 (subchef, até R$ 3.500).
+**Faixa de referência:** R$ 2.600 a R$ 3.200 (braço direito, até R$ 3.400).
 
 ---
 
@@ -64,7 +63,7 @@ Em todas as funções valem os mesmos comportamentos, que pesam tanto quanto a t
 
 **Missão:** garantir o pré-preparo e a montagem das saladas, frios e sobremesas do buffet.
 
-**Responde a:** chef.
+**Responde a:** cozinheira líder.
 
 **Responsabilidades:** higienização de hortifruti, cortes, porcionamento, montagem de saladas e sobremesas, apoio à produção quente, organização das câmaras e do estoque, limpeza da área.
 
@@ -78,7 +77,7 @@ Em todas as funções valem os mesmos comportamentos, que pesam tanto quanto a t
 
 **Missão:** manter louça, panelas e cozinha limpas e disponíveis durante todo o serviço.
 
-**Responde a:** chef.
+**Responde a:** cozinheira líder.
 
 **Responsabilidades:** lavagem de louça, talheres e panelas (manual e máquina), organização da copa, recolhimento e separação do lixo e dos recicláveis, limpeza do piso e dos ralos da cozinha, apoio no recebimento de mercadorias.
 
