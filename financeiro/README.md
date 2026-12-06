@@ -86,7 +86,7 @@ Como o Ricardo decidiu em 06/12 (detalhe em `societario/desenho-mutuo-e-explorac
 - **CNPJ operador em nome do Ricardinho**, aberto depois de 18/12, com os funcionários e a operação.
 - **A Aldeia aporta todo o dinheiro.** No modelo, o aporte entra quando o caixa do operador cairia abaixo de R$ 30 mil.
 - **Devolução conforme o caixa é gerado:** 70% do caixa acima do mínimo, todo mês, até devolver tudo (no investidor-anjo puro, só a partir do mês 25; no mútuo com cláusula de anjo, desde o início).
-- **Contrato de exploração:** a operadora paga à Aldeia um fixo pelo espaço (repasse do aluguel, IPTU e condomínio) mais um percentual da receita pela marca, pelos padrões e pelo apoio administrativo. O modelo usa 2% como marcador (percentual a definir); cada ponto percentual custa cerca de 3 almoços por dia no equilíbrio.
+- **Contrato de exploração:** a operadora paga à Aldeia um fixo pelo espaço (repasse do aluguel, IPTU e condomínio) mais um percentual da receita pela marca, pelos padrões e pelo apoio administrativo. O modelo usa 2% como marcador (percentual a definir); cada ponto percentual custa cerca de 4 almoços por dia no equilíbrio.
 - **Aldeia só como mutuante, com cláusula de investidor-anjo:** não entra no quadro de sócios, o operador fica no Simples, o mútuo é devolvido pelo caixa e, depois de quitado, a Aldeia recebe até 50% do lucro.
 - **Pró-labore do Ricardinho só depois que o negócio gerar caixa:** a partir de jul/27, R$ 7 mil/mês (valor e data a definir).
 - **Lucros meio a meio** entre Aldeia (como investidora-anjo) e Ricardinho, mantendo R$ 80 mil de reserva de caixa.
