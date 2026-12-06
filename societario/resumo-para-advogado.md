@@ -36,7 +36,7 @@
 4. **Equilíbrio do acordo com o Ricardinho:** preço da opção de compra (*good leaver* x *bad leaver*), período mínimo antes do exercício sem justa causa, gatilho objetivo do pró-labore, não concorrência.
 5. **Sucessão da Oca Cozinha** (CLT, arts. 10, 448 e 448-A; CTN, art. 133). Roteiro proposto em [estrategia-anti-sucessao.md](estrategia-anti-sucessao.md): distrato Aldeia–Oca com retirada de todos os bens e sem transferência de fundo de comércio, quitação e indenização; retirada formal do Ricardinho da Oca, se for sócio; demissão pela Oca e contratação posterior pela OpCo; CNPJ, contratos e canais digitais novos. Ponto delicado: os sócios da Oca ainda não sabem; precisamos da sua orientação sobre o momento e a forma de comunicar, por causa do dever de lealdade do Ricardinho e do risco de alegação de fraude.
 6. **Sublocação:** o contrato de locação da Aldeia permite? Precisamos da anuência do proprietário (Lei 8.245, art. 13)?
-7. **Serviço administrativo pago com participação no resultado:** risco de requalificação como sociedade de fato (sócio oculto ou conta de participação), somado ao mútuo conversível e aos vetos. Faz sentido usar percentual da receita, ou fixo mais variável sobre a receita, em vez de percentual do lucro?
+7. **Remuneração da Aldeia:** decidido fixo do espaço + BPO a custo + variável só sobre o lucro via investidor-anjo (sem % da receita). O conjunto mútuo + anjo + BPO + contrato de exploração não caracteriza sociedade de fato?
 8. **Mútuo entre PJs:** juros, IOF e tratamento contábil (com o contador).
 
 ## Visão de plataforma (06/12)
@@ -52,7 +52,9 @@ A Aldeia quer ser a plataforma: dona das marcas (Comuna e futuras, como a dark k
 
 O Ricardo prefere que a Aldeia fique só como mutuante e prestadora de BPO, sem ser sócia, e dona da marca. Proposta em [desenho-mutuo-e-exploracao.md](desenho-mutuo-e-exploracao.md):
 - **Contrato de investimento:** mútuo devolvido por cash sweep + participação de até 50% do resultado via investidor-anjo (se a Aldeia quiser participar do lucro).
-- **Contrato de exploração do restaurante:** a Aldeia cede espaço, marca, bens e padrões; a operadora vende em nome próprio e paga fixo (espaço) + variável sobre a receita (marca e padrões).
+- **Contrato de exploração do restaurante:** a Aldeia cede espaço, marca, bens e padrões; a operadora vende em nome próprio e paga **só o fixo do espaço** (repasse do custo). Sem percentual da receita e sem taxa de marca.
+- **BPO:** fixo modesto, a preço de custo.
+- **Variável da Aldeia só sobre o lucro**, via cláusula de investidor-anjo (até 50%, após quitar o mútuo), com lucro definido no contrato, reserva mínima e decisões de investimento aprovadas em conjunto por covenant. Como compatibilizar com o resgate mínimo de 2 anos do investidor-anjo?
 - **Opção de compra das cotas a favor de terceiro indicado**, para trocar o operador sem a Aldeia entrar no quadro.
 - Descartado: operador como prestador de serviço da Aldeia (Aldeia viraria o restaurante, no lucro real, com responsabilidade subsidiária pela folha).
 

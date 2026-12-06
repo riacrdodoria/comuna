@@ -2,7 +2,9 @@
 
 06/12/2026. Resposta à pergunta do Ricardo para levar ao Dr. Alberto.
 
-**Decidido pelo Ricardo (06/12):** (1) desenho A, contrato de exploração do restaurante, incluindo a marca; (2) contrato de mútuo com cláusula de investidor-anjo (Aldeia com participação de até 50% do resultado após o repagamento). Falta validar com o Dr. Alberto e o contador. Complementa [plataforma-aldeia.md](plataforma-aldeia.md).
+**Decidido pelo Ricardo (06/12):** (1) desenho A, contrato de exploração do restaurante, incluindo a marca; (2) contrato de mútuo com cláusula de investidor-anjo (Aldeia com participação de até 50% do resultado após o repagamento). Falta validar com o Dr. Alberto e o contador.
+
+**Decidido pelo Ricardo (06/12, depois):** a Aldeia **não cobra percentual da receita**. Recebe o fixo do espaço e só ganha variável se houver lucro. Ver a seção 6, que substitui as menções a "% da receita" abaixo. Complementa [plataforma-aldeia.md](plataforma-aldeia.md).
 
 > **Resumo.** Ficar só como mutuante e prestadora de BPO, sem ser sócia, **não é problema** e é o que mantém a operadora no Simples. O ponto de atenção é outro: um mútuo comum só devolve o dinheiro (com ou sem juros). Se a Aldeia quiser também **participar do resultado**, o instrumento que a lei criou para isso é o **contrato de investidor-anjo**, que é na prática um aporte sem virar sócio. Sobre a marca: **licenciar não é abrir mão dela.** A Aldeia continua dona e só autoriza, por contrato, que a operadora venda com aquele nome. O desenho recomendado é um **contrato de exploração do restaurante**: num só instrumento, a Aldeia cede o espaço, autoriza o uso da marca, fixa os padrões e recebe uma remuneração, e a operadora vende em nome próprio. Colocar o operador como prestador de serviço da Aldeia é legal, mas transforma a Aldeia no restaurante, com todo o risco e a tributação do lucro real.
 
@@ -85,3 +87,22 @@ Não, desde que fique claro o que é cada coisa:
 - **Saída forçada:** se o operador se recusar a sair, a Aldeia vai precisar da Justiça. Multa diária, garantias e a opção de compra das cotas encurtam o problema.
 - **Anuência do proprietário** do imóvel para a cessão (renegociação em curso).
 - **Equilíbrio:** cláusulas muito unilaterais sem contrapartida reforçam a leitura de que a operadora é da Aldeia (sócio oculto, grupo econômico). Critérios objetivos e prazo de correção ajudam.
+
+## 6. Remuneração final da Aldeia: fixo do espaço + variável só sobre o lucro
+
+| Fluxo | Base | Quando |
+|---|---|---|
+| **Espaço** | Fixo mensal, repasse do custo (aluguel + IPTU e encargos; hoje ≈ R$ 24–25 mil, a revisar após a renegociação) | Sempre |
+| **BPO** | Fixo mensal modesto, a preço de custo do serviço (ou embutido no fixo do espaço) | Sempre. Cobrar algo mantém o BPO como serviço real e não como controle disfarçado |
+| **Marca e padrões** | **Nada à parte.** A marca vem junto com o espaço, sem taxa | Sempre. Isso também enfraquece a leitura de franquia |
+| **Mútuo** | Devolução do principal por cash sweep, corrigido por índice (IPCA) ou sem juros | Até quitar |
+| **Participação no lucro** (cláusula de investidor-anjo) | Até 50% do lucro apurado | **Só existe se houver lucro.** Começa depois de quitado o mútuo |
+
+**Como fazer a variável depender só do lucro:**
+1. **Definir "lucro" no contrato:** resultado líquido do período, depois de pró-labore de mercado do Ricardinho (quando houver), impostos e de uma reserva de caixa mínima (por exemplo, 2 meses de custo fixo). Sem lucro, a Aldeia não recebe nada além do fixo.
+2. **Apuração** semestral ou anual, com DRE fechada pelo contador da operadora. Como a Aldeia faz o BPO, convém que o contador que fecha o balanço seja independente, para evitar conflito.
+3. **Ordem de pagamento do caixa livre:** primeiro a reserva mínima, depois o cash sweep do mútuo, depois a distribuição do lucro (50% Aldeia como investidora-anjo, 50% Ricardinho como sócio).
+4. **Decisões de investimento em conjunto:** orçamento anual e qualquer investimento acima de um valor (por exemplo, R$ 10 mil) aprovados pelos dois. Novos investimentos da Aldeia entram como novos aportes no mesmo contrato, com a mesma regra (volta primeiro, depois lucro). Como investidora-anjo, a Aldeia não tem voto na sociedade, então esse direito de aprovação fica no contrato de investimento e no contrato de exploração (covenants), não no contrato social.
+5. **Limites da lei do investidor-anjo** (LC 123, art. 61-A): remuneração de até 50% dos lucros, contrato com prazo de até 7 anos (renovável) e resgate do aporte só depois de 2 anos. O Dr. Alberto deve compatibilizar o cash sweep com essa regra de resgate (por exemplo, estruturando a devolução do principal como mútuo e a participação no lucro como anjo).
+
+**Efeito para o Ricardinho:** enquanto não há lucro, a Aldeia só recebe o custo do espaço e do BPO, e todo o caixa livre vai para quitar o aporte. Depois disso, os dois dividem o lucro meio a meio. Os incentivos ficam alinhados: a Aldeia só ganha se o restaurante der certo.
