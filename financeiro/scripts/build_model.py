@@ -295,7 +295,7 @@ section(I, ir, "2. Itens fora do orçamento preliminar", 3); ir += 1
 b2_start = ir
 for item, v, obs, ka in [
     ("Café na área externa (balcão, refrigeração, pontos)", 0, "Fase 2 (licenças e compras recomendam). Estimativa R$ 20 mil com máquina em comodato.", True),
-    ("Pequenas alterações de layout (obra civil, elétrica, hidráulica)", 15000, "Depende da revisão da planta R02.", True),
+    ("Redecoração e remanejamento de móveis", 5000, "Sem projeto de arquitetura nem obra (Ricardo, 06/12): só redecoração e troca de lugar de móveis.", True),
     ("Totens de autoatendimento e PDV (hardware)", 12000, "Alternativa: locação mensal, que tira daqui e soma em Sistemas.", False),
     ("Licenças, contador, jurídico e abertura da empresa", 8000, "Alvará, Vigilância Sanitária, Bombeiros, contrato social, acordo de sócios.", False),
     ("Marketing de pré-lançamento", 5000, "", False),
