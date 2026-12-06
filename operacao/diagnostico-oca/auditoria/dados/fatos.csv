@@ -19,7 +19,7 @@ compras_pct,26%
 estornos,"3,7%"
 eventos,R$ 111 mil
 equilibrio,182
-pix,R$ 0
+pix,"5% a 6% (lançado como Cheque)"
 est_abrmai,R$ 70 mil
 est_itens,2.981
 est_manha,2.537
@@ -33,3 +33,5 @@ sem_pgto,R$ 30 mil
 est_2025,"3,2%"
 est_dez,"13,9%"
 auto_2025,65%
+bruto_dia_abr,"R$ 4.831"
+bruto_dia_mar,"R$ 4.874"

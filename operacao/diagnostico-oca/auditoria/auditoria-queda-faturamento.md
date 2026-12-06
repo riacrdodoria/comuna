@@ -8,7 +8,7 @@ Leitura do Cloudfy em 05/12/2026. Só números agregados; nenhum nome de cliente
 - A queda é de **gente**, não de prato: os cupons por dia útil foram de 157 para 120 (fora os meses de crise), e o tíquete subiu de R$ 33,49 para R$ 35,54.
 - **Mounjaro não explica.** O prato de quilo médio subiu (0,404 → 0,412 kg por cupom), o gasto por cupom no almoço subiu 2% (igual ao reajuste do quilo), e os doces por cliente subiram 17%.
 - **Mix:** todas as categorias caíram, exceto as marmitas. O café e a tarde caíram mais (tarde −54%, café −43%), por isso o almoço passou de 73% para 78% do faturamento.
-- **Risco de caixa (sinal forte, a investigar):** em abr–mai/2026, R$ 70 mil em itens foram estornados, quase todos pelo mesmo usuário, que se autoautorizou, em lotes entre 6h e 8h, nas comandas 1 e 2. Com os estornos somados, a venda bruta de abril (R$ 96,6 mil) e a de maio (R$ 90,5 mil) ficam perto de um mês normal.
+- **Risco de caixa (sinal forte, a investigar):** em abr–mai/2026, R$ 70 mil em itens foram estornados, quase todos pelo mesmo login (compartilhado por toda a equipe), autoautorizados, em lotes entre 6h e 8h, nas comandas 1 e 2. Com os estornos somados, a venda bruta de abril (R$ 96,6 mil) e a de maio (R$ 90,5 mil) ficam perto de um mês normal.
 
 ## Ponte do faturamento (jan–nov, R$ mil)
 
@@ -27,7 +27,7 @@ Leitura do Cloudfy em 05/12/2026. Só números agregados; nenhum nome de cliente
 1. **Dez/24 a set/25:** de 150 a 185 cupons por dia útil. O quilo sobe 10% (R$ 78,45 → 86,50 em mai/25), e o volume aguenta.
 2. **Out–nov/25:** degrau para cerca de 130 cupons/dia, sem mudança de preço. Os cafés vendidos por dia caem de 47 para 27.
 3. **Abr–mai/26:** média de 82 cupons/dia e 20 dias abaixo de R$ 2.500. Quase tudo é estorno (ver abaixo).
-4. **Jun–nov/26:** volta a cerca de 130/dia, com seis dias fracos em set/26.
+4. **Jun–nov/26:** volta a cerca de 130/dia. Os dias fracos de set/26 ficam em volta do feriado de 7/09 (ver Rodada 3).
 
 ## Teste do Mounjaro (jan–nov)
 
@@ -55,7 +55,7 @@ As canetas de GLP-1 cresceram muito no Brasil desde o lançamento do Mounjaro, e
 
 **O padrão de abr–mai/26:**
 
-- 2.981 itens estornados. 2.974 deles foram feitos pelo mesmo usuário, que lançou e autorizou o próprio estorno.
+- 2.981 itens estornados. 2.974 deles foram feitos no mesmo login, que lançou e autorizou o próprio estorno. Esse login era o do gerente, deixado aberto e usado por todos, então não identifica quem fez.
 - 2.537 foram feitos entre 6h e 8h, antes de abrir, em lotes no mesmo minuto, nas comandas 1 e 2.
 - A justificativa é "ERR"/"ERRR".
 - Os itens são buffet a quilo (1.160), livre (378), marmita, bebidas e café.
@@ -76,7 +76,7 @@ As canetas de GLP-1 cresceram muito no Brasil desde o lançamento do Mounjaro, e
 
 **Outros sinais:**
 
-- O PIX aparece zerado em todos os períodos. Deve estar lançado como "Outros" ou "Cheque", ou entrar fora do sistema.
+- O PIX por chave está cadastrado como tipo "Cheque" e responde por só 5% a 6% do que entra. O voucher está como "Outros". Nenhuma maquininha (Getnet, PagSeguro) é integrada: o cartão é digitado à mão.
 - O fechamento de caixa não é conferido: o valor informado é zero em cartões e o dinheiro informado não bate com o calculado.
 - 75 eventos estão cadastrados (R$ 111 mil em preços), cobrados fora do PDV.
 - O certificado digital está vencido.
@@ -165,3 +165,46 @@ Comparando jan–nov de 2025 e 2026, a manhã (9h às 10h) perdeu 50% dos cupons
 ### Linha do tempo com perguntas
 
 Está em `dados/linha_tempo.csv` e no painel. Para cada período há o que aconteceu na Oca, o que aconteceu no mercado e a pergunta para o Ricardinho.
+
+## Rodada 3: estornos, setembro, PIX e histórico (06/12/2026)
+
+### Os estornos de abr–mai/26 eram vendas a mais?
+
+Não. A venda bruta (líquida + estornos) por dia aberto foi de R$ 4.831 em abril, contra R$ 4.874 em março. Ou seja: se os estornos não tivessem acontecido, abril e maio teriam ficado na média dos meses anteriores. A casa vendeu o normal, e uma parte grande foi desfeita depois.
+
+**A característica dos estornos é uma rotina de manhã:** o caixa do dia anterior é fechado, os itens das comandas 1 e 2 são estornados em lote e um caixa novo é aberto, tudo em poucos minutos. Exemplo de 30/04: caixa fechado às 7h14, estornos às 7h14, caixa novo às 7h17. As comandas 1 e 2 parecem ter servido de comanda "geral" do dia anterior, zerada antes de abrir.
+
+- Os estornos de mais de R$ 500 por item não são vendas grandes: quase todos são peso digitado errado no buffet a quilo (47 kg = R$ 4.178), mais um evento de R$ 5 mil e um coffee de R$ 900.
+- O "pagamento de conta" (consumo de funcionários) tem 74 lançamentos pequenos desde dez/24 e não explica as entradas em dinheiro de R$ 14,9 mil (29/04) e R$ 22,2 mil (11/05).
+- Como o login era compartilhado, o sistema não diz quem fez. Só quem operava o caixa pode explicar.
+
+### Setembro/26
+
+O feriado de 7/09 caiu numa segunda-feira, e a casa ficou fechada de 7 a 9/09. Os dias fracos de 2 a 4/09 e de 10/09 ficam em volta do feriado (semana emendada, prédio vazio), mas não são o feriado em si. Os dias 24 e 28/09 não têm relação com ele.
+
+### PIX
+
+O PIX não é zero: o "PIX CHAVE" está cadastrado com tipo "Cheque", e responde por 4,8% a 6,2% do que entra, conforme a janela. Para um restaurante em 2026, é pouco. O PIX por QR Code integrado nunca foi usado e a conta digital do Cloudfy não foi aberta. A hipótese a checar é se parte dos clientes pagava por PIX direto na chave, fora do caixa. Só o extrato da conta confirma.
+
+| Janela | Crédito | Débito | Dinheiro | PIX | Voucher |
+|---|---:|---:|---:|---:|---:|
+| dez/24–mar/25 | 48,4% | 27,4% | 7,6% | 5,8% | 10,3% |
+| abr–jul/25 | 49,6% | 22,7% | 10,2% | 6,2% | 11,0% |
+| ago–nov/25 | 49,9% | 22,0% | 12,7% | 5,3% | 9,1% |
+| dez/25–mar/26 | 47,1% | 19,3% | 16,7% | 5,3% | 10,6% |
+| abr–jul/26 | 44,3% | 19,1% | 21,3% | 4,8% | 9,0% |
+| ago–nov/26 | 47,6% | 23,0% | 10,2% | 6,0% | 12,4% |
+
+### Histórico desde jun/2024
+
+O sistema começa em jun/2024. No 2º semestre de 2024 a casa já faturava R$ 98 mil a R$ 119 mil por mês, com o quilo perto de R$ 78,50. O pico foi mar/25 (R$ 150 mil). Série completa em `dados/faturamento_longo.csv`.
+
+### Novas perguntas para o Ricardinho
+
+1. O que eram as comandas 1 e 2? Por que eram zeradas toda manhã, entre o fechamento e a abertura do caixa?
+2. Quem abria o caixa de manhã em abr–mai/26? (O login era compartilhado.)
+3. Em qual conta cai o PIX por chave? Dá para ver o extrato de abr–mai/26?
+4. O que aconteceu com o café em nov/25?
+5. A casa fechou de 7 a 9/09 por quê? O que houve em 24 e 28/09?
+
+Inventário do que foi salvo do Cloudfy: `../inventario-cloudfy.md`.
