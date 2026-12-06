@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delivery e dark kitchen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: relatório de trabalho, editoria de economia, direto e com números.
+   IDEA: a página do caderno de negócios com o mapa de alcance como infográfico principal.
+   PICTURE: radar de entrega em SVG, anéis de 3/5/7/10 km a partir da Aldeia, bairros como pontos, alternância Dia/Noite.
+   COLOUR and TYPE: branco, tinta #121212, vermelho #e3120b para o ponto e o que importa, ardósia #2e6f8e para noite; Source Serif 4 + Inter.
+   LAYOUT: aba vermelha, título largo, figuras-chave, mapa + leitura lado a lado, seções com réguas. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e8edf0);--mut:light-dark(#5b6670,#9fb0ba);--red:#e3120b;--sl:light-dark(#2e6f8e,#6fb3d3);--pan:light-dark(#e3ecf0,#18262e);--rule:light-dark(#d5dde2,#2a3a44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:4px 12px;margin-bottom:14px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0 0 12px}
+h1{font-size:clamp(30px,4.4vw,48px)}h2{font-size:clamp(24px,3vw,32px);margin-top:8px}
+h3{font-size:17px;margin:18px 0 6px}
+p{max-width:72ch}.lead{font-size:18px;color:var(--mut);max-width:80ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;border-top:2px solid var(--ink);margin-top:22px}
+.kpi{padding:12px 14px 12px 0;border-bottom:1px solid var(--rule)}
+.kpi b{display:block;font-family:"Source Serif 4",serif;font-size:clamp(28px,3.4vw,38px);line-height:1.1}
+.kpi span{font-size:14px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start}
+.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative;width:100%;aspect-ratio:1/1;max-height:720px;background:var(--pan)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.tg{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.tg button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.tg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tg button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.legend{font-size:14px;color:var(--mut);margin-top:8px}
+.note{font-size:14px;color:var(--mut)}
+hr{border:0;border-top:2px solid var(--ink);margin:0}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+th,td{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:14px;color:var(--mut);font-weight:600;border-bottom:1.5px solid var(--ink)}
+td.n,th.n{text-align:right;white-space:nowrap}
+.pill{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:10px;white-space:nowrap}
+.d{background:#ffe1d6;color:#8a2a00}.t{background:#d8eaf3;color:#1d4d66}
+:root[data-theme=dark] .d,:root:not([data-theme=light]) .d{background:light-dark(#ffe1d6,#4a2414);color:light-dark(#8a2a00,#ffc9b3)}
+:root[data-theme=dark] .t,:root:not([data-theme=light]) .t{background:light-dark(#d8eaf3,#16384a);color:light-dark(#1d4d66,#bfe2f3)}
+.rank{counter-reset:r;list-style:none;padding:0;margin:0}
+.rank li{counter-increment:r;display:grid;grid-template-columns:44px minmax(0,1fr);gap:6px 12px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.rank li::before{content:counter(r);font:600 30px/1 "Source Serif 4",serif;color:var(--red)}
+.rank h3{margin:0 0 4px}.rank p{margin:0 0 4px}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:10px}
+.ph{background:var(--pan);padding:16px}.ph h3{margin-top:0}.ph ul{padding-left:18px;margin:6px 0}.ph li{margin:3px 0}
+.ph .gate{font-size:14px;border-top:1px solid var(--rule);padding-top:8px;margin-top:8px}
+.scroll{overflow-x:auto}nav.scroll{display:flex;gap:18px;white-space:nowrap;font-size:15px;padding:10px 0;border-bottom:1px solid var(--rule)}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;flex:none}nav a:hover{color:var(--red)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;background:var(--bg);z-index:2}}
+html{scroll-padding-top:60px}a{color:var(--sl)}
+.scroll td:first-child{white-space:nowrap}details{margin-top:10px}summary{cursor:pointer;font-weight:600;min-height:32px}
+.src li{font-size:14px;margin:4px 0}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<header class="band" style="padding-bottom:12px">
+<span class="tab">Comuna · Estudo de delivery e dark kitchen · dez/2026</span>
+<h1>O delivery da Comuna se ganha nos primeiros 3 km: escritórios no almoço, bairros residenciais à noite</h1>
+<p class="lead">A Aldeia fica no meio do maior polo de trabalho de Curitiba (governo, hospitais, Centro) e 9 dos 10 bairros mais ricos da cidade estão a até 4 km. Isso dá duas operações na mesma cozinha: almoço e coffee break de dia, marcas de delivery à noite. A recomendação é começar pelo almoço no iFood e pelo coffee break direto, que usam a produção que já existe, e abrir a noite cedendo a cozinha a marcas que hoje não chegam ao raio.</p>
+<div class="kpis">
+<div class="kpi"><b>3 km</b><span>raio de restaurantes no Turbo do iFood, entrega em até 20 min</span></div>
+<div class="kpi"><b>até 10 km</b><span>área máxima do Plano Entrega (percurso pode chegar a 15 km)</span></div>
+<div class="kpi"><b>43,7%</b><span>dos pedidos do iFood são no jantar (2025)</span></div>
+<div class="kpi"><b>9 de 10</b><span>bairros mais ricos de Curitiba a até 4 km da Aldeia</span></div><div class="kpi"><b>R$ 612 mil</b><span>por ano: estimativa de alimentação de eventos de um só órgão, a Assembleia, a 500 m</span></div>
+</div>
+</header>
+<div class="band" style="padding-block:0"><nav class="scroll" aria-label="Seções"><a href="#mapa">Mapa</a><a href="#metrica">Métrica do iFood</a><a href="#dia-noite">Dia e noite</a><a href="#delliris">Dell'Iris</a><a href="#referencias">Mr. Piggy</a><a href="#congelados">Congelados</a><a href="#oportunidades">Oportunidades</a><a href="#conta">Conta por pedido</a><a href="#plano">Implantação</a><a href="#renda">Renda</a><a href="#aldeia-delliris">Aldeia x Dell'Iris</a><a href="#concorrencia">Concorrência</a><a href="#coffee">Coffee break</a><a href="#marcas">Marcas</a><a href="#relatorios">Relatórios</a><a href="#validar">O que validar</a></nav></div>
+
+<section class="band" id="mapa">
+<div class="grid">
+<div>
+<div class="tg" role="group" aria-label="Período"><button id="bD" aria-pressed="true">Dia (almoço)</button><button id="bN" aria-pressed="false">Noite (jantar)</button><button id="bA" aria-pressed="false">Todos os bairros</button></div>
+<div class="fig" id="fig"><svg id="map" role="img" aria-label="Mapa esquemático com anéis de 3, 5, 7 e 10 km ao redor da Aldeia Coworking e os bairros de Curitiba"></svg></div>
+<p class="legend">Anéis de 3, 5 e 7 km; o teto de 10 km fica fora do quadro. Distâncias em linha reta a partir da Av. Cândido de Abreu, 381, até o centro de cada bairro. O iFood mede pelo percurso, que costuma ser uns 30% maior: o anel tracejado (2,3 km em linha reta) equivale a cerca de 3 km de rota. Norte para cima.</p>
+</div>
+<div>
+<h2>Quem está em cada anel</h2>
+<h3>Até 3 km: o núcleo</h3>
+<p>Centro Cívico, Alto da Glória, São Francisco, Centro, Bom Retiro, Juvevê, Alto da XV, Mercês, Champagnat, Cabral, Hugo Lange, Ahú, Batel, Rebouças e Cristo Rei. De dia é o maior bolsão de escritórios da cidade: Palácio Iguaçu, Prefeitura, Assembleia, TJ, secretarias, Hospital de Clínicas e UFPR, Shopping Mueller e Shopping Curitiba. À noite, Juvevê, Cabral, Ahú, Alto da Glória, Bom Retiro, Mercês e Batel são residenciais de renda alta. É aqui que a entrega chega rápida e quente, a nota sobe e o iFood dá visibilidade.</p>
+<h3>3 a 5 km: a noite</h3>
+<p>Bigorrilho, Água Verde, Jardim Botânico, Jardim Social, Vista Alegre, Pilarzinho, Prado Velho (PUCPR), Bacacheri, Boa Vista, Vila Izabel, Seminário, Campina do Siqueira e Tarumã. Os bairros mais densos de apartamento de Curitiba, onde mora quem pede pizza, poke e hambúrguer no jantar e no fim de semana.</p>
+<h3>5 a 7 km: só com marca forte</h3>
+<p>Ecoville, Santa Felicidade, Portão, Santa Quitéria, Jardim das Américas, Capão da Imbuia, Cajuru, Hauer, Abranches. A taxa de entrega sobe, o tempo passa de 40 minutos e quase todo bairro já tem opção mais perto. Vale para quem já é referência e para pedido grande.</p>
+<h3>7 a 10 km: fora do jogo</h3>
+<p>Boqueirão, Xaxim, Uberaba, Novo Mundo, Orleans. Tecnicamente dentro da área máxima, mas sem chance real de competir.</p>
+<p class="note">A marcação de bairros de dia e de noite é uma leitura da cidade, não dado do iFood. Bairro grande pode estar só em parte dentro do anel.</p>
+</div>
+</div>
+</section>
+
+<section class="band" id="metrica"><hr>
+<h2>A métrica certa do iFood</h2>
+<p>Não existe um número único. São quatro, e cada um serve para uma coisa. O "3 km de qualidade" que você ouviu é o Turbo, a entrega em até 20 minutos que o iFood lançou em agosto de 2025.</p>
+<table class="stack"><thead><tr><th>Raio</th><th>O que é</th><th>Fonte</th><th>O que significa para a Comuna</th></tr></thead><tbody>
+<tr><td>2 a 3 km</td><td>Turbo iFood: restaurantes a até 3 km do cliente, entrega em até 20 min, crédito de R$ 5 se atrasar</td><td>Anúncio do iFood (ago/2025); começou em São Paulo, expansão prevista</td><td>Confirmar no portal se já existe em Curitiba. Se existir, o núcleo de 3 km é onde a loja aparece com selo de entrega rápida.</td></tr>
+<tr><td>~5 km</td><td>Raio em que o iFood procura entregador para o pedido</td><td>Guia de terceiros</td><td>Até 5 km a coleta tende a ser rápida. Acima disso, o pedido espera mais pelo entregador.</td></tr>
+<tr><td>7 km</td><td>Alcance máximo citado com frequência para entrega pelo iFood</td><td>Guias de terceiros, possivelmente desatualizados</td><td>Referência prática de teto para comida que precisa chegar quente.</td></tr>
+<tr><td>até 10 km</td><td>Área de entrega do Plano Entrega e da área iFood do Entrega Flex; o percurso pode chegar a 15 km</td><td>Material de treinamento do iFood para parceiros</td><td>Teto técnico. Na prática o iFood reduz a área em pico e chuva, e parceiros relatam cortes sem aviso.</td></tr>
+</tbody></table>
+<p><b>Como a loja ganha posição:</b> o selo Super Restaurante, que a Dell'Iris do Centro tem, vem de três critérios mostrados no app: estar entre os mais pedidos da região, entregar no tempo prometido e ter muitas avaliações 5 estrelas. Raio menor e entrega mais rápida ajudam nos três. A estratégia é abrir com área de 3 a 5 km, ganhar nota e volume, e só então abrir mais.</p>
+<p><b>Planos e custos (2026, a confirmar no contrato):</b> Plano Básico, a loja entrega: 12% de comissão + 3,2% de pagamento online + R$ 110/mês. Plano Entrega, o iFood entrega: 23% + 3,2% + R$ 150/mês. Entrega Flex: 12% na área própria e 23% na área do iFood. A mensalidade só é cobrada em mês com faturamento acima de R$ 1.800 e o primeiro mês é grátis.</p>
+</section>
+
+<section class="band" id="dia-noite"><hr>
+<h2>O que vende de dia e o que vende de noite</h2>
+<div class="grid two">
+<div><h3><span class="pill d">Dia</span> Almoço, café e tarde</h3>
+<ul>
+<li><b>Marmita e prato executivo:</b> categoria que mais cresce entre as grandes, +24% em 2025. É o que a Dell'Iris faz.</li>
+<li><b>Saudável, bowls e poke:</b> almoço leve de escritório; o poke também vende no jantar.</li>
+<li><b>Café da manhã:</b> o período que mais cresce no iFood, +26,1% em 2025, com salto às segundas e terças. Encaixa no café que a Comuna já faz às 7h.</li>
+<li><b>Lanche da tarde e doces:</b> +15,4%; doces e bolos +22%; padaria +29% no Sul.</li>
+<li><b>Almoço</b> cresceu 12,2% e ganhou participação.</li>
+</ul></div>
+<div><h3><span class="pill t">Noite</span> Jantar e fim de semana</h3>
+<ul>
+<li><b>Pizza:</b> 95% no jantar, 62% de sexta a domingo, sábado sozinho tem 21% da semana. 80% dos pedidos são meio a meio, mais ainda no Sul.</li>
+<li><b>Lanches/hambúrguer, comida brasileira e pizza</b> são as três maiores categorias em todas as regiões.</li>
+<li><b>Asiática (inclui japonesa e poke):</b> +23% em 2025.</li>
+<li><b>No Sul o pico é sexta e sábado.</b></li>
+<li>O jantar ainda é o maior período (43,7% dos pedidos), mas é o que menos cresce (+8,6%) e o mais disputado.</li>
+</ul></div>
+</div>
+<p><b>Leitura para a Comuna:</b> de dia a vantagem é enorme, porque a cozinha já está produzindo almoço para 120 pessoas e o raio de 3 km tem dezenas de milhares de pessoas trabalhando. À noite a cozinha está parada, mas o mercado é o mais concorrido e exige produto, equipe e turno novos. Os dados de período e categoria são nacionais; o iFood não publica o recorte de Curitiba.</p>
+</section>
+
+<section class="band" id="delliris"><hr>
+<h2>Dell'Iris: o que é e se os números fecham</h2>
+<p>A Dell'Iris ("Comida que abraça") não é um restaurante só: é uma <b>marca de delivery licenciada</b>. Restaurantes que já existem pagam para operar a marca na própria cozinha, sem abrir loja nova. Segundo conteúdo patrocinado da própria empresa, são 45 operações, quase todas na região de Curitiba, com taxa de licença de R$ 20 mil e investimento total a partir de R$ 35 mil.</p>
+<table class="stack"><thead><tr><th>Item</th><th>Dell'Iris Centro (vista no iFood em 06/12)</th></tr></thead><tbody>
+<tr><td>Endereço</td><td>R. Voluntários da Pátria, 522, Centro, a cerca de 1,8 km da Aldeia</td></tr>
+<tr><td>Nota e selo</td><td>4,9 e Super Restaurante</td></tr>
+<tr><td>Horário</td><td>Segunda a sábado, 10h às 15h30. Só almoço.</td></tr>
+<tr><td>Cardápio</td><td>Prato executivo (arroz, feijão, proteína de 200 g), com ou sem salada, saladas com proteína, complementos, brigadeiro e refrigerante</td></tr>
+<tr><td>Preços</td><td>R$ 24,99 a R$ 46,99 o prato; combo de 2 por R$ 64,78; pedido mínimo R$ 20</td></tr>
+</tbody></table>
+<p><b>O número que você ouviu fecha?</b> Com pedido médio de uns R$ 38 (prato mais bebida), R$ 80 a 100 mil por mês são 2.100 a 2.600 pedidos, ou 80 a 100 por dia em 26 dias. Para uma loja Super Restaurante com nota 4,9 no Centro, é plausível. Os R$ 40 a 60 mil no primeiro mês (40 a 60 pedidos por dia) são agressivos, mas possíveis com marca conhecida e o impulso que o iFood dá a loja nova. Nada disso está confirmado: a empresa não publica faturamento por unidade.</p>
+<p><b>Duas lições:</b> primeiro, eles vendem no horário em que a Comuna já está com a cozinha cheia, e funciona porque usam os mesmos insumos do almoço (arroz, feijão, frango); o gargalo é gente e bancada para montar e despachar. Segundo, a loja do Centro está a menos de 2 km, então uma licença Dell'Iris na Comuna provavelmente esbarra em exclusividade de território. A alternativa é fazer a mesma receita com marca própria: marmita bonita, poucos itens, foto boa e preço de app.</p>
+</section>
+
+
+<section class="band" id="referencias"><hr>
+<h2>Mr. Piggy e outras referências de marmita</h2>
+<p>A Mr. Piggy é a principal referência de marmita por delivery em Curitiba: foi a loja mais pedida do iFood na cidade em 2025 (83 mil pedidos) e ganhou o prêmio de melhor delivery do Sul no iFood Move 2025. Começou em 2019 no apartamento de uma das irmãs fundadoras, com 30 marmitas por dia.</p>
+<div class="scroll"><table><thead><tr><th></th><th>Mr. Piggy</th><th>Dell'Iris Centro</th><th>Comuna (proposta)</th></tr></thead><tbody>
+<tr><td>Onde</td><td>R. Brasílio Itiberê, 2592, Rebouças, a cerca de 2,8 km da Aldeia</td><td>R. Voluntários da Pátria, 522, Centro, a 1,8 km</td><td>Av. Cândido de Abreu, 381</td></tr>
+<tr><td>Modelo</td><td>Marmitaria própria só de delivery, matriz e filial, e duas lojas "Express" no app (Rebouças e Portão)</td><td>Marca licenciada operada por restaurante existente</td><td>Buffet no salão + delivery da mesma cozinha</td></tr>
+<tr><td>Volume</td><td>Mais de 1.200 marmitas por dia, mais de 300 mil por ano (dez/2025)</td><td>Não divulgado</td><td>Meta inicial de 30 a 60 pedidos por dia</td></tr>
+<tr><td>Horário</td><td>Seg a sáb, 10h às 14h15. Cozinha começa às 7h30, marmitas montadas às 9h30</td><td>Seg a sáb, 10h às 15h30</td><td>Seg a sex, 11h às 14h30 no início</td></tr>
+<tr><td>Preço</td><td>R$ 19,90 a R$ 30,90 (pequena 450 g, média 750 g); combo de 2 por R$ 55,90; pedido mínimo R$ 24,90</td><td>R$ 24,99 a R$ 46,99; combo de 2 por R$ 64,78</td><td>A definir; o convênio da Oca era R$ 23</td></tr>
+<tr><td>Cardápio</td><td>Base fixa (arroz, feijão, macarrão alho e óleo, refogado, farofa) e proteína rotativa: bife, bisteca, frango, parmegiana, ovos, linha fit</td><td>Executivo com proteína de 200 g, com ou sem salada</td><td>Pratos do buffet porcionados</td></tr>
+<tr><td>Entrega</td><td>Frota própria: cerca de 36 motoboys, raio de 5 km, uma pessoa só para roteirizar</td><td>Pelo app</td><td>Pelo iFood no início</td></tr>
+<tr><td>Equipe</td><td>50 funcionários</td><td>Não divulgado</td><td>Mesma equipe do buffet + 1 a 2 pessoas na montagem</td></tr>
+<tr><td>Nota</td><td>4,9, Super Restaurante, quase 100 mil avaliações recentes</td><td>4,9, Super Restaurante</td><td>Objetivo: 4,7 ou mais</td></tr>
+</tbody></table></div>
+<p><b>Ordem de grandeza:</b> 1.200 marmitas por dia a um tíquete de uns R$ 27, em 26 dias, dariam perto de R$ 840 mil por mês. É uma estimativa minha; a empresa não divulga faturamento. Os 83 mil pedidos no iFood mostram que boa parte das vendas sai por canal próprio (WhatsApp e site), com frota própria.</p>
+<p><b>O que a Mr. Piggy ensina:</b> cardápio simples e igual todo dia, com só a proteína mudando; preço de massa (R$ 20 a R$ 30); tudo montado antes de o app abrir; logística tratada como área principal, com limite de pedidos por motoboy para não atrasar; e um bilhete no pacote pedindo avaliação. A Comuna não deve copiar o preço: o buffet é de R$ 86 o quilo e a marca é outra. O espaço da Comuna fica entre os dois: a qualidade e a apresentação da Dell'Iris, com a disciplina de operação da Mr. Piggy.</p>
+<h3>Outras referências de marmita que entregam na Aldeia</h3>
+<table class="stack"><thead><tr><th>Loja</th><th>Distância</th><th>Nota</th><th>Perfil</th></tr></thead><tbody>
+<tr><td>Tasty Salad Shop, Centro Cívico</td><td>0,3 km</td><td>4,9</td><td>Saladas, bowls e poke; vizinha da Aldeia</td></tr>
+<tr><td>Fábrica das Marmitas, Mercês</td><td>1,3 km</td><td>4,5</td><td>Marmitex tradicional</td></tr>
+<tr><td>Viva Fit e Eat And Fit</td><td>1,7 km</td><td>4,7 e 4,8</td><td>Marmita fit e saudável</td></tr>
+<tr><td>Churrascaria Chimarrão</td><td>1,9 km</td><td>4,7</td><td>Carnes e marmitas</td></tr>
+<tr><td>Feijoada e Marmitas Express</td><td>2,7 km</td><td>4,5</td><td>Marmitex e feijoada</td></tr>
+<tr><td>A Famosa Marmita, Baixa Gastronomia, Marmita Gamelle</td><td>3,4 a 3,5 km</td><td>4,7 a 4,8</td><td>Marmitex tradicional</td></tr>
+<tr><td>Juistreet São Lourenço</td><td>3,6 km</td><td>4,7</td><td>Saudável; uma das poucas com coffee break no app</td></tr>
+</tbody></table>
+<p class="note">Lojas e notas vistas no iFood com o endereço da Aldeia em 06/12/2026. Números da Mr. Piggy: Bom Gourmet (dez/2025), Prefeitura de Curitiba e cardápio no iFood.</p>
+</section>
+
+<section class="band" id="congelados"><hr>
+<h2>Congelados em tijolos: entram com a geladeira da mercearia, depois das marmitas frescas</h2>
+<p><b>A referência:</b> Jo and Bart são dois irmãos criadores de conteúdo (1,7 milhão de seguidores) que popularizaram o "frozen block method": cozinhar em lote componentes separados (proteína, carboidrato, legume, massa, molho), congelar em blocos padronizados e montar a refeição juntando blocos na hora. Eles vendem o método como e-book (US$ 29,99), não como produto. A ideia para a Comuna é vender os blocos prontos. Usamos o formato como inspiração, sem copiar marca nem receita deles.</p>
+<p><b>Quem já vende assim no Brasil:</b> a Liv Up vende porções separadas (proteína de 110 g de R$ 14,50 a R$ 16) e pratos de 300 g de R$ 17 a R$ 25. Faturou cerca de R$ 270 milhões em 2025, mira R$ 450 milhões em 2026 e já está em supermercados. Em Curitiba, o Bistrô da Bibi, no Bom Retiro, e a Nóz Fit, no Bigorrilho, já venderam porções a vácuo e congelados (preços de 2019, a conferir). O mercado de congelados no Brasil foi de cerca de R$ 30 bilhões em 2025. No iFood, pedidos de refeição congelada cresceram 13% no 1º semestre de 2026, e o uso de canetas emagrecedoras está puxando porções menores e mais proteína (na Liv Up esses clientes passaram de 5% para 10% em um ano).</p>
+<h3>A linha</h3>
+<div class="scroll"><table><thead><tr><th>Família</th><th>Exemplos</th><th class="n">Porção</th><th class="n">Preço sugerido</th></tr></thead><tbody>
+<tr><td>Proteínas</td><td>Frango desfiado, carne de panela, almôndega, frango ao curry, lentilha</td><td class="n">150 g</td><td class="n">R$ 16 a 22</td></tr>
+<tr><td>Carboidratos</td><td>Arroz, arroz integral, purê, feijão, grão-de-bico</td><td class="n">200 g</td><td class="n">R$ 7 a 10</td></tr>
+<tr><td>Legumes</td><td>Legumes assados, brócolis, abóbora, ratatouille</td><td class="n">150 g</td><td class="n">R$ 8 a 11</td></tr>
+<tr><td>Massas e molhos</td><td>Bolonhesa, pomodoro, pesto, molho branco, ragu</td><td class="n">120 g</td><td class="n">R$ 10 a 15</td></tr>
+<tr><td>Marmitas congeladas</td><td>Pratos do buffet completos</td><td class="n">350 a 450 g</td><td class="n">R$ 26 a 34</td></tr>
+<tr><td>Kits</td><td>10 ou 20 blocos misturados, semana de almoço</td><td class="n"></td><td class="n">com desconto</td></tr>
+</tbody></table></div>
+<p class="note">Preços para posicionar entre a Liv Up e as marmitas frescas da região; dependem de ficha técnica e custo.</p>
+<h3>Onde vender</h3>
+<ul>
+<li><b>Mercearia na entrada:</b> freezers expositores com porta de vidro, ao lado da geladeira de bebidas e marmitas frescas. É o canal com mais margem e o cliente do buffet vê na saída.</li>
+<li><b>Membros da Aldeia:</b> kit semanal com retirada na Comuna.</li>
+<li><b>Dark kitchen no iFood:</b> uma loja própria de congelados, separada da loja do almoço, aberta todos os dias das 8h às 22h, com kits de 10 e 20 blocos. Congelado aguenta entrega mais longa, então pode ir até 7 a 10 km. Também por WhatsApp.</li>
+<li><b>Depois:</b> empórios e mercados do bairro.</li>
+</ul>
+<h3>O que precisa antes de vender</h3>
+<ul>
+<li><b>Ultracongelador</b> (congelamento rápido, exigido para segurança e textura): R$ 15 a 40 mil, a cotar.</li>
+<li><b>Freezer expositor vertical com porta de vidro:</b> o Gelopar de 957 L sai por R$ 15 a 17 mil; modelos de 400 a 500 L custam menos.</li>
+<li><b>Seladora a vácuo e formas de silicone</b> para os blocos.</li>
+<li><b>Rótulo completo:</b> produto embalado sem o cliente presente precisa de rótulo com ingredientes, alergênicos, validade, lote e modo de preparo. A tabela nutricional só é voluntária para o que é embalado a pedido ou vendido como prato do próprio restaurante; para o freezer de autoatendimento, o mais seguro é fazer a tabela. Confirmar com a Vigilância Sanitária de Curitiba e incluir no licenciamento.</li>
+<li><b>Fichas técnicas e teste de validade</b> de cada item.</li>
+</ul>
+<h3>Números de referência</h3>
+<p>A produção sai da cozinha do buffet na parte da tarde (14h às 18h), quando ela fica parada. Com 40 blocos por dia a R$ 14 em média, seriam cerca de R$ 12 mil por mês; com 80 blocos, R$ 25 mil, em 22 dias. Vendido na mercearia, não paga comissão. São cenários para dimensionar, não projeção.</p>
+<h3>Encaixe no plano</h3>
+<p>O modelo de negócio deixou a mercearia fora da abertura de 01/02 e colocou congelados no 2º semestre. A proposta é antecipar uma parte:</p>
+<ol>
+<li><b>Mês 2 a 3 (mar–abr):</b> uma geladeira na entrada com marmitas frescas para levar e bebidas. Testa o ponto da mercearia sem obra.</li>
+<li><b>Mês 4 a 6 (mai–jul):</b> com o ultracongelador comprado e os rótulos prontos, entram os blocos e as marmitas congeladas num freezer expositor, o kit semanal da Aldeia e a loja de congelados no iFood, que vira a primeira marca da dark kitchen.</li>
+<li><b>2º semestre:</b> mercearia completa, kits no iFood e venda para empórios.</li>
+</ol>
+<p><b>Gatilho para começar:</b> marmitas para levar vendendo bem (o que prova a demanda), fichas técnicas prontas e o ultracongelador instalado.</p>
+</section>
+
+<section class="band" id="oportunidades"><hr>
+<h2>Oportunidades, da mais valiosa para a menos</h2>
+<p class="note">Ordem por valor esperado e facilidade, considerando que a Comuna reabre com buffet de segunda a sexta, das 7h às 18h. Valores de faturamento são estimativas para dimensionar, não projeção.</p>
+<ol class="rank">
+<li><div><h3>Almoço da Comuna no iFood (marmita e executivo)</h3><p><span class="pill d">Dia</span> raio de 3 km, com foco em Centro Cívico, Centro, Alto da Glória, Juvevê e Cabral. Mesma produção do buffet, 8 a 12 itens, embalagem caprichada. Com 30 a 60 pedidos por dia, R$ 30 a 60 mil por mês. Investimento baixo: embalagens, tablet, impressora, integração do sistema. É o aprendizado de app que todo o resto precisa. Concorre com Mr. Piggy (2,8 km, mais de 1.200 marmitas por dia) e Dell'Iris (1,8 km), então precisa de preço, foto e operação de app desde o início.</p></div></li>
+<li><div><h3>Coffee break e venda direta para órgãos e empresas do entorno</h3><p><span class="pill d">Dia</span> 0 a 3 km, sem comissão de app. Quase ninguém oferece coffee break no iFood para esse endereço. Marmita por encomenda, convênio e coffee para Palácio Iguaçu, secretarias, TJ, Hospital de Clínicas, escritórios e a própria Aldeia. Usa a confeitaria e o contraturno. A maior margem de todas as opções.</p></div></li>
+<li><div><h3>Marca de congelados em blocos no iFood (dark kitchen)</h3><p><span class="pill d">Dia</span> <span class="pill t">Noite</span> raio de até 7 a 10 km. Uma loja própria no app só de blocos, marmitas congeladas e kits de 10 e 20 blocos. Como é estoque pronto, não depende de cozinha em produção na hora do pedido: a loja pode ficar aberta todos os dias, das 8h às 22h, só com uma pessoa separando e embalando, e o congelado aguenta entrega mais longa. É a primeira marca da dark kitchen, antes de qualquer cozinha à noite.</p></div></li>
+<li><div><h3>Cozinha satélite para marcas de fora do raio</h3><p><span class="pill t">Noite</span> raio de 3 a 5 km. Marcas fortes que não chegam à Aldeia ou chegam com mais de uma hora (Grupo Burguês, Harõ, redes de sushi do Portão e do Ecoville) operam na cozinha da Comuna à noite e no fim de semana, pagando aluguel ou percentual. Receita sem risco de marca e sem montar equipe de noite. O contrato e o alvará já permitem.</p></div></li>
+<li><div><h3>Café da manhã e lanche da tarde por delivery</h3><p><span class="pill d">Dia</span> 0 a 3 km. O período que mais cresce no iFood, usando o café que já abre às 7h. Tíquete baixo; funciona melhor em combos e pedidos de escritório.</p></div></li>
+<li><div><h3>Marca própria de bowls</h3><p><span class="pill d">Dia</span> <span class="pill t">Noite</span> Poke está saturado (mais de 100 lojas para o endereço, uma delas a 290 metros). Só vale com diferencial claro, como bowl de comida brasileira ou de cozinha migrante, ligado à identidade da Comuna.</p></div></li>
+<li><div><h3>Noite própria: pizza ou outra marca virtual</h3><p><span class="pill t">Noite</span> raio de 3 a 5 km, Juvevê, Cabral, Batel, Bigorrilho e Água Verde. É o maior mercado em volume, mas o mais disputado (mais de 100 pizzarias para o endereço) e exige turno, forno, equipe e marca. A Oca tentou vender pizza no salão sem sucesso e não fazia delivery. Só depois de testar a cozinha satélite ou licenciar uma marca pronta.</p></div></li>
+</ol>
+</section>
+
+<section class="band" id="conta"><hr>
+<h2>A conta de um pedido</h2>
+<p>Pedido de R$ 38, Plano Entrega (o iFood entrega). Comissões a confirmar no contrato; embalagem e custo de comida são estimativas.</p>
+<div class="scroll"><table><thead><tr><th>Item</th><th class="n">R$</th><th class="n">% do pedido</th></tr></thead><tbody>
+<tr><td>Preço do pedido</td><td class="n">38,00</td><td class="n">100%</td></tr>
+<tr><td>Comissão iFood (23%)</td><td class="n">−8,74</td><td class="n">23%</td></tr>
+<tr><td>Pagamento online (3,2%)</td><td class="n">−1,22</td><td class="n">3,2%</td></tr>
+<tr><td>Embalagem, talher e sacola (estimativa)</td><td class="n">−2,50</td><td class="n">6,6%</td></tr>
+<tr><td>Comida (32%, estimativa)</td><td class="n">−12,16</td><td class="n">32%</td></tr>
+<tr><td><b>Sobra para pagar equipe, aluguel e lucro</b></td><td class="n"><b>13,38</b></td><td class="n"><b>35%</b></td></tr>
+</tbody></table></div>
+<p>No buffet do salão, depois de comida e maquininha, sobram uns 65%. Por isso o delivery só compensa usando cozinha e equipe que já estão pagas, com preço próprio para o app (10 a 15% acima do balcão) e com venda direta onde der. Como exemplo, 80 pedidos por dia deixariam cerca de R$ 28 mil por mês antes da equipe extra de montagem e despacho.</p>
+</section>
+
+<section class="band" id="plano"><hr>
+<h2>Como implantar sem começar do zero</h2>
+<div class="phases">
+<div class="ph"><h3>Antes de abrir (dez–jan)</h3><ul><li>CNPJ já com a atividade de refeições para consumo domiciliar (validar com o contador)</li><li>Sistema com integração iFood (Saipos, Sischef)</li><li>Registrar a marca Comuna e as marcas virtuais em nome da Aldeia</li><li>Cardápio de coffee break para a Aldeia</li></ul><p class="gate">Gatilho: nada vai ao ar antes do salão estar estável.</p></div>
+<div class="ph"><h3>Mês 2–3 (mar–abr)</h3><ul><li>Loja Comuna no iFood, Plano Entrega, área de 3 a 5 km</li><li>Almoço, 11h às 14h30, 8 a 12 itens</li><li>Geladeira na entrada com marmitas para levar e bebidas</li><li>Coffee break e venda direta: cardápio, lista de órgãos e empresas do entorno</li></ul><p class="gate">Gatilho para seguir: 30 pedidos/dia, nota ≥ 4,7, atraso &lt; 5%.</p></div>
+<div class="ph"><h3>Mês 4–6 (mai–jul)</h3><ul><li>Abordar marcas para a cozinha satélite (Grupo Burguês, Harõ, redes de sushi)</li><li>Combos de café da manhã e tarde</li><li>Ultracongelador e freezer da mercearia: blocos congelados e kit semanal da Aldeia</li><li>Loja de congelados no iFood (primeira marca da dark kitchen), aberta todos os dias</li><li>Abrir área para 5 a 7 km se a nota segurar</li></ul><p class="gate">Gatilho: margem por pedido ≥ 30% e cozinha sem atrasar o buffet.</p></div>
+<div class="ph"><h3>2º semestre</h3><ul><li>Cozinha satélite: primeira marca operando de quinta a domingo à noite</li><li>Com dados de pedidos da noite, decidir se vale uma marca própria</li><li>Mesmo cronograma da locação para eventos</li></ul><p class="gate">Gatilho: turno da noite paga a si mesmo em 8 semanas.</p></div>
+</div>
+</section>
+
+<section class="band" id="renda"><hr>
+<h2>Renda e densidade: 9 dos 10 bairros mais ricos de Curitiba estão a até 4 km da Aldeia</h2>
+<p>Pelo Censo 2022 (renda mediana do responsável pelo domicílio, compilada pelo Plural a partir do IBGE e do IPPUC), o ranking real começa em Batel e Ecoville (R$ 10 mil), seguidos de Jardim Social, Alto da Glória, Ahú, Juvevê, Cabral, Hugo Lange, Bigorrilho e Água Verde. Só o Ecoville, a 6,3 km, fica fora do anel de 5 km. O Boa Vista aparece em 1º na fonte com R$ 40.675, um valor que destoa dos vizinhos e parece erro de digitação; deixei fora do ranking.</p>
+<div class="scroll"><table><thead><tr><th>Anel</th><th class="n">Bairros</th><th class="n">Moradores</th><th class="n">Domicílios</th><th class="n">Domicílios em bairros com renda ≥ R$ 7 mil</th><th class="n">Empresas ativas</th></tr></thead><tbody>
+<tr><td>Até 3 km</td><td class="n">14</td><td class="n">162.863</td><td class="n">79.835</td><td class="n">26.186</td><td class="n">112.147</td></tr>
+<tr><td>3 a 5 km</td><td class="n">16</td><td class="n">234.878</td><td class="n">98.506</td><td class="n">36.473</td><td class="n">77.555</td></tr>
+<tr><td>5 a 7 km</td><td class="n">17</td><td class="n">425.555</td><td class="n">162.057</td><td class="n">4.608</td><td class="n">105.861</td></tr>
+</tbody></table></div>
+<p><b>Como ler:</b> até 5 km estão cerca de 400 mil moradores e 62 mil domicílios em bairros de renda alta, o mercado da noite. De dia, o anel de 3 km tem 112 mil empresas ativas no CNPJ, sem contar os milhares de servidores do Palácio Iguaçu, das secretarias, do TJ, da Assembleia e da Prefeitura, que não aparecem nesse cadastro. Depois de 5 km a população dobra, mas a renda cai muito: é volume de preço baixo, longe e disputado.</p>
+<p><b>Propensão a pedir delivery:</b> não há dado público de pedidos por bairro. Usei três sinais que andam junto com delivery: renda alta, domicílios pequenos (2 pessoas ou menos, típico de solteiros, casais e apartamento) e densidade alta (muitos prédios por quadra, entrega rápida e barata). Os bairros que reúnem os três são Batel, Juvevê, Alto da Glória, Cabral, Bigorrilho e Água Verde. Cristo Rei, Alto da XV, Vila Izabel e Centro Cívico vêm logo atrás. "Noite forte" na tabela marca esses casos.</p>
+<details><summary>Tabela por bairro (até 5 km, mais o Ecoville)</summary>
+<div class="scroll"><table><thead><tr><th>Bairro</th><th class="n">km</th><th>Anel</th><th class="n">Renda mediana</th><th class="n">Domicílios</th><th class="n">Hab/km²</th><th class="n">Pessoas/dom.</th><th class="n">Empresas</th><th>Perfil</th></tr></thead><tbody>
+<tr><td>Centro Cívico</td><td class=n>0,7</td><td>até 3 km</td><td class=n>R$ 6.000</td><td class=n>2.348</td><td class=n>4.708</td><td class=n>1,91</td><td class=n>5.974</td><td>Dia</td></tr>
+<tr><td>Alto da Glória</td><td class=n>0,75</td><td>até 3 km</td><td class=n>R$ 8.000</td><td class=n>3.159</td><td class=n>7.093</td><td class=n>1,98</td><td class=n>2.871</td><td>Noite forte</td></tr>
+<tr><td>São Francisco</td><td class=n>0,84</td><td>até 3 km</td><td class=n>R$ 5.000</td><td class=n>2.394</td><td class=n>3.710</td><td class=n>2,09</td><td class=n>4.307</td><td>Dia</td></tr>
+<tr><td>Centro</td><td class=n>1,19</td><td>até 3 km</td><td class=n>R$ 4.500</td><td class=n>22.215</td><td class=n>11.790</td><td class=n>1,74</td><td class=n>41.841</td><td>Dia</td></tr>
+<tr><td>Bom Retiro</td><td class=n>1,53</td><td>até 3 km</td><td class=n>R$ 5.000</td><td class=n>1.967</td><td class=n>2.632</td><td class=n>2,54</td><td class=n>2.463</td><td>Noite média</td></tr>
+<tr><td>Juvevê</td><td class=n>1,6</td><td>até 3 km</td><td class=n>R$ 8.000</td><td class=n>5.586</td><td class=n>9.757</td><td class=n>2,15</td><td class=n>8.563</td><td>Noite forte</td></tr>
+<tr><td>Alto da XV</td><td class=n>2,02</td><td>até 3 km</td><td class=n>R$ 6.000</td><td class=n>3.858</td><td class=n>5.438</td><td class=n>2,1</td><td class=n>4.342</td><td>Noite média</td></tr>
+<tr><td>Mercês</td><td class=n>2,16</td><td>até 3 km</td><td class=n>R$ 5.200</td><td class=n>5.365</td><td class=n>3.423</td><td class=n>2,29</td><td class=n>5.997</td><td>Noite média</td></tr>
+<tr><td>Cabral</td><td class=n>2,33</td><td>até 3 km</td><td class=n>R$ 8.000</td><td class=n>6.329</td><td class=n>6.760</td><td class=n>2,17</td><td class=n>4.770</td><td>Noite forte</td></tr>
+<tr><td>Hugo Lange</td><td class=n>2,34</td><td>até 3 km</td><td class=n>R$ 8.000</td><td class=n>1.678</td><td class=n>3.540</td><td class=n>2,49</td><td class=n>1.856</td><td>Noite</td></tr>
+<tr><td>Ahú</td><td class=n>2,41</td><td>até 3 km</td><td class=n>R$ 8.000</td><td class=n>4.858</td><td class=n>6.410</td><td class=n>2,44</td><td class=n>4.111</td><td>Noite forte</td></tr>
+<tr><td>Batel</td><td class=n>2,67</td><td>até 3 km</td><td class=n>R$ 10.000</td><td class=n>4.576</td><td class=n>5.697</td><td class=n>2,17</td><td class=n>10.358</td><td>Noite forte</td></tr>
+<tr><td>Rebouças</td><td class=n>2,69</td><td>até 3 km</td><td class=n>R$ 4.500</td><td class=n>6.917</td><td class=n>4.646</td><td class=n>1,99</td><td class=n>9.680</td><td>Dia</td></tr>
+<tr><td>Cristo Rei</td><td class=n>2,89</td><td>até 3 km</td><td class=n>R$ 6.000</td><td class=n>8.585</td><td class=n>12.141</td><td class=n>2,05</td><td class=n>5.014</td><td>Noite média</td></tr>
+<tr><td>Vista Alegre</td><td class=n>3,03</td><td>3 a 5 km</td><td class=n>R$ 5.000</td><td class=n>4.006</td><td class=n>2.916</td><td class=n>2,69</td><td class=n>2.735</td><td>Noite média</td></tr>
+<tr><td>Pilarzinho</td><td class=n>3,23</td><td>3 a 5 km</td><td class=n>R$ 3.000</td><td class=n>10.045</td><td class=n>3.809</td><td class=n>2,69</td><td class=n>5.472</td><td>Baixa</td></tr>
+<tr><td>Jardim Botânico</td><td class=n>3,31</td><td>3 a 5 km</td><td class=n>R$ 4.000</td><td class=n>2.307</td><td class=n>1.972</td><td class=n>2,36</td><td class=n>1.930</td><td>Baixa</td></tr>
+<tr><td>Bigorrilho</td><td class=n>3,34</td><td>3 a 5 km</td><td class=n>R$ 7.950</td><td class=n>12.722</td><td class=n>8.824</td><td class=n>2,01</td><td class=n>10.134</td><td>Noite forte</td></tr>
+<tr><td>Jardim Social</td><td class=n>3,52</td><td>3 a 5 km</td><td class=n>R$ 9.000</td><td class=n>1.780</td><td class=n>2.501</td><td class=n>2,75</td><td class=n>1.692</td><td>Noite</td></tr>
+<tr><td>São Lourenço</td><td class=n>3,54</td><td>3 a 5 km</td><td class=n>R$ 6.000</td><td class=n>2.228</td><td class=n>2.658</td><td class=n>2,71</td><td class=n>1.982</td><td>Noite média</td></tr>
+<tr><td>Prado Velho</td><td class=n>3,93</td><td>3 a 5 km</td><td class=n>R$ 2.000</td><td class=n>2.080</td><td class=n>2.019</td><td class=n>2,36</td><td class=n>2.076</td><td>Dia</td></tr>
+<tr><td>Água Verde</td><td class=n>4,05</td><td>3 a 5 km</td><td class=n>R$ 7.000</td><td class=n>21.971</td><td class=n>10.393</td><td class=n>2,26</td><td class=n>18.579</td><td>Noite forte</td></tr>
+<tr><td>Cascatinha</td><td class=n>4,17</td><td>3 a 5 km</td><td class=n>R$ 4.200</td><td class=n>804</td><td class=n>991</td><td class=n>2,69</td><td class=n>592</td><td>Baixa</td></tr>
+<tr><td>Bacacheri</td><td class=n>4,4</td><td>3 a 5 km</td><td class=n>R$ 5.500</td><td class=n>9.878</td><td class=n>3.403</td><td class=n>2,43</td><td class=n>7.785</td><td>Noite média</td></tr>
+<tr><td>Parolin</td><td class=n>4,4</td><td>3 a 5 km</td><td class=n>R$ 2.400</td><td class=n>3.498</td><td class=n>4.392</td><td class=n>2,84</td><td class=n>2.909</td><td>Baixa</td></tr>
+<tr><td>Campina do Siqueira</td><td class=n>4,42</td><td>3 a 5 km</td><td class=n>R$ 5.000</td><td class=n>2.981</td><td class=n>4.051</td><td class=n>2,31</td><td class=n>2.858</td><td>Noite média</td></tr>
+<tr><td>Boa Vista</td><td class=n>4,58</td><td>3 a 5 km</td><td class=n>erro na fonte</td><td class=n>13.126</td><td class=n>6.127</td><td class=n>2,44</td><td class=n>8.078</td><td>Baixa</td></tr>
+<tr><td>Vila Izabel</td><td class=n>4,65</td><td>3 a 5 km</td><td class=n>R$ 6.000</td><td class=n>6.071</td><td class=n>10.540</td><td class=n>2,12</td><td class=n>5.767</td><td>Noite média</td></tr>
+<tr><td>Seminário</td><td class=n>4,76</td><td>3 a 5 km</td><td class=n>R$ 6.000</td><td class=n>2.369</td><td class=n>2.698</td><td class=n>2,41</td><td class=n>2.650</td><td>Noite média</td></tr>
+<tr><td>Tarumã</td><td class=n>4,79</td><td>3 a 5 km</td><td class=n>R$ 4.800</td><td class=n>2.640</td><td class=n>1.696</td><td class=n>2,68</td><td class=n>2.316</td><td>Baixa</td></tr>
+<tr><td>Mossunguê (Ecoville)</td><td class=n>6,32</td><td>5 a 7 km</td><td class=n>R$ 10.000</td><td class=n>4.608</td><td class=n>3.634</td><td class=n>2,66</td><td class=n>3.923</td><td>Noite</td></tr>
+</tbody></table></div>
+<p class="note">Distância em linha reta até o centro do bairro. Renda e população: Censo 2022 (universo), via perfis de bairro do Plural. Empresas: CNPJs ativos na Receita Federal. O perfil é uma leitura minha a partir desses números.</p>
+</details>
+</section>
+
+<section class="band" id="aldeia-delliris"><hr>
+<h2>Aldeia ou Dell'Iris: qual ponto é melhor para o almoço?</h2>
+<p>Comparei os dois pontos com o mesmo método: o que cada um alcança em linha reta até o centro de cada bairro.</p>
+<div class="scroll"><table><thead><tr><th>Raio</th><th class="n">Empresas: Aldeia</th><th class="n">Empresas: Dell'Iris</th><th class="n">Domicílios renda alta: Aldeia</th><th class="n">Domicílios renda alta: Dell'Iris</th></tr></thead><tbody>
+<tr><td>até 2 km</td><td class="n">66.019</td><td class="n">66.186</td><td class="n">8.745</td><td class="n">4.576</td></tr>
+<tr><td>até 3 km</td><td class="n">112.147</td><td class="n">134.575</td><td class="n">26.186</td><td class="n">48.014</td></tr>
+<tr><td>até 5 km</td><td class="n">189.702</td><td class="n">185.247</td><td class="n">62.659</td><td class="n">62.659</td></tr>
+</tbody></table></div>
+<p><b>Resultado:</b> até 2 km os dois empatam em empresas. No anel de 3 km, a Dell'Iris, perto da Praça Rui Barbosa, pega Batel, Rebouças e Água Verde e fica cerca de 20% à frente em empresas e quase com o dobro de domicílios de renda alta. Até 5 km dá empate. A Aldeia compensa com duas coisas que o CNPJ não mede: está colada no Centro Cívico, com governo, TJ, Assembleia e Hospital de Clínicas a menos de 1 km e milhares de servidores com almoço todo dia; e fica mais perto de Juvevê, Cabral, Ahú e Alto da Glória, o que ajuda à noite.</p>
+<p><b>Para o almoço por delivery,</b> o ponto da Dell'Iris é um pouco melhor no anel de 3 km. Para o almoço no salão e para venda direta a órgãos públicos, a Aldeia é melhor. A estratégia da Comuna deve ser diferente da Dell'Iris: em vez de disputar o Batel, ganhar o Centro Cívico e o eixo Juvevê–Cabral–Ahú, onde a Aldeia chega primeiro.</p>
+<p class="note">A localização da Dell'Iris é aproximada pelo endereço. Centros de bairro são uma aproximação: o Centro é grande e fica a 0,6 km da Dell'Iris e a 1,2 km da Aldeia.</p>
+</section>
+
+<section class="band" id="concorrencia"><hr>
+<h2>A concorrência vista do endereço da Aldeia</h2>
+<p>Busca no iFood com o endereço Av. Cândido de Abreu, 381, feita no domingo, 06/12, de manhã. O app mostra no máximo 100 lojas por busca, então nas três primeiras categorias o total é maior que o contado.</p>
+<div class="scroll"><table><thead><tr><th>Busca</th><th class="n">Lojas listadas</th><th class="n">Até 3 km</th><th class="n">3 a 5 km</th><th class="n">5 a 7 km</th><th class="n">Mais de 7 km</th></tr></thead><tbody>
+<tr><td>Poke</td><td class="n">100+</td><td class="n">38</td><td class="n">30</td><td class="n">14</td><td class="n">18</td></tr>
+<tr><td>Pizza</td><td class="n">100+</td><td class="n">39</td><td class="n">23</td><td class="n">12</td><td class="n">26</td></tr>
+<tr><td>Marmita</td><td class="n">100+</td><td class="n">30</td><td class="n">24</td><td class="n">16</td><td class="n">30</td></tr>
+<tr><td>Coffee break</td><td class="n">3</td><td class="n">1</td><td class="n">1</td><td class="n">0</td><td class="n">1</td></tr>
+</tbody></table></div>
+<ul>
+<li><b>Poke está saturado:</b> mais de 100 lojas, preço de R$ 38 a R$ 66, quase todas com nota 4,7 a 4,9. A Tasty Salad Shop do Centro Cívico, a 290 metros, já faz bowls e poke com nota 4,9. Poke como marca nova só entra com diferencial claro.</li>
+<li><b>Marmita tem líder perto:</b> a Mr. Piggy, loja mais pedida de Curitiba no iFood em 2025 (83 mil pedidos, mais de mil marmitas por dia), entrega na Aldeia a partir do Rebouças, a 2,9 km. A Dell'Iris Centro está a 1,8 km.</li>
+<li><b>Coffee break não existe no iFood:</b> só 3 lojas aparecem. A procura existe, mas é feita por WhatsApp, e-mail e fornecedor fixo. É a maior lacuna da busca.</li>
+<li>O iFood mostra lojas a até 18 km do endereço, com 60 a 85 minutos de entrega. Na prática o app passa do teto de 10 km.</li>
+</ul>
+</section>
+
+<section class="band" id="coffee"><hr>
+<h2>Coffee break: um mercado de dezenas de milhares de reais por mês, a menos de 1 km, quase sem oferta nos aplicativos</h2>
+<p>A Aldeia está cercada de órgãos públicos, hospitais, escritórios de advocacia e salas de reunião. Pela auditoria do Cloudfy, a Oca tinha 75 eventos e coffee breaks cadastrados (R$ 111 mil em preços), cobrados fora do caixa, e a própria Aldeia era cliente recorrente. No iFood, só 3 lojas oferecem coffee break para o endereço.</p>
+
+<h3>Tamanho da oportunidade</h3>
+<p><b>O governo compra muito, e por licitação.</b> A Assembleia Legislativa, a 500 metros, tem um estudo de 2026 para registrar preços de alimentação de eventos por 12 meses: 6.750 pessoas em três níveis de coffee break (R$ 36,50 a R$ 43 por pessoa, cerca de R$ 273 mil), mais coquetel, kits lanche e 1.500 marmitex de R$ 44. O total estimado é de R$ 612 mil por ano, só de um órgão. A Câmara Municipal de Curitiba, a Defensoria Pública e a agência metropolitana (AMEP) também abriram pregões ou dispensas de coffee break em 2025 e 2026. Essas compras exigem montagem, equipe, amostra e documentação, então só entram depois de a Comuna ter CNPJ, histórico e estrutura.</p>
+<p><b>As empresas compram direto.</b> Até 2 km da Aldeia há cerca de 66 mil CNPJs ativos (muitos são MEIs e holdings). Empresa média faz de 4 a 10 eventos por mês; empresa pequena compra de forma pontual, de R$ 500 a R$ 2 mil por evento. A Aldeia também é cliente.</p>
+<div class="scroll"><table><thead><tr><th>Cenário (estimativa)</th><th class="n">Coffees por dia útil</th><th class="n">Pessoas por coffee</th><th class="n">R$ por pessoa</th><th class="n">Receita por mês</th></tr></thead><tbody>
+<tr><td>Conservador: Aldeia e alguns escritórios</td><td class="n">1</td><td class="n">15</td><td class="n">35</td><td class="n">R$ 11,5 mil</td></tr>
+<tr><td>Base: venda direta ativa</td><td class="n">2</td><td class="n">20</td><td class="n">38</td><td class="n">R$ 33 mil</td></tr>
+<tr><td>Com uma ata pública como a da Assembleia</td><td class="n">+</td><td class="n"></td><td class="n"></td><td class="n">+ até R$ 20 a 50 mil, sob demanda</td></tr>
+</tbody></table></div>
+<p class="note">22 dias úteis. Cenários para dimensionar, não projeção. A ata pública não obriga o órgão a comprar tudo.</p>
+<p><b>Margem:</b> coffee usa confeitaria, padaria e salgados, que a cozinha produz no contraturno (bem cedo e no meio da tarde). Sem comissão de aplicativo, com comida em torno de 30 a 35% do preço, sobra bem mais que no delivery do iFood, onde fica cerca de 35% antes da equipe.</p>
+
+<h3>Concorrentes em Curitiba</h3>
+<table class="stack"><thead><tr><th>Concorrente</th><th>Modelo</th><th>Preço e condições</th></tr></thead><tbody>
+<tr><td>Empório Kaminski</td><td>Padaria e empório com encomenda pelo site</td><td>Coffee Sofisticado R$ 47,20 por pessoa (12 itens e suco), mínimo de 10; entrega combinada; montagem por conta do cliente</td></tr>
+<tr><td>Aquarius (padaria)</td><td>Pedido 100% online, calcula a quantidade pelo número de pessoas</td><td>Preço só no sistema de pedido</td></tr>
+<tr><td>Coffee Break Curitiba</td><td>Especialista: só entrega, serviço completo com montagem e welcome coffee</td><td>Orçamento pelo WhatsApp</td></tr>
+<tr><td>Plateau, Mais Sabor, Antepastos 458, Buffet RZ</td><td>Bufês e catering para eventos e empresas</td><td>Orçamento sob consulta; opções sem glúten e sem lactose, equipe de serviço</td></tr>
+<tr><td>Prato Nobre e fornecedores de licitação</td><td>Refeições coletivas que disputam pregões</td><td>Preço de pregão</td></tr>
+<tr><td>Juistreet, Nobel Salgados, Canto Natural</td><td>As únicas 3 com coffee break no iFood para a Aldeia</td><td>Juistreet: R$ 27,90</td></tr>
+</tbody></table>
+<p><b>O que falta no mercado:</b> quase ninguém junta pedido simples (site ou app), preço publicado, entrega no mesmo dia e um fornecedor a uma quadra do Centro Cívico. Os especialistas trabalham por orçamento e os aplicativos quase não têm a categoria.</p>
+
+<h3>Como a Comuna entra</h3>
+<table class="stack"><thead><tr><th>Canal</th><th>Como funciona</th><th>Para quem</th><th>Quando</th></tr></thead><tbody>
+<tr><td>Aldeia e seus membros</td><td>Cardápio fixo para reuniões, eventos e salas, cobrado por pessoa</td><td>Cliente âncora, já existe</td><td>Na abertura</td></tr>
+<tr><td>Venda direta</td><td>Página com três cardápios e preço publicado, pedido por WhatsApp ou formulário, mínimo de 10 pessoas, 24 h de antecedência (mesmo dia para até 15 pessoas), entrega a pé no raio de 1 km</td><td>Secretarias, TJ, MP, hospitais, escritórios do Centro Cívico, Juvevê e Centro</td><td>Mês 2</td></tr>
+<tr><td>iFood e 99Food</td><td>Kits para 5, 10 e 20 pessoas, com pedido agendado. Funciona como vitrine; o cliente recorrente passa para o canal direto</td><td>Pequenas empresas, reuniões de última hora</td><td>Junto com o almoço no app</td></tr>
+<tr><td>Plataformas de pedido online</td><td>Pedido pelo site com cálculo automático de quantidades, como a Aquarius faz</td><td>Assistentes e secretárias que pedem toda semana</td><td>Mês 3 a 4</td></tr>
+<tr><td>Atas e licitações</td><td>Cadastro de fornecedor e disputa de atas de registro de preços</td><td>Assembleia, Câmara, secretarias, autarquias</td><td>Depois de 6 meses de histórico e com documentação em dia</td></tr>
+</tbody></table>
+<h3>Oferta inicial sugerida</h3>
+<div class="scroll"><table><thead><tr><th>Pacote</th><th>O que vai</th><th class="n">Preço sugerido por pessoa</th></tr></thead><tbody>
+<tr><td>Café da manhã de reunião</td><td>Café, leite, suco, pão de queijo, mini sanduíche, bolo, fruta</td><td class="n">R$ 28 a 32</td></tr>
+<tr><td>Coffee completo</td><td>Bebidas, 3 salgados, 2 doces, mini sanduíche, fruta</td><td class="n">R$ 38 a 42</td></tr>
+<tr><td>Coffee Comuna (premium)</td><td>Bebidas, 5 salgados de forno, 3 doces da casa, tábua de frios, opção sem glúten e sem lactose</td><td class="n">R$ 52 a 58</td></tr>
+</tbody></table></div>
+<p class="note">Preços posicionados entre a referência da Assembleia (R$ 36,50 a R$ 43) e o Kaminski (R$ 47,20). Montagem com louça e equipe cobrada à parte. Precisa de ficha técnica e custo antes de publicar.</p>
+<p><b>Próximos passos:</b> fechar o cardápio e o custo com o Ricardinho; montar uma página de pedido; fazer a lista dos 30 primeiros clientes (secretarias, gabinetes, escritórios e a própria Aldeia); e pedir à Aldeia o histórico de coffees que comprava da Oca para servir de base.</p>
+</section>
+
+
+<section class="band" id="marcas"><hr>
+<h2>Marcas de fora do raio que podem querer entrar</h2>
+<p>O raio da Aldeia tem renda alta e muita gente, e várias marcas fortes ou não chegam ou chegam com mais de uma hora de entrega. Para elas, a cozinha da Comuna à noite e no fim de semana pode virar uma cozinha satélite: a marca opera ali e paga aluguel, percentual ou as duas coisas. Interesse não confirmado: é uma lista de alvos para abordar.</p>
+<table class="stack"><thead><tr><th>Marca</th><th>Situação vista da Aldeia</th><th>Por que pode querer</th></tr></thead><tbody>
+<tr><td>Grupo Burguês (Ex-Touro, O Burguês, House Forneria, Crepelocks e outras)</td><td>Não aparece na busca para o endereço</td><td>202 unidades, meta de 252 até dez/2026, 22 contratos novos no Sul, Curitiba entre as praças prioritárias, modelo de até 5 marcas na mesma cozinha</td></tr>
+<tr><td>Harõ Sushi</td><td>Não aparece</td><td>Opera em modelo multimarca e está em expansão</td></tr>
+<tr><td>Sushi Central, Poke &amp; Sushi Central</td><td>6,6 km, 44 a 85 min</td><td>Entregam no raio, mas longe e devagar</td></tr>
+<tr><td>Takumi Sushi (Ecoville, Campo Comprido)</td><td>9 km, 63 a 83 min</td><td>Rede com várias unidades; uma cozinha central cortaria o tempo pela metade</td></tr>
+<tr><td>Sushi Sugoi, Hyozan Batel</td><td>4,7 a 6,6 km, 70 a 80 min</td><td>Mesmo motivo: tempo longo para um público de renda alta</td></tr>
+<tr><td>Dell'Iris e outras marcas licenciadas</td><td>Dell'Iris já a 1,8 km</td><td>Licenciam marca para cozinhas existentes; a Comuna pode licenciar uma marca de noite</td></tr>
+</tbody></table>
+<p>Em Curitiba já existem cozinhas compartilhadas, como a BRCO na Av. Sete de Setembro, no Batel, o que mostra que há marcas pagando por cozinha. A vantagem da Comuna é a cozinha ociosa à noite num raio que essas marcas não alcançam bem.</p>
+</section>
+
+<section class="band" id="relatorios"><hr>
+<h2>Que dados e relatórios do iFood existem</h2>
+<p>O iFood não publica um ranking de marcas por cidade nem um "radar" de tendências. O que existe:</p>
+<table class="stack"><thead><tr><th>Fonte</th><th>O que traz</th><th>Para Curitiba</th></tr></thead><tbody>
+<tr><td>Retrospectiva iFood (anual, via imprensa)</td><td>Categorias, pratos e loja mais pedida por cidade</td><td>2025: lanches 32,6%, pizza 13,5%, marmita 9,6% dos pedidos; prato campeão coxinha com Catupiry; loja mais pedida Mr. Piggy (83 mil pedidos); mais crescimento em tailandesa (+181%), sorvete (+53%) e padaria (+52%); pedidos +14%; Curitiba é a 5ª cidade do app e a 1ª do Sul</td></tr>
+<tr><td>Prêmio iFood Move</td><td>Melhor delivery por região, por número de pedidos e avaliações</td><td>2025: Mr. Piggy, melhor delivery do Sul</td></tr>
+<tr><td>Relatório iFood para Restaurantes (anual, PDF)</td><td>Pedidos por turno, culinárias, dias, promoções, critérios do selo Super</td><td>Nacional</td></tr>
+<tr><td>Portal do Parceiro</td><td>Dados da própria loja: vendas, avaliações, tempos, funil</td><td>Só depois de ter loja. Não mostra concorrentes</td></tr>
+<tr><td>99Food (dados de lançamento)</td><td>Categorias e tempos na cidade</td><td>Nov/25 a abr/26: lanches 45%, pizza 22%, marmita 10%; saudável +1.000%; 29 min de entrega média até 5 km</td></tr>
+<tr><td>Busca no app com o endereço</td><td>Lojas, nota, distância, tempo, taxa e preços</td><td>É o melhor radar disponível. Dá para repetir todo mês e acompanhar a concorrência</td></tr>
+</tbody></table>
+<p><b>Critérios que mais pesam para aparecer:</b> o selo Super (o último dos 5 níveis), que dá filtro, banners e listas promocionais; nota e avaliações; entregar no tempo prometido; pelo menos 10 horas online por semana e 10 itens no cardápio, com boas fotos. Cerca de metade dos pedidos vem de promoção e o Clube iFood responde por metade dos pedidos. Os clientes desistem principalmente por taxa alta (67%) e tempo alto (58%), e consideram rápida uma entrega de 20 a 30 minutos.</p>
+</section>
+
+<section class="band" id="validar"><hr>
+<h2>O que falta validar</h2>
+<ul>
+<li>Se o Turbo já opera em Curitiba e qual área o portal do iFood libera para o endereço da Aldeia.</li>
+<li>Repetir a busca no app em dia útil, no almoço e no jantar (a contagem foi feita num domingo de manhã).</li>
+<li>Faturamento real de uma unidade Dell'Iris e se há exclusividade de território. Conversar com um licenciado.</li>
+<li>Interesse real das marcas listadas em operar na cozinha da Comuna à noite, e em que modelo (aluguel, percentual).</li>
+</ul>
+<details><summary>Fontes</summary><ul class="src">
+<li><a href="https://www.mobiletime.com.br/noticias/06/08/2025/ifood-hits-turbo/">Mobile Time: Turbo iFood, raio de 3 km e 20 minutos</a></li>
+<li><a href="https://olhardigital.com.br/2025/08/06/pro/ifood-anuncia-entregas-rapidas-e-pratos-economicos/">Olhar Digital: Turbo, 2 a 3 km e crédito de R$ 5</a></li>
+<li><a href="https://assets.lms.toolzz.media/70131892/public/material-masterclass-produtos-logisticos-2506pptx-cc7996eb-3b29-4f6d-802d-c88d37f75121.pdf">Material de treinamento do iFood: Plano Entrega até 10 km</a></li>
+<li><a href="https://faq.blackpilado.com.br/2024/07/qual-distancia-maxima-de-entrega-do.html">Guia de terceiros: 7 km e busca de entregador em 5 km</a></li>
+<li><a href="https://saipedido.com.br/taxas-do-ifood">Sai Pedido: taxas do iFood em 2026</a></li>
+<li><a href="https://saipos.com/integracoes/ifood/como-aumentar-area-de-entrega-do-ifood">Saipos: área de entrega no iFood</a></li>
+<li><a href="https://mercadoeconsumo.com.br/27/08/2026/noticias/cafe-da-manha-lidera-crescimento-dos-pedidos-no-ifood-em-2025/">Mercado & Consumo: pedidos por período em 2025</a></li>
+<li><a href="https://centraldovarejo.com.br/habitos-de-consumo-no-delivery-mudam-no-brasil-aponta-ifood/">Central do Varejo: categorias e regiões</a></li>
+<li><a href="https://www.infomoney.com.br/?p=3406170">InfoMoney: pizza no iFood, 1º semestre de 2026</a></li>
+<li><a href="https://revistaempreende.com.br/rede-de-comida-caseira-cresce-com-licenciamento-e-mira-expansao-nacional/">Revista Empreende (patrocinado): licenciamento Dell'Iris</a></li>
+<li><a href="https://www.ifood.com.br/delivery/curitiba-pr/delliris---comida-que-abraca---centro-centro/ad772193-a1fa-4d66-9dd4-803862fd158a">iFood: Dell'Iris Centro</a></li>
+<li>Coordenadas dos bairros: OpenStreetMap (Nominatim).</li>
+</ul></details>
+</section>
+<script>
+{
+const B=[["Centro Cívico", 0.12, 0.69, 0.7, 1, 0], ["Alto da Glória", 0.74, 0.13, 0.75, 1, 1], ["São Francisco", -0.76, -0.35, 0.84, 1, 1], ["Centro", -0.17, -1.18, 1.19, 1, 1], ["Bom Retiro", -0.81, 1.3, 1.53, 1, 1], ["Juvevê", 1.52, 0.51, 1.6, 0, 1], ["Alto da XV", 1.84, -0.83, 2.02, 1, 1], ["Mercês", -2.11, -0.44, 2.16, 0, 1], ["Champagnat", -2.19, -0.24, 2.2, 0, 1], ["Cabral", 1.81, 1.46, 2.33, 0, 1], ["Hugo Lange", 2.34, 0.07, 2.34, 0, 1], ["Ahú", 0.76, 2.29, 2.41, 0, 1], ["Batel", -1.76, -2.01, 2.67, 1, 1], ["Rebouças", 0.49, -2.64, 2.69, 1, 0], ["Cristo Rei", 2.51, -1.44, 2.89, 1, 1], ["Vista Alegre", -2.62, 1.53, 3.03, 0, 1], ["Pilarzinho", -1.81, 2.67, 3.23, 0, 0], ["Jardim Botânico", 2.44, -2.23, 3.31, 0, 1], ["Bigorrilho", -3.0, -1.47, 3.34, 0, 1], ["Jardim Social", 3.52, 0.1, 3.52, 0, 1], ["São Lourenço", 0.33, 3.52, 3.54, 0, 0], ["Prado Velho", 1.52, -3.62, 3.93, 1, 0], ["Água Verde", -1.33, -3.83, 4.05, 0, 1], ["Cascatinha", -4.13, 0.59, 4.17, 0, 0], ["Bacacheri", 3.53, 2.62, 4.4, 0, 1], ["Parolin", 0.58, -4.36, 4.4, 0, 0], ["Campina do Siqueira", -3.94, -2.01, 4.42, 0, 1], ["Boa Vista", 2.36, 3.92, 4.58, 0, 1], ["Vila Izabel", -2.46, -3.95, 4.65, 0, 1], ["Seminário", -3.58, -3.13, 4.76, 0, 1], ["Tarumã", 4.77, -0.42, 4.79, 0, 0], ["Guabirotuba", 2.63, -4.63, 5.32, 0, 0], ["Jardim das Américas", 4.01, -4.13, 5.76, 0, 0], ["Barreirinha", 0.91, 5.75, 5.82, 0, 0], ["Tingui", 4.57, 3.9, 6.01, 0, 0], ["Capão da Imbuia", 5.78, -1.84, 6.07, 0, 0], ["Santa Quitéria", -4.16, -4.65, 6.24, 0, 0], ["Santa Felicidade", -5.94, 1.98, 6.26, 0, 0], ["Mossunguê (Ecoville)", -6.12, -1.56, 6.32, 0, 1], ["Bairro Alto", 6.22, 1.63, 6.43, 0, 0], ["Fanny", 0.34, -6.48, 6.49, 0, 0], ["Lindóia", -0.82, -6.46, 6.51, 0, 0], ["Abranches", -0.25, 6.54, 6.54, 0, 0], ["Hauer", 1.62, -6.42, 6.62, 0, 0], ["Portão", -3.3, -5.87, 6.73, 0, 0], ["Cajuru", 5.68, -3.62, 6.74, 0, 0], ["Santa Cândida", 3.94, 5.64, 6.88, 0, 0], ["Campo Comprido", -5.92, -3.62, 6.94, 0, 0], ["Atuba", 6.33, 3.66, 7.31, 0, 0], ["Novo Mundo", -2.67, -7.34, 7.81, 0, 0], ["São Braz", -8.17, 0.26, 8.17, 0, 0], ["Xaxim", 0.17, -8.88, 8.88, 0, 0], ["Orleans", -8.85, -0.87, 8.89, 0, 0], ["Uberaba", 5.45, -7.11, 8.96, 0, 0], ["Boqueirão", 2.86, -8.86, 9.31, 0, 0]];
+const P=[["Mr. Piggy (aprox.)",0.76,-2.67,2.77],["Shopping Mueller", -0.1, -0.3, 0.32], ["Palácio Iguaçu", 0.14, 0.82, 0.83], ["Hospital de Clínicas", 0.76, -0.4, 0.86], ["Dell'Iris Centro (aprox.)", -0.33, -1.73, 1.76], ["Shopping Curitiba", -0.79, -2.26, 2.39], ["Pátio Batel", -2.1, -2.59, 3.33], ["PUCPR", 1.86, -3.54, 4.0], ["Park Shopping Barigüi", -4.68, -1.57, 4.94], ["Jockey Plaza", 5.44, -0.79, 5.5], ["Palladium", -2.13, -6.41, 6.75]];
+const s=document.getElementById('map');let mode='d';
+const rings=[[2.3,'3 km de rota',1],[3,'3 km',0],[5,'5 km',0],[7,'7 km',0]];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function draw(){
+ const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+ const R=Math.min(W,H)/2-6,cx=W/2,cy=H/2,k=R/7.4,small=W<520;const boxes=[];const fits=(x,y,w)=>{const b=[x,y-11,x+w,y+4];if(b[0]<4||b[2]>W-4||b[1]<4||b[3]>H-4)return false;for(const o of boxes)if(!(b[2]<o[0]||b[0]>o[2]||b[3]<o[1]||b[1]>o[3]))return false;boxes.push(b);return true};
+ const cs=getComputedStyle(document.documentElement);
+ const ink=cs.getPropertyValue('--ink').trim()||'#121212',mut=cs.getPropertyValue('--mut').trim()||'#5b6670',sl=cs.getPropertyValue('--sl').trim()||'#2e6f8e',bg=cs.getPropertyValue('--bg').trim()||'#fff';
+ let h='';
+ const fills=['rgba(227,18,11,.13)','rgba(227,18,11,.07)','rgba(46,111,142,.07)','rgba(46,111,142,.035)'];
+ [7,5,3].forEach((r,i)=>{h+=`<circle cx="${cx}" cy="${cy}" r="${r*k}" fill="${fills[2-i]}" stroke="${mut}" stroke-width="1"/>`});
+ h+=`<circle cx="${cx}" cy="${cy}" r="${2.3*k}" fill="none" stroke="#e3120b" stroke-width="1.5" stroke-dasharray="5 4"/>`;
+ rings.forEach(([r,l,d])=>{if(d||r>7)return;const y=cy-r*k+16;boxes.push([cx-22,y-12,cx+22,y+4]);h+=`<text x="${cx}" y="${y}" text-anchor="middle" font-size="13" font-weight="600" fill="${mut}" paint-order="stroke" stroke="${bg}" stroke-width="3">${l}</text>`});
+ const vis=B.filter(b=>mode==='a'||(mode==='d'?b[4]:b[5]));
+ B.filter(b=>b[3]<7.3).forEach(b=>{const on=mode==='a'||(mode==='d'?b[4]:b[5]);const x=cx+b[1]*k,y=cy-b[2]*k;const c=on?(mode==='t'?sl:(mode==='d'?'#e3120b':ink)):mut;
+  h+=`<circle cx="${x}" cy="${y}" r="${on?5:3}" fill="${c}" opacity="${on?1:.45}"><title>${esc(b[0])}: ${String(b[3]).replace('.',',')} km</title></circle>`;});
+ P.forEach(p=>{if(p[3]>7.3||(small&&p[3]>5))return;const x=cx+p[1]*k,y=cy-p[2]*k;const dl=p[0].startsWith('Dell')||p[0].startsWith('Mr.');
+  h+=`<rect x="${x-4}" y="${y-4}" width="8" height="8" fill="${dl?'#e3120b':bg}" stroke="${ink}" stroke-width="1.5" transform="rotate(45 ${x} ${y})"><title>${esc(p[0])}: ${String(p[3]).replace('.',',')} km</title></rect>`;});
+ boxes.push([cx-70,cy+12,cx+70,cy+32],[cx-12,cy-12,cx+12,cy+12]);
+ vis.filter(b=>b[3]<7.3).sort((a,c)=>a[3]-c[3]).forEach(b=>{if(small&&b[3]>5)return;const x=cx+b[1]*k,y=cy-b[2]*k;const w=esc(b[0]).length*7.2;
+  const opts=b[1]<0?[[x-8-w,y+4,'end',x-8],[x+8,y+4,'start',x+8],[x-w/2,y-9,'middle',x],[x-w/2,y+19,'middle',x]]:[[x+8,y+4,'start',x+8],[x-8-w,y+4,'end',x-8],[x-w/2,y-9,'middle',x],[x-w/2,y+19,'middle',x]];
+  for(const [bx,by,anc,tx] of opts){if(fits(bx,by,w)){h+=`<text x="${tx}" y="${by}" text-anchor="${anc}" font-size="13" fill="${ink}" paint-order="stroke" stroke="${bg}" stroke-width="3">${esc(b[0])}</text>`;break;}}});
+ h+=`<circle cx="${cx}" cy="${cy}" r="9" fill="#e3120b" stroke="${bg}" stroke-width="3"/><text x="${cx}" y="${cy+26}" text-anchor="middle" font-size="14" font-weight="600" fill="${ink}" paint-order="stroke" stroke="${bg}" stroke-width="4">Aldeia / Comuna</text>`;
+ h+=`<text x="${W-12}" y="22" text-anchor="end" font-size="13" fill="${mut}">◆ polos · ◆ vermelho: Dell'Iris e Mr. Piggy</text>`;
+ s.innerHTML=h;
+}
+const ro=new ResizeObserver(draw);ro.observe(s);
+const btn={d:document.getElementById('bD'),t:document.getElementById('bN'),a:document.getElementById('bA')};
+Object.entries(btn).forEach(([m,b])=>b.addEventListener('click',()=>{mode=m;Object.values(btn).forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');draw();}));
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+}
+</script>
+</body></html>
