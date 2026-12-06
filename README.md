@@ -27,3 +27,4 @@ Meta atual: soft opening em 18/01/2027 e inauguração oficial em 01/02/2027 (ve
 - [Sistemas: PDV, autoatendimento, balança e delivery](operacao/sistemas/pdv-e-autoatendimento.md)
 - [Comparativo visual de sistemas de PDV](operacao/sistemas/comparativo-pdv.html)
 - [Manual de marca](identidade/manual-de-marca.md) e [aplicações da abertura](identidade/aplicacoes-lancamento.md)
+- [Time: estrutura da fase 1, perfis de vaga e recrutamento](operacao/time/README.md)
