@@ -51,3 +51,23 @@ Cada relatório gerado fica marcado no Cloudfy como "Emitido por" o usuário do 
 ## O que vale pegar enquanto o acesso existe
 
 Nada essencial ficou pendente. Se quiserem algo além, os candidatos são: o cardápio de eventos com a descrição de cada pacote (sem os clientes), para servir de base à oferta de coffee breaks da Comuna, e a série diária completa desde jun/2024, se o modelo financeiro precisar de sazonalidade por dia.
+
+
+## Atualização de 06/12 — exportação completa autorizada
+
+O Ricardo autorizou exportar também os dados pessoais (card de decisão), e o acesso foi cedido pelo Ricardinho, sócio da Oca. Os dados com pessoas vão para a **pasta de arquivos do projeto, fora do GitHub** (`/oca-sensivel/`), por causa da LGPD.
+
+**Novos arquivos salvos:**
+
+| Arquivo | Onde | Conteúdo |
+|---|---|---|
+| `fornecedores-oca.csv` | repo (`operacao/diagnostico-oca/`) | 47 fornecedores, todos PJ, com CNPJ. Sem dado pessoal. |
+| `clientes.csv` | pasta de arquivos (`oca-sensivel/`) | 42 cadastros. Maioria são contas internas de consumo de funcionários; clientes reais de convênio/corporativo: Alfama, Boticário, Aurora, Instituto de Saúde do Trabalhador, Oddz. |
+| `atendentes-vendedores.csv` | pasta de arquivos (`oca-sensivel/`) | 11 operadores do PDV, incluindo o login genérico "LOGIN OCCA CAFE". |
+
+**O que a técnica permitiu:** cada tela de lista do Cloudfy puxa os dados por uma consulta própria (`QueryApi`), que devolve a tabela inteira de uma vez. Isso foi usado para clientes e fornecedores sem depender de exportação manual.
+
+**O que continua sem exportar em massa, e por quê:**
+
+- **Histórico de alteração de preço** (tela "Consultar alterações de preço"): só consulta por produto ou grupo, uma de cada vez, e exige filtro obrigatório na tela. Não há consulta única. O que importa para re-análise — o preço médio por quilo realizado em cada janela de 120 dias — já está salvo em `auditoria/dados/faturamento_longo.csv` e na curva ABC, e mostra os reajustes (quilo +6% jan/25, +3% mai/25; café +25% jul/26).
+- **Série de vendas dia a dia:** os relatórios de venda saem por data na tela, em janelas de 120 dias, sem consulta única. A série **mensal** desde jun/24 já está salva e cobre a tendência. Se precisarmos do diário para sazonalidade, dá para puxar depois.
