@@ -107,7 +107,7 @@ inp("lugares", "Lugares totais", 220, NUM, "Planta R02: ~220 lugares (152 intern
 
 sec("Fase 1 · Buffet de almoço (por quilo)")
 inp("ref_dia", "Almoços por dia útil na maturidade", 130, NUM, "Oca (Cloudfy): ~93 almoços/dia em jun–nov/26 (81% de ~115 cupons/dia); ~125/dia em 2025. Base = voltar ao nível de 2025.", True)
-inp("preco_kg", "Preço médio do buffet (R$/kg)", 86.48, BRL2, "Oca, média ago–nov/26 (Cloudfy). Buffet livre a R$ 46,90 entra na média via peso equivalente.", False)
+inp("preco_kg", "Preço médio do buffet (R$/kg)", 86.48, BRL2, "Oca, média realizada ago–nov/26 (Cloudfy); preço de tabela R$ 88,90/kg. Buffet livre a R$ 46,90 entra via peso equivalente.", False)
 inp("peso", "Peso médio equivalente por almoço (kg)", 0.40, "0.000", "Calibrado para o tíquete do almoço da Oca (~R$ 38 com bebida). Cloudfy sugere ~330 g por cupom no kg, mais o buffet livre. Confirmar na balança.", True)
 inp("beb_attach", "% de almoços com bebida", 0.40, PCT, "Estimativa. Bebidas frias = 7,5% do faturamento da Oca.")
 inp("beb_preco", "Preço médio da bebida (R$)", 6.50, BRL2, "Oca: lata R$ 6, água R$ 4,50, suco R$ 8.")
@@ -118,6 +118,10 @@ sec("Fase 1 · Café (manhã e tarde)")
 inp("cafe_dia", "Tíquetes de café por dia útil na maturidade", 50, NUM, "Oca hoje: ~20/dia (manhã + tarde, ~R$ 9,7 mil/mês). Meta com o café na praça: 50/dia.", True)
 inp("cafe_ticket", "Tíquete médio do café (R$)", 17.00, BRL2, "Oca: ~R$ 17 de manhã.")
 inp("cmv_cafe", "CMV do café (% da receita)", 0.30, PCT, "Estimativa.")
+
+sec("Fase 1 · Coffee breaks e almoços corporativos (Aldeia e empresas)")
+inp("cb_receita", "Receita mensal de coffee breaks e eventos corporativos", 6000, BRL, "Oca: 75 eventos cadastrados (R$ 111 mil em preços, R$ 200–1.500 cada), cobrados fora do caixa; Aldeia é cliente recorrente. ~R$ 4,6 mil/mês se forem 24 meses. Meta R$ 6 mil com cardápio fechado. Confirmar com o Ricardinho.", True)
+inp("cmv_cb", "CMV de coffee breaks (% da receita)", 0.35, PCT, "Estimativa.")
 
 sec("Fase 3 · Locação para eventos (noite e fim de semana)")
 inp("ev_receita", "Receita mensal de eventos na maturidade", 10000, BRL, "Estimativa (locação + consumo). Hoje a operação não abre à noite nem no fim de semana.")
@@ -416,6 +420,7 @@ sect("Receita bruta")
 row("r_buffet", "Buffet (comida por quilo)", "R$", lambda c, i: f"={ref('refeicoes',c)}*{A['preco_kg']}*{A['peso']}", start_col=1)
 row("r_beb", "Bebidas do almoço", "R$", lambda c, i: f"={ref('refeicoes',c)}*{A['beb_attach']}*{A['beb_preco']}", start_col=1)
 row("r_cafe", "Café", "R$", lambda c, i: f"={A['cafe_dia']}*{ref('fator',c)}*{ref('dias',c)}*{A['cafe_ticket']}", start_col=1)
+row("r_cb", "Coffee breaks e eventos corporativos", "R$", lambda c, i: f"={A['cb_receita']}*{ref('fator',c)}", start_col=1)
 row("r_ev", "Eventos noite e fim de semana (fase 3)", "R$", lambda c, i: f"={A['ev_receita']}*{ref('f_ev',c)}", start_col=1)
 row("r_mar", "Marmitas (fase 2)", "R$", lambda c, i: f"={A['mar_un_dia']}*{A['mar_dias']}*{A['mar_preco']}*{ref('f_mar',c)}", start_col=1)
 row("r_dk", "Dark kitchen (fase 3)", "R$", lambda c, i: f"={A['dk_ped_dia']}*{A['dk_dias']}*{A['dk_ticket']}*{ref('f_dk',c)}", start_col=1)
@@ -431,6 +436,7 @@ sect("Custo da mercadoria vendida (CMV)")
 row("c_buffet", "CMV buffet", "R$", lambda c, i: f"=-{ref('r_buffet',c)}*({A['cmv_buffet']}+{A['CA']})", start_col=1)
 row("c_beb", "CMV bebidas", "R$", lambda c, i: f"=-{ref('r_beb',c)}*({A['cmv_beb']}+{A['CA']})", start_col=1)
 row("c_cafe", "CMV café", "R$", lambda c, i: f"=-{ref('r_cafe',c)}*({A['cmv_cafe']}+{A['CA']})", start_col=1)
+row("c_cb", "CMV coffee breaks", "R$", lambda c, i: f"=-{ref('r_cb',c)}*({A['cmv_cb']}+{A['CA']})", start_col=1)
 row("c_ev", "CMV eventos", "R$", lambda c, i: f"=-{ref('r_ev',c)}*({A['cmv_ev']}+{A['CA']})", start_col=1)
 row("c_mar", "CMV marmitas + embalagens", "R$", lambda c, i: f"=-({ref('r_mar',c)}*({A['cmv_mar']}+{A['CA']})+{ref('r_mar',c)}/{A['mar_preco']}*{A['mar_emb']})", start_col=1)
 row("c_dk", "CMV dark kitchen + embalagens", "R$", lambda c, i: f"=-({ref('r_dk',c)}*({A['cmv_dk']}+{A['CA']})+{ref('r_dk',c)}/{A['dk_ticket']}*{A['dk_emb']})", start_col=1)
@@ -615,14 +621,15 @@ tk = brow("Receita por refeição (comida + bebida)", f"={A['preco_kg']}*{A['pes
 mc_ref = brow("Margem de contribuição por refeição", f"={A['preco_kg']}*{A['peso']}*(1-{ded}-{A['cmv_buffet']})+{A['beb_attach']}*{A['beb_preco']}*(1-{ded}-{A['cmv_beb']})", BRL2, note="Receita menos impostos, taxa de cartão e CMV.")
 mc_ref_pct = brow("Margem de contribuição %", f"={mc_ref}/{tk}", PCT)
 mc_cafe = brow("Contribuição do café por mês (maduro)", f"={A['cafe_dia']}*{dias_med}*{A['cafe_ticket']}*(1-{ded}-{A['cmv_cafe']})")
-mc_ev = brow("Contribuição de eventos (fase futura: fica fora do equilíbrio da fase 1)", "=0")
+mc_cb = brow("Contribuição de coffee breaks por mês (maduro)", f"={A['cb_receita']}*(1-{ded}-{A['cmv_cb']})")
+mc_ev = brow("Contribuição de eventos noite/fds (fase futura: fica fora do equilíbrio da fase 1)", "=0")
 fixos_tot = brow("Custos fixos + folha + pró-labore por mês", f"={A['folha_f1']}+{A['prolabore']}+" + "+".join(A[k] for k, _ in fixed_keys))
 br += 1
-pe_mes = brow("Refeições por mês para empatar", f"=MAX(0,({fixos_tot}-{mc_cafe}-{mc_ev})/{mc_ref})", NUM, True)
+pe_mes = brow("Refeições por mês para empatar", f"=MAX(0,({fixos_tot}-{mc_cafe}-{mc_cb}-{mc_ev})/{mc_ref})", NUM, True)
 pe_dia = brow("Refeições por dia útil para empatar", f"={pe_mes}/{dias_med}", NUM, True)
 A["pe_dia"] = f"Equilibrio!{pe_dia}"
 pe_giro = brow("Giro de lugares necessário no almoço", f"={pe_dia}/{A['lugares']}", "0.00", note="Refeições por dia ÷ lugares.")
-pe_rec = brow("Faturamento mensal de equilíbrio (fase 1)", f"={pe_mes}*{tk}+{A['cafe_dia']}*{dias_med}*{A['cafe_ticket']}", BRL, True)
+pe_rec = brow("Faturamento mensal de equilíbrio (fase 1)", f"={pe_mes}*{tk}+{A['cafe_dia']}*{dias_med}*{A['cafe_ticket']}+{A['cb_receita']}", BRL, True)
 A["pe_rec"] = f"Equilibrio!{pe_rec}"
 marg_seg = brow("Margem de segurança vs. premissa de maturidade", f"=IF({A['ref_dia']}>0,1-{pe_dia}/{A['ref_dia']},0)", PCT, note="Quanto o volume pode cair antes de dar prejuízo.")
 A["marg_seg"] = f"Equilibrio!{marg_seg}"
@@ -642,7 +649,7 @@ for v in vols:
     for j in range(len(prices)):
         pc = f"{L(2+j)}${sens_hdr}"
         f = (f"=$A{br}*{dias_med}*({pc}*{A['peso']}*(1-{ded}-{A['cmv_buffet']})+{A['beb_attach']}*{A['beb_preco']}*(1-{ded}-{A['cmv_beb']}))"
-             f"+{mc_cafe}+{mc_ev}-{fixos_tot}")
+             f"+{mc_cafe}+{mc_cb}+{mc_ev}-{fixos_tot}")
         c = B.cell(br, 2 + j, f); c.number_format = BRL
     if v in vol_lab:
         B.cell(br, 2 + len(prices), vol_lab[v]).font = Font(name=F, size=9, italic=True, color="555555")
@@ -659,7 +666,7 @@ for cv in [10000, 15000, 20000, 24500, 30000]:
     c = B.cell(br, 1, cv); c.font = BLUE; c.number_format = BRL; c.alignment = Alignment(horizontal="right")
     for j in range(len(folhas)):
         fc = f"{L(2+j)}${s2_hdr}"
-        f = (f"=MAX(0,({fixos_tot}-{A['aluguel']}-{A['cond']}-{A['folha_f1']}+$A{br}+{fc}-{mc_cafe}-{mc_ev})/({mc_ref}*{dias_med}))")
+        f = (f"=MAX(0,({fixos_tot}-{A['aluguel']}-{A['cond']}-{A['folha_f1']}+$A{br}+{fc}-{mc_cafe}-{mc_cb}-{mc_ev})/({mc_ref}*{dias_med}))")
         c = B.cell(br, 2 + j, f); c.number_format = NUM
     br += 1
 B.cell(br, 1, "Compare com ~93 almoços/dia da Oca hoje e ~125 em 2025. Cessão atual: R$ 24,5 mil; folha atual do modelo na aba Equipe.").font = Font(name=F, size=9, italic=True)
@@ -703,6 +710,7 @@ srow("dias", "Dias úteis", lambda cl, si, m, d: f"=Equilibrio!{dias_med}", "0")
 g = lambda k, cl: f"{cl}${SR[k]}"
 srow("r_buffet", "Receita buffet + bebidas", lambda cl, si, m, d: f"={A['ref_dia']}*{g('V',cl)}*{g('dias',cl)}*({A['preco_kg']}*{A['peso']}+{A['beb_attach']}*{A['beb_preco']})")
 srow("r_cafe", "Receita café", lambda cl, si, m, d: f"={A['cafe_dia']}*{g('V',cl)}*{g('dias',cl)}*{A['cafe_ticket']}")
+srow("r_cb", "Receita coffee breaks", lambda cl, si, m, d: f"={A['cb_receita']}*{g('V',cl)}")
 srow("r_ev", "Receita eventos", lambda cl, si, m, d: f"={g('d',cl)}*{A['ev_receita']}*{g('V',cl)}")
 srow("r_mar", "Receita marmitas", lambda cl, si, m, d: f"={g('m',cl)}*{A['mar_un_dia']}*{A['mar_dias']}*{A['mar_preco']}*{g('V',cl)}")
 srow("r_dk", "Receita dark kitchen", lambda cl, si, m, d: f"={g('d',cl)}*{A['dk_ped_dia']}*{A['dk_dias']}*{A['dk_ticket']}*{g('V',cl)}")
@@ -712,7 +720,7 @@ srow("ded", "Impostos, cartão e apps", lambda cl, si, m, d:
 cmv_buf_mix = (f"({A['preco_kg']}*{A['peso']}*{A['cmv_buffet']}+{A['beb_attach']}*{A['beb_preco']}*{A['cmv_beb']})"
                f"/({A['preco_kg']}*{A['peso']}+{A['beb_attach']}*{A['beb_preco']})")
 srow("cmv", "CMV + embalagens", lambda cl, si, m, d:
-     f"=-({cl}{SR['r_buffet']}*({cmv_buf_mix}+{g('CA',cl)})+{cl}{SR['r_cafe']}*({A['cmv_cafe']}+{g('CA',cl)})"
+     f"=-({cl}{SR['r_buffet']}*({cmv_buf_mix}+{g('CA',cl)})+{cl}{SR['r_cafe']}*({A['cmv_cafe']}+{g('CA',cl)})+{cl}{SR['r_cb']}*({A['cmv_cb']}+{g('CA',cl)})"
      f"+{cl}{SR['r_ev']}*({A['cmv_ev']}+{g('CA',cl)})+{cl}{SR['r_mar']}*({A['cmv_mar']}+{g('CA',cl)})+{cl}{SR['r_mar']}/{A['mar_preco']}*{A['mar_emb']}"
      f"+{cl}{SR['r_dk']}*({A['cmv_dk']}+{g('CA',cl)})+{cl}{SR['r_dk']}/{A['dk_ticket']}*{A['dk_emb']})")
 srow("pess", "Pessoas (CLT + pró-labore)", lambda cl, si, m, d:

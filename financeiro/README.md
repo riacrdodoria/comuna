@@ -33,7 +33,8 @@ Fonte: [diagnóstico do Cloudfy](../operacao/diagnostico-oca/diagnostico-oca-clo
 |---|---:|---:|
 | Almoços por dia útil na maturidade | 250 | **130** (Oca hoje ~93; 2025 ~125) |
 | Preço do quilo / tíquete do almoço | R$ 89,90 / ~R$ 46 | **R$ 86,48 / ~R$ 37** |
-| Café por dia | 120 tíquetes | **50** (Oca hoje ~20) |
+| Café por dia | 120 tíquetes | **50** (Oca hoje ~20; caiu ~45% em 2026) |
+| Coffee breaks e eventos corporativos | dentro de eventos | **R$ 6 mil/mês desde a abertura** (Oca: 75 eventos fora do caixa, Aldeia cliente recorrente) |
 | Equipe da fase 1 | 18 pessoas, R$ 71,5 mil | **10 pessoas, R$ 39,4 mil** |
 | Custos fixos (com cessão de R$ 24,5 mil) | R$ 56 mil | **R$ 41 mil** |
 | Investimento antes de abrir | R$ 350 mil | **R$ 243 mil** (P0 da frente de compras, café externo na fase 2) |
@@ -44,9 +45,9 @@ Fonte: [diagnóstico do Cloudfy](../operacao/diagnostico-oca/diagnostico-oca-clo
 
 No cenário Base (voltar ao volume de 2025, investidor-anjo, Simples):
 
-- **O almoço precisa de 190 refeições por dia para empatar.** A Oca faz ~93 hoje e fez ~125 em 2025. O pico foi ~200 cupons por dia em março de 2025.
+- **O almoço precisa de 182 refeições por dia para empatar.** A Oca faz ~93 hoje e fez ~125 em 2025. O pico foi ~200 cupons por dia em março de 2025.
 - **Custos fixos de R$ 88 mil por mês** (cessão R$ 24,5 mil + equipe R$ 39 mil + pró-labore R$ 7 mil + contas R$ 17 mil) contra **R$ 20,50 de margem por almoço**.
-- **EBITDA de −R$ 277 mil em 2027 e −R$ 127 mil em 2028.** O aporte da Aldeia passaria de R$ 740 mil sem retorno até 2028.
+- **EBITDA de −R$ 244 mil em 2027 e −R$ 90 mil em 2028.** O aporte da Aldeia passaria de R$ 670 mil sem retorno até 2028.
 - **A cessão de R$ 24,5 mil pesa ~25% do faturamento atual da Oca.** Em restaurante, ocupação costuma ficar em até 10%.
 
 ## O que precisa ser verdade para fechar a conta
@@ -55,12 +56,12 @@ Cada linha soma uma alavanca à anterior (cenário Base, salvo indicação):
 
 | Configuração | Equilíbrio (almoços/dia) | EBITDA 2027 | EBITDA 2028 | Margem 2028 | Aporte da Aldeia |
 |---|---:|---:|---:|---:|---:|
-| 1. Como está | 190 | −R$ 277 mil | −R$ 127 mil | −5,5% | R$ 743 mil |
-| 2. Cessão cai para R$ 10 mil | 154 | −R$ 103 mil | R$ 47 mil | 2,1% | R$ 434 mil |
-| 3. + equipe de 8 (folha ~R$ 32 mil) | 136 | −R$ 11 mil | R$ 140 mil | 6,1% | R$ 364 mil |
-| 4. + quilo a R$ 92 e pró-labore só em 2028 | **128** | R$ 65 mil | R$ 179 mil | 7,5% | R$ 341 mil |
-| 5. Igual a 4, com volume perto do pico | 128 | R$ 298 mil | R$ 483 mil | 16,3% | R$ 304 mil |
-| 6. Igual a 4, com o volume da Oca hoje | 128 | −R$ 196 mil | −R$ 164 mil | −9,6% | R$ 672 mil |
+| 1. Como está | 182 | −R$ 244 mil | −R$ 90 mil | −3,8% | R$ 673 mil |
+| 2. Cessão cai para R$ 10 mil | 147 | −R$ 70 mil | R$ 84 mil | 3,6% | R$ 403 mil |
+| 3. + equipe de 8 (folha ~R$ 32 mil) | 128 | R$ 23 mil | R$ 177 mil | 7,4% | R$ 347 mil |
+| 4. + quilo a R$ 92 e pró-labore só em 2028 | **121** | R$ 99 mil | R$ 216 mil | 8,8% | R$ 326 mil |
+| 5. Igual a 4, com volume perto do pico | 121 | R$ 341 mil | R$ 530 mil | 17,4% | R$ 299 mil |
+| 6. Igual a 4, com o volume da Oca hoje | 121 | −R$ 173 mil | −R$ 138 mil | −7,9% | R$ 624 mil |
 
 Leitura:
 
@@ -74,7 +75,7 @@ A aba **Equilibrio** tem duas tabelas para testar isso: lucro mensal por almoço
 
 ### Comparação das formas de entrada da Aldeia (configuração 4, Base)
 
-No Lucro Presumido (Aldeia ou Ricardo PF como sócios com quotas), a configuração 4 precisa de 145 almoços por dia em vez de 128, tem EBITDA de −R$ 44 mil em 2027 e R$ 56 mil em 2028 (2,4%), e o aporte sobe para R$ 416 mil. O Simples vale cerca de 17 almoços por dia.
+No Lucro Presumido (Aldeia ou Ricardo PF como sócios com quotas), a configuração 4 precisa de 138 almoços por dia em vez de 121, tem EBITDA de −R$ 10 mil em 2027 e R$ 93 mil em 2028 (3,8%), e o aporte sobe para R$ 391 mil. O Simples vale cerca de 17 almoços por dia.
 
 ## Estrutura societária modelada
 
