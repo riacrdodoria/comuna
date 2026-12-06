@@ -71,3 +71,19 @@ O Ricardo autorizou exportar também os dados pessoais (card de decisão), e o a
 
 - **Histórico de alteração de preço** (tela "Consultar alterações de preço"): só consulta por produto ou grupo, uma de cada vez, e exige filtro obrigatório na tela. Não há consulta única. O que importa para re-análise — o preço médio por quilo realizado em cada janela de 120 dias — já está salvo em `auditoria/dados/faturamento_longo.csv` e na curva ABC, e mostra os reajustes (quilo +6% jan/25, +3% mai/25; café +25% jul/26).
 - **Série de vendas dia a dia:** os relatórios de venda saem por data na tela, em janelas de 120 dias, sem consulta única. A série **mensal** desde jun/24 já está salva e cobre a tendência. Se precisarmos do diário para sazonalidade, dá para puxar depois.
+
+
+## Atualização 2 de 06/12 — log de alteração de preço
+
+Puxei o **log completo de alteração de preço** (o que o Ricardo pediu por nome): 234 alterações, de jun/2024 a out/2026, item a item, com valor anterior, valor novo, data/hora e quem alterou.
+
+| Arquivo | Onde | Conteúdo |
+|---|---|---|
+| `alteracoes-preco-oca.csv` | repo (`operacao/diagnostico-oca/`) | 234 alterações, sem a coluna de usuário (nome de funcionário). |
+| `alteracoes-preco-oca.csv` | pasta de arquivos (`oca-sensivel/`) | mesma coisa, com a coluna de quem alterou. |
+
+Confirma os reajustes do almoço: buffet kg R$ 79,90 → 84,90 (06/01/25) → 88,90 (22/04/25); buffet livre R$ 40 → 42,90 (nov/24) → 43,90 → 46,90 (jan/25); marmita R$ 24,90 → 27,90 (jan/25); prato feito baixou para R$ 27,90 (ago/25). O grande reajuste de café/bebidas/bolos foi em 01/07/2026 (quase tudo +25%). Também aparecem correções de digitação (ex.: espresso 200→7; buffet reserva 49,90→402,12) e os preços de eventos/coffee ajustados caso a caso.
+
+**Técnica:** a tela "Consultar alterações de preço" roda o procedimento `PCC0102001_EXEC` via `QueryApi`, com `ENT_IT_TPREL=2` (todas as alterações), `ENT_DT_INI`/`ENT_DT_FIM` (inteiros AAAAMMDD, **limite de 31 dias por consulta**) e `ENT_VC_GPPROD` = um código de grupo por vez. Varri os 22 grupos × 31 janelas mensais. Para trazer o resultado do navegador, despejei o CSV num elemento da página e li com o extrator de texto.
+
+**Vendas dia a dia:** a tela de relatório de vendas não troca de rota pelo menu nesta sessão (fica presa na rota anterior). A série **mensal** desde jun/24 já cobre a tendência; se precisar do diário para sazonalidade, dá para puxar numa próxima passada.
