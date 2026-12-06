@@ -29,6 +29,43 @@ Os outros dois sócios da Oca **ainda não sabem** que o Ricardinho vai assumir 
 
 ---
 
+## O que o sistema da Oca já respondeu
+
+A leitura do Cloudfy (diagnóstico e auditoria no PR #9, em `operacao/diagnostico-oca/`) já responde boa parte do bloco 1. Não precisa perguntar de novo, só confirmar se algo parecer estranho:
+
+- Faturamento médio de **R$ 79 mil por mês** nos últimos 12 meses (R$ 1,31 milhão em 2025). Jan a nov/26 caiu **29%** contra 2025, e a queda é de clientes (de 157 para cerca de 120 cupons por dia útil), não de tíquete (R$ 35,40).
+- Almoço = 88% do faturamento. Buffet a R$ 88,90/kg no cadastro e livre a R$ 46,90. Café da manhã e da tarde somam cerca de 12%.
+- Delivery irrelevante; cerca de 120 marmitas por mês; dois convênios de marmita.
+- 75 eventos e coffee breaks cadastrados (R$ 111 mil), cobrados fora do caixa. A Aldeia é cliente recorrente.
+- Compras lançadas eram 26% do faturamento em 2025, e nada foi lançado depois de abr/26. Custos não estão cadastrados, então não há CMV confiável no sistema.
+
+## Bloco 1A. Pontos que os dados levantaram (prioridade)
+
+Estes são os pontos mais importantes da reunião. **Como abordar:** são perguntas para entender, não acusações. Há explicações inocentes possíveis para quase tudo (comandas de convênio acertadas por fora, testes, erro de balança, falha de integração). O Ricardo informou que todos os funcionários usavam o mesmo login do gerente no sistema, então o nome do usuário nos registros não identifica quem fez cada operação. Ouvir a explicação primeiro e, se for o caso, confirmar depois com extratos.
+
+**Estornos de abril a junho de 2026**
+1. Entre 09/04 e 19/06/2026, cerca de 3 mil itens (por volta de R$ 70 mil) foram estornados nas comandas 1 e 2, quase todos entre 6h e 8h, antes de abrir, em lotes no mesmo minuto, com justificativa "ERR". O que eram as comandas 1 e 2 e o que aconteceu nesse período?
+2. Somando os estornos, a venda de abril e maio fica perto de um mês normal. Esses itens foram consumidos e pagos de outra forma, ou foram lançamentos de teste ou erro?
+3. De onde vieram as duas entradas grandes em dinheiro sem venda no dia: R$ 14,9 mil em 29/04 e R$ 22,2 mil em 11/05?
+4. Por que há dias abertos quase zerados (20/04, 30/04 e 08/05)?
+5. 📎 Se possível, extratos das maquininhas e do banco (incluindo PIX) de março a junho de 2026, para fechar a conta.
+
+**PIX e caixa**
+6. O PIX aparece zerado no sistema o tempo todo. Como o PIX é recebido, em qual conta (CNPJ da Oca, pessoa física, outra empresa) e como era lançado ("Outros", "Cheque" ou fora do sistema)?
+7. Por que o fechamento de caixa não era conferido no sistema (cartões informados como zero e dinheiro informado diferente do calculado)?
+8. Todos usavam um único login. Quantas pessoas operavam o caixa e quem fazia estornos e o fechamento?
+9. Desde quando o certificado digital está vencido? A Oca está emitindo nota fiscal?
+
+**Queda de clientes e do café**
+10. Em out a nov/2025 o restaurante caiu de cerca de 160 para 130 clientes por dia útil, sem mudança de preço. O que mudou: equipe, chef, cardápio, horário, obra no prédio, saída de empresas da Aldeia, concorrente novo?
+11. No mesmo período o café despencou (de cerca de 47 para 27 cafés por dia, e 15 em mai/26), junto com salgados e doces, e a tarde perdeu mais da metade dos clientes. O que aconteceu com o café: barista saiu, máquina quebrou, mudou o fornecedor, mudou o horário?
+12. Por que os sábados pararam em mai/2025? Quanto vendiam?
+13. Em set/2026 houve seis dias muito fracos. Foi o feriado de 7 de setembro e a emenda, ou outra coisa?
+14. Como os eventos eram cobrados (nota avulsa, boleto, transferência) e quanto renderam por mês? Por que não passavam pelo caixa?
+15. Em dez/2025 houve muitos estornos à noite em eventos (chopp). O que aconteceu?
+
+---
+
 ## Bloco 1. Como o negócio funciona hoje (números)
 
 Isso calibra o plano financeiro, hoje montado só com premissas de mercado.
@@ -81,7 +118,7 @@ Isso calibra o plano financeiro, hoje montado só com premissas de mercado.
 
 O Ricardo está aberto a trocar de sistema. Perguntas para decidir:
 
-1. O sistema atual é o Cloudfy (de Curitiba)? Quais módulos usa e quanto paga? Tem fidelidade ou multa?
+1. O sistema é o Cloudfy (confirmado pelos dados). Quanto paga por mês? Tem fidelidade ou multa? Por que só PDV e vendas eram usados, se o contrato tem estoque, compras, eventos e financeiro?
 2. O que funciona bem e o que funciona mal (estabilidade, suporte no horário do almoço, balança, relatórios)?
 3. Balanças e equipamentos do sistema são da Oca, alugados ou do fornecedor?
 4. Os dados (cadastro de produtos, preços, histórico de vendas) podem ser exportados? Só pedir quando a conversa com os sócios da Oca já tiver acontecido.
@@ -143,6 +180,7 @@ Alinhar expectativas antes de levar ao Dr. Alberto:
 - [ ] Data e forma da conversa com os sócios da Oca.
 - [ ] Lista de quem do time fica.
 - [ ] Lista do que sai e do que fica no ponto.
+- [ ] Explicação dos estornos de abr–jun/26 e do PIX, e se ele consegue os extratos do período.
 - [ ] Prazo para ele mandar os números dos blocos 1 e 2.
 - [ ] Concordância dele com o desenho societário, para levar ao Dr. Alberto.
 - [ ] Data da vistoria na entrega do ponto (16 ou 18/12) e quem participa.
@@ -158,3 +196,4 @@ Alinhar expectativas antes de levar ao Dr. Alberto:
 | Licenças | `juridico/licencas-curitiba.md` (PR #6) |
 | Compras e garimpo | `operacao/compras/README.md` (PR #7) |
 | Financeiro | `financeiro/README.md` (PR #8) |
+| Diagnóstico e auditoria da Oca | `operacao/diagnostico-oca/` (PR #9) |
