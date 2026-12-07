@@ -1,6 +1,8 @@
 # Comuna | Resumo para o Dr. Alberto: estrutura societária
 
-05/12/2026. Preparado para a reunião com o jurídico. Detalhamento completo em [estrutura-societaria.md](estrutura-societaria.md).
+05/12/2026. Preparado para a reunião com o jurídico.
+
+> **Versão final para envio (07/12/2026):** documento [Comuna: desenho societário e contratual para o Dr. Alberto](https://claude.ai/artifact/1AMQHMCY8HYtRMXxKX5Hqp), que consolida as decisões do Ricardo (contrato de exploração, mútuo com cláusula de investidor-anjo, BPO a custo, variável só sobre lucro, retomada e troca de operador). Este arquivo fica como histórico. Detalhamento completo em [estrutura-societaria.md](estrutura-societaria.md).
 
 ## Contexto
 
@@ -8,7 +10,7 @@
 - Até agora funcionava ali a **Oca Cozinha** (café + almoço em buffet). Os atuais donos entregam o ponto em 16 ou 18/12/2026. Reabertura em janeiro de 2027 com o nome **Comuna**, inicialmente com a mesma operação, e depois dark kitchen, marmitas e café na área externa.
 - O **Ricardinho**, administrador da Oca, será o operador do novo negócio. Parte dos funcionários da Oca deve continuar. **Os outros dois sócios da Oca ainda não sabem** da transição.
 - A cozinha e o buffet saem com a Oca; a Comuna repõe os equipamentos (compra de usados).
-- **Aldeia:** lucro real, faturamento de cerca de R$ 4,5 milhões por ano. Paga R$ 15 mil de aluguel, cerca de R$ 24 a 25 mil com IPTU e encargos. A cessão à OpCo seria repasse desse custo.
+- **Aldeia:** lucro real, faturamento de cerca de R$ 3,5 milhões (estimativa de 07/12) por ano. Paga R$ 15 mil de aluguel, cerca de R$ 24 a 25 mil com IPTU e encargos. A cessão à OpCo seria repasse desse custo.
 - O CNPJ da OpCo será aberto **depois de 18/12**.
 
 ## Modelo desejado pelos sócios
@@ -30,7 +32,7 @@
 
 ## Pontos em que precisamos da sua opinião
 
-1. **Simples x participação da Aldeia.** Com a Aldeia no lucro real e faturando R$ 4,5 milhões, a participação dela (art. 3º, §4º, I) ou do Ricardo PF (art. 3º, §4º, IV, soma de receitas) tira a OpCo do Simples. Restam: (a) **contrato de investidor-anjo** (LC 123, art. 61-A e seguintes), que admite investidor PJ, mantém o Simples e permite até 50% dos lucros, sem voto ou gerência; ou (b) aceitar o Lucro Presumido e fazer a Aldeia sócia de direito. Qual o senhor recomenda?
+1. **Simples x participação da Aldeia.** Com a Aldeia no lucro real e faturando R$ 3,5 milhões (estimativa de 07/12), a participação dela (art. 3º, §4º, I) ou do Ricardo PF (art. 3º, §4º, IV, soma de receitas) tira a OpCo do Simples. Restam: (a) **contrato de investidor-anjo** (LC 123, art. 61-A e seguintes), que admite investidor PJ, mantém o Simples e permite até 50% dos lucros, sem voto ou gerência; ou (b) aceitar o Lucro Presumido e fazer a Aldeia sócia de direito. Qual o senhor recomenda?
 2. **Grupo econômico (CLT, art. 2º, §§2º e 3º)** entre Aldeia e OpCo, dado o nível de controle pretendido. Até onde podem ir os vetos e a gestão administrativa sem agravar esse risco?
 3. **Interposta pessoa / sócio oculto** (LC 123, art. 29): como garantir que a autonomia e a participação econômica do Ricardinho sejam reais e documentadas.
 4. **Equilíbrio do acordo com o Ricardinho:** preço da opção de compra (*good leaver* x *bad leaver*), período mínimo antes do exercício sem justa causa, gatilho objetivo do pró-labore, não concorrência.
