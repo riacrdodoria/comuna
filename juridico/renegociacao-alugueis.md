@@ -1,6 +1,6 @@
 # Renegociação dos aluguéis: térreo, Aldeia e estacionamento
 
-Versão 0.1, 06/12/2026. Preparado para o Ricardo e o Dr. Alberto. Valores de mercado são preços **pedidos** em anúncios (o fechamento costuma sair abaixo). Onde aparece "a preencher", falta o dado do contrato.
+Versão 0.2, 07/12/2026 (valores reais dos contratos e boletos da Cilar na seção 1). Preparado para o Ricardo e o Dr. Alberto. Valores de mercado são preços **pedidos** em anúncios (o fechamento costuma sair abaixo). Onde aparece "a preencher", falta o dado do contrato.
 
 ## Resumo
 
@@ -12,13 +12,36 @@ Versão 0.1, 06/12/2026. Preparado para o Ricardo e o Dr. Alberto. Valores de me
 
 ## 1. O que sabemos e o que falta
 
-| Contrato | Hoje | Área | Falta |
-|---|---|---|---|
-| Térreo (restaurante) | R$ 15 mil de aluguel; cerca de R$ 24,5 mil com IPTU e encargos | Cerca de 540 m² construídos (54 m × 10 m) mais pátio de cerca de 140 m² (medido na planta R02 em escala 1:100; confirmar no local) | O que compõe os R$ 9,5 mil de encargos (IPTU, condomínio, seguro?); área do contrato; vencimento; índice |
-| Aldeia (dois andares) | a preencher | a preencher | Valor, IPTU, condomínio, vencimento, índice |
-| Estacionamento ao lado | a preencher | a preencher (vagas ou m²) | Valor, uso (só Aldeia ou rotativo pago), vencimento |
+Fonte: contratos assinados em set/2023 e boletos da Cilar no e-mail do Ricardo (lidos em 07/12/2026). Os três contratos têm o **mesmo locador** (Tegape, representada pela Cilar), começaram em **01/10/2023**, duram **48 meses** (terminam em **30/09/2027**) e reajustam todo outubro pelo **IGP-M**. O aluguel do contrato é "cheio": quem paga até o dia 3 ganha um desconto fixo de cerca de 9% a 10% (a "bonificação"), que também é reajustado.
 
-Perguntas para o Ricardo: os três contratos são com o mesmo proprietário e a mesma imobiliária? Quando foi o último reajuste? Há histórico de atraso? Quais benfeitorias a Aldeia e a operação anterior fizeram? A ocupação da Aldeia caiu em 2025 e 2026?
+| Contrato | Locatária | Aluguel cheio hoje (out/26, estimado) | Pago em dia (estimado) | IPTU (parcela de out/25) | Área |
+|---|---|---|---|---|---|
+| Térreo, loja 381 (contrato 01480.035/01) | Movimento Aldeia | R$ 15.883 | R$ 14.439 | R$ 6.469 | ~540 m² construídos + ~140 m² de pátio (medido na planta) |
+| Andares 1 e 2, prédio 381 B (01480.018/04) | Movimento Aldeia | R$ 15.030 | R$ 13.527 | R$ 5.705 | a preencher |
+| Estacionamento 381 A (01480.017/03) | Estaciona Seguro | R$ 14.598 | R$ 13.271 | R$ 9.344 | a preencher |
+| **Total** | | **R$ 45.511** | **R$ 41.237** | **R$ 21.518** | |
+
+"Estimado" porque os boletos de 2026 só abrem por link no sistema novo da Cilar. A conta aplica o IGP-M de 12 meses até setembro de 2026 (3,34%) sobre o valor de outubro de 2025, que está nos boletos. Conferir no boleto de dezembro.
+
+**Histórico de reajustes (valores dos boletos):**
+
+| | Out/23 (início) | Out/24 | Out/25 | Out/26 (estimado) | Acumulado |
+|---|---|---|---|---|---|
+| Índice aplicado (IGP-M 12 meses até setembro) | | +4,53% | +2,82% | +3,34% | **+11,1%** |
+| Térreo, aluguel cheio | R$ 14.300 | R$ 14.948 | R$ 15.369 | R$ 15.883 | |
+| Térreo, pago em dia | R$ 13.000 | R$ 13.589 | R$ 13.972 | R$ 14.439 | |
+| Andares, aluguel cheio | R$ 13.532 | R$ 14.145 | R$ 14.544 | R$ 15.030 | |
+| Estacionamento, aluguel cheio | R$ 13.200 | R$ 13.798 | R$ 14.127 | R$ 14.598 | |
+
+- A Cilar aplicou exatamente o IGP-M todo ano, sem desconto. Nada fora do contrato.
+- **O IPTU subiu muito mais que o aluguel:** +22,9% de 2024 para 2025 nos três imóveis (térreo de R$ 5.265 para R$ 6.469 por parcela). São 10 parcelas por ano: em 2025 o IPTU do térreo foi de cerca de R$ 64,7 mil, e o dos três imóveis, de cerca de R$ 215 mil. O carnê de 2026 não está nos e-mails.
+- **Boleto do térreo em out/25:** R$ 13.972 de aluguel pago em dia + R$ 6.469 de IPTU = **R$ 20.441**. Nos dois meses sem parcela de IPTU, só o aluguel. O número de R$ 24,5 mil usado no relatório deve incluir outras contas (água, luz, seguro, condomínio?). **Confirmar com o Ricardo** antes de o Dr. Alberto assinar.
+
+**Histórico dos andares da Aldeia:** contrato direto com a Cilar desde 01/06/2020, a R$ 11 mil (antes a Aldeia sublocava por R$ 9,5 mil), com carência até dezembro de 2020. Em junho de 2021 o proprietário **abriu mão do reajuste de IGP-M** depois de pedido do Ricardo, com o argumento de que o mercado de escritórios tinha caído. Em 2022 entrou o IGP-M (+10,72%, para R$ 12.179 pago em dia). Esse valor virou a base do contrato de 2023. É um precedente útil: o mesmo proprietário já aceitou ceder quando o argumento foi o mercado.
+
+**Como chegaram aos valores de 2023:** proposta aceita em 02/05/2023 (loja a R$ 13 mil, estacionamento a R$ 12 mil, ambos líquidos). A loja ganhou 6 meses de carência de aluguel para as obras de bombeiros. O estacionamento ganhou 2 meses de carência e R$ 2 mil de desconto por 8 meses, mas a entrega atrasou por causa da troca do telhado.
+
+Perguntas que restam para o Ricardo: o que mais entra nos R$ 24,5 mil? Qual o IPTU de 2026? O proprietário entregou o certificado dos Bombeiros (CLCB)? Há histórico de atraso? Quais benfeitorias a Aldeia e a operação anterior fizeram? A ocupação da Aldeia caiu em 2025 e 2026?
 
 ## 2. Quanto o restaurante consegue pagar
 
@@ -75,7 +98,7 @@ Regra para a proposta: área grande, em andar inteiro, num prédio misto mais an
 
 ## 5. Índice de reajuste
 
-O IGP-M acumulou **6,26%** em 12 meses até novembro de 2026; o IPCA, **4,63%** até outubro ([Atlas Público](https://atlaspublico.com.br/bcb/noticias/igp-m-sobe-1-24pct-em-novembro-e-acumula-6-26pct-em-12-105699)). Se os contratos usam IGP-M, trocar para IPCA nos três é um ganho permanente, e o proprietário costuma aceitar porque o IPCA é menos volátil.
+Os três contratos usam IGP-M. O IGP-M acumulou **6,26%** em 12 meses até novembro de 2026; o IPCA, **4,63%** até outubro ([Atlas Público](https://atlaspublico.com.br/bcb/noticias/igp-m-sobe-1-24pct-em-novembro-e-acumula-6-26pct-em-12-105699)). Mas nos três reajustes já feitos (out/24, out/25, out/26) o IGP-M de setembro ficou **abaixo** do IPCA, então a troca não teria economizado nada até agora. A troca para IPCA vale como proteção contra picos (como os 37% de 2021), e não como argumento de economia. Pedir, mas sem gastar munição nisso.
 
 ## 6. A proposta do pacote
 
@@ -109,9 +132,11 @@ Acima do teto, a Comuna não fecha a conta, e a melhor alternativa é devolver o
 
 - **Art. 18:** as partes podem fixar novo valor e trocar o índice por acordo, num aditivo.
 - **Art. 19 (revisional):** depois de 3 anos do contrato ou do último acordo, qualquer lado pode pedir revisão ao valor de mercado. No térreo o mercado por m² está perto do valor atual, então é uma alavanca fraca. Nos andares, depende do valor pago.
-- **Art. 51 (renovatória):** se algum contrato da Aldeia é escrito, por prazo de 5 anos ou mais, e a atividade é a mesma há 3 anos, a Aldeia tem direito à renovação. O prazo para propor vai de 1 ano até 6 meses antes do fim do contrato. Isso fortalece a posição nos andares.
-- **Art. 4:** devolução antecipada com multa proporcional ao tempo que falta. Saber o valor dessa multa define o custo da alternativa de devolver o térreo.
-- **Art. 13:** a sublocação e a cessão dependem de consentimento escrito do locador. Sem isso, a estrutura da Comuna (Aldeia cede o espaço ao operador) fica exposta.
+- **Art. 51 (renovatória):** os três contratos vencem em 30/09/2027. Nos **andares**, a Aldeia está com contrato escrito direto desde 01/06/2020 (36 meses) e depois 48 meses desde 01/10/2023: soma mais de 5 anos com a mesma atividade. Se a soma valer (houve uns meses de prorrogação entre jun e set/2023; a jurisprudência diverge sobre esse intervalo), a Aldeia tem direito à renovação, e a ação tem de ser proposta **entre 30/09/2026 e 31/03/2027**. A janela já está aberta. No térreo e no estacionamento não há 5 anos.
+- **Art. 4 e cláusula 13.2 do contrato do térreo:** devolução antecipada custa 10% do valor do contrato, proporcional ao tempo que falta. Em dez/2026 faltam 10 dos 48 meses: 10% × 48 × R$ 15.883 × 10/48 ≈ **R$ 15,9 mil, cerca de um aluguel**. Devolver o térreo é barato, e isso é a melhor alternativa da Aldeia na mesa.
+- **Certificado dos Bombeiros:** nos contratos do térreo e dos andares (cláusula 7), **o locador se obrigou a entregar o CLCB em 20 meses** a partir de 01/10/2023, ou seja, até cerca de junho de 2025, com obras feitas por prestador indicado por ele. Em 26/05/2026 a Cilar mandou um "termo de responsabilidade" dizendo que a renovação do alvará do complexo é do proprietário, mas que **as exigências dos Bombeiros ficam com os inquilinos**. Isso contradiz o contrato. Se o CLCB não saiu, é um descumprimento do locador que pesa a favor da Aldeia. O Dr. Alberto deve conferir se o termo foi assinado.
+- **Manutenção pendente:** desde 23/11/2026 a Aldeia cobra conserto da escada de incêndio, que deixa entrar água e causa mofo e ferrugem. A Cilar ainda está pedindo orçamento. Outro ponto de pressão e um item para o aditivo.
+- **Art. 13:** a sublocação e a cessão dependem de consentimento escrito do locador. Hoje o contrato do térreo só autoriza sublocar "sob o modelo de coworking" (cláusula 12, E), e o finalidade é "lanchonete, casa de sucos, chás e similares, restaurante e coworking". Ceder o térreo a um operador de restaurante precisa de autorização expressa no aditivo.
 - **Arts. 35 e 36:** benfeitorias necessárias são indenizáveis; úteis, só se autorizadas. Registrar no aditivo o que a Aldeia e o operador vão instalar.
 - **Art. 27:** preferência na compra, se o proprietário vender.
 
