@@ -153,7 +153,7 @@ Leitura:
 
 Leitura:
 - É cafeteria de pedido individual: **R$25–45 por pessoa** com bebida e salgado.
-- O maior combo é para 3 pessoas (Mais1, R$43 por pessoa). **Não existe café da manhã para reunião ou escritório (8–20 pessoas).**
+- O maior combo é para 3 pessoas (Mais1, R$43 por pessoa), e é combo de presente (Dia dos Pais), não de reunião. **Não existe café da manhã para reunião ou escritório (8–20 pessoas).**
 - Às 7h50 havia só 19 lojas abertas até 3 km. Quem abrir 6h40–7h tem pouca concorrência.
 
 ### Coffee break
@@ -175,6 +175,21 @@ Leitura:
 6. **Abrir às 9h30–10h** para pegar o agendado, e testar sábado (os concorrentes abrem).
 7. **Marca fora do app desde o primeiro dia** (Instagram, Google, mercearia da Aldeia, lista de empresas). É o que nenhum desses concorrentes tem.
 8. **Produtos que ninguém tem no raio:** almoço para equipe, café da manhã para reunião, coffee break e congelados em blocos.
+
+## Prints
+
+Pasta [`prints/`](prints/), tirados em 07/12/2026 entre 12h30 e 13h (horário de Curitiba):
+
+- 01–02: busca "marmita" com Casa Brasis, Cumbuca e Gran Sabor no topo
+- 03–06: Casa Brasis (loja, CNPJ e endereço, preço de/por, cardápio)
+- 07–09: Cumbuca (combos, mesmo CNPJ da Casa Brasis, loja)
+- 10–11: Gran Sabor (cardápio, CNPJ de MEI no mesmo endereço)
+- 12–15: Marmitaria Caseira (3 marcas a 500 m, combos de 3/5/7, CNPJs e endereço igual)
+- 16–19: Eat And Fit x Viva Fit (mesmo prato com preço diferente, mesmo CNPJ)
+- 20: busca "coffee break" sem nenhuma loja perto
+- 21–22: busca "café da manhã" e o maior combo da Mais1
+- 23–24: Liv Up e FAST GOOD (pacotes de congelados)
+- 25–26: Mr. Piggy e Dell'Iris Centro (preços)
 
 ## Fontes
 
