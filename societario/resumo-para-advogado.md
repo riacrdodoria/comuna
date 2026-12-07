@@ -1,6 +1,8 @@
 # Comuna | Resumo para o Dr. Alberto: estrutura societária
 
-05/12/2026. Preparado para a reunião com o jurídico. Detalhamento completo em [estrutura-societaria.md](estrutura-societaria.md).
+05/12/2026. Preparado para a reunião com o jurídico.
+
+> **Versão final para envio (07/12/2026):** documento [Comuna: desenho societário e contratual para o Dr. Alberto](https://claude.ai/artifact/1AMQHMCY8HYtRMXxKX5Hqp), que consolida as decisões do Ricardo (contrato de exploração, mútuo com cláusula de investidor-anjo, BPO a custo, variável só sobre lucro, retomada e troca de operador). Este arquivo fica como histórico. Detalhamento completo em [estrutura-societaria.md](estrutura-societaria.md).
 
 ## Contexto
 
