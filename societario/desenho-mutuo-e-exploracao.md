@@ -55,6 +55,7 @@ Não, desde que fique claro o que é cada coisa:
 7. **Não concorrência** no entorno e **confidencialidade**.
 8. **Seguros e responsabilidades:** operadora responde pela operação, consumidor, trabalhista e fiscal; indeniza a Aldeia.
 9. **Auditoria:** acesso ao sistema, ao caixa e aos livros (já facilitado pelo BPO).
+10. **Acesso às contas e à operação (Ricardo, 07/12):** a operadora dá à Aldeia acesso às contas bancárias, maquininhas, PDV, contador e iFood. Como BPO, acesso de operador (procuração, perfil de operador no banco) para pagar, conciliar, cobrar e rodar a folha, dentro de alçadas escritas. Como mutuante, consulta completa em tempo real e auditoria, irrevogável enquanto houver saldo do mútuo ou participação de anjo. Só contas informadas à Aldeia; conta nova com aviso e mesmo acesso. Revogar ou dificultar o acesso é falta grave (vencimento antecipado e rescisão da exploração). O Ricardinho segue decidindo o dia a dia; a Aldeia executa o orçado ou aprovado, para não virar administradora de fato.
 
 ## 4. Alertas que continuam valendo
 

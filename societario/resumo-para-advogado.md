@@ -25,7 +25,7 @@
 
 - **OpCo:** SLU do Ricardinho no Simples Nacional, com contrato social preparado para um segundo sócio. Alternativa: LTDA desde o início, Ricardinho 50% e Ricardo (pessoa física) 50%.
 - **Ativos-chave com a Aldeia, cedidos por contrato à OpCo:** ponto (sublocação ou cessão de uso), marca Comuna (registro no INPI pela Aldeia e licença), equipamentos e mobiliário (comodato ou locação), fichas técnicas e POPs, perfis digitais e contas em plataformas.
-- **Mútuo conversível:** liberação por parcelas; repagamento por percentual do caixa livre mensal antes de qualquer distribuição; covenants (orçamento aprovado, vetos, informação, acesso a sistemas e contas); vencimento antecipado; penhor das cotas e cessão de recebíveis de cartão.
+- **Mútuo conversível:** liberação por parcelas; repagamento por percentual do caixa livre mensal antes de qualquer distribuição; covenants (orçamento aprovado, vetos, informação, acesso irrevogável da Aldeia às contas bancárias, sistemas e operação, de consulta como mutuante e de operador como BPO, com alçadas); vencimento antecipado; penhor das cotas e cessão de recebíveis de cartão.
 - **"Repaga e depois 50/50":** separar o mútuo (repago) de um direito da Aldeia de subscrever 50% das cotas pelo valor nominal, exercível a qualquer tempo.
 - **Troca de operador pela via das cotas** (opção de compra a favor da Aldeia ou de quem ela indicar), mantendo o CNPJ, as licenças (alvará, sanitária, Bombeiros), o Simples e os contratos de trabalho.
 - **Contrato de serviços administrativos** Aldeia → OpCo, remunerado por participação no resultado (ou, como alternativa, percentual da receita), e **cessão onerosa do espaço** com valor mensal.
