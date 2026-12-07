@@ -1,0 +1,100 @@
+nicho,loja,distancia_km,nota,avaliacoes,tempo_min,taxa_entrega,produto,preco_por,preco_de,obs
+marmita,Casa Brasis (Rua da Paz 665),2.1,4.7,125,52-62,6.99,Monte sua marmita 500 ml,19.90,39.90,mesma cozinha de Cumbuca e Gran Sabor
+marmita,Casa Brasis (Rua da Paz 665),2.1,4.7,125,52-62,6.99,Peito de frango grelhado + 4 acompanhamentos,19.90,24.90,
+marmita,Casa Brasis (Rua da Paz 665),2.1,4.7,125,52-62,6.99,Strogonoff de frango,21.90,29.90,"""o mais pedido dos escritórios"""
+marmita,Casa Brasis (Rua da Paz 665),2.1,4.7,125,52-62,6.99,Bife acebolado com fritas,29.90,37.90,
+marmita,Casa Brasis (Rua da Paz 665),2.1,4.7,125,52-62,6.99,Parmegiana de frango,31.90,52.90,
+marmita,Casa Brasis (Rua da Paz 665),2.1,4.7,125,52-62,6.99,Parmegiana de carne,49.90,59.90,
+marmita,Casa Brasis (Rua da Paz 665),2.1,4.7,125,52-62,6.99,Marmita fit (salada + proteína),29.90,39.90,
+marmita,Casa Brasis (Rua da Paz 665),2.1,4.7,125,52-62,6.99,Combo marmita + Coca 350 ml,28.90,36.90,
+marmita,Casa Brasis (Rua da Paz 665),2.1,4.7,125,52-62,6.99,Combo 2 marmitas + Coca 600 ml,49.90,59.90,
+marmita,Casa Brasis (Rua da Paz 665),2.1,4.7,125,52-62,6.99,Combo casal 2 marmitas + 2 sobremesas/bebidas,79.90,84.90,
+marmita,Marmitas Cumbuca (Rua da Paz 665),2.1,4.8,1240,52-62,6.99,Monte sua marmita,19.90,39.90,marca principal da cozinha
+marmita,Marmitas Cumbuca (Rua da Paz 665),2.1,4.8,1240,52-62,6.99,Peito de frango grelhado + 4 acompanhamentos,29.90,40.00,
+marmita,Marmitas Cumbuca (Rua da Paz 665),2.1,4.8,1240,52-62,6.99,Parmegiana de frango,26.90,34.90,
+marmita,Marmitas Cumbuca (Rua da Paz 665),2.1,4.8,1240,52-62,6.99,Strogonoff de frango,29.90,,
+marmita,Marmitas Cumbuca (Rua da Paz 665),2.1,4.8,1240,52-62,6.99,Bife acebolado com fritas,28.90,36.90,
+marmita,Marmitas Cumbuca (Rua da Paz 665),2.1,4.8,1240,52-62,6.99,Parmegiana de carne,36.90,49.90,
+marmita,Marmitas Cumbuca (Rua da Paz 665),2.1,4.8,1240,52-62,6.99,Strogonoff p/ 2 pessoas,79.90,85.36,
+marmita,Marmitas Cumbuca (Rua da Paz 665),2.1,4.8,1240,52-62,6.99,2 strogonoffs (Barato do Dia),49.90,70.47,
+marmita,Gran Sabor (Rua da Paz 665),2.1,4.7,357,52-62,6.99,Monte sua marmita,19.89,,
+marmita,Gran Sabor (Rua da Paz 665),2.1,4.7,357,52-62,6.99,Strogonoff de frango,21.99,,
+marmita,Gran Sabor (Rua da Paz 665),2.1,4.7,357,52-62,6.99,Bife acebolado com fritas,28.99,,
+marmita,Gran Sabor (Rua da Paz 665),2.1,4.7,357,52-62,6.99,Super parmegiana de frango,39.90,,
+marmita,Gran Sabor (Rua da Paz 665),2.1,4.7,357,52-62,6.99,Combo leve 3 pague menos,79.99,,
+marmita,Marmitaria Caseira Marmitex (R. Sen. Xavier da Silva 20),0.5,4.8,,50-60,6.99,Marmita frango à parmegiana & purê,19.90,,mesma cozinha de O Pinhão e da Mari
+marmita,Marmitaria Caseira Marmitex (R. Sen. Xavier da Silva 20),0.5,4.8,,50-60,6.99,Marmita frango grelhado & purê,24.90,,
+marmita,Marmitaria Caseira Marmitex (R. Sen. Xavier da Silva 20),0.5,4.8,,50-60,6.99,Marmita bife de alcatra grelhado,29.90,,
+marmita,Marmitaria Caseira Marmitex (R. Sen. Xavier da Silva 20),0.5,4.8,,50-60,6.99,Marmita bife de alcatra à cavalo,39.90,,
+marmita,Marmitaria Caseira Marmitex (R. Sen. Xavier da Silva 20),0.5,4.8,,50-60,6.99,Combo 3 marmitex 500 g,67.70,,R$22.57 cada
+marmita,Marmitaria Caseira Marmitex (R. Sen. Xavier da Silva 20),0.5,4.8,,50-60,6.99,Combo 5 marmitex 500 g,109.50,,R$21.90 cada
+marmita,Marmitaria Caseira Marmitex (R. Sen. Xavier da Silva 20),0.5,4.8,,50-60,6.99,Combo 7 marmitex 500 g,151.30,,R$21.61 cada
+marmita,Marmitaria Caseira O Pinhão,0.5,4.8,,40-50,6.99,Strogonoff de frango clássico,19.90,,
+marmita,Marmitaria Caseira O Pinhão,0.5,4.8,,40-50,6.99,Marmita P bife clássico,21.90,,tamanho P novo
+marmita,Marmitaria Caseira O Pinhão,0.5,4.8,,40-50,6.99,Bife de alcatra premium + fritas,26.90,,
+marmita,Marmitaria Caseira da Mari,0.5,4.7,,50-60,6.99,Strogonoff caseiro da Mari,24.90,,
+marmita,Marmitaria Caseira da Mari,0.5,4.7,,50-60,6.99,2 marmitas à escolha (desconto),34.90,,
+marmita,Marmitaria Caseira da Mari,0.5,4.7,,50-60,6.99,3 marmitas à escolha (desconto),67.50,,
+marmita,Mr. Piggy Marmitaria,2.9,4.9,4595,36-51,7.99,Carne moída com batata,24.90,,referência da cidade
+marmita,Mr. Piggy Marmitaria,2.9,4.9,4595,36-51,7.99,Filé de frango grelhado,24.90,,
+marmita,Mr. Piggy Marmitaria,2.9,4.9,4595,36-51,7.99,Bife acebolado,27.90,,
+marmita,Mr. Piggy Marmitaria,2.9,4.9,4595,36-51,7.99,Parmegiana de filé de frango,27.90,,
+marmita,Mr. Piggy Marmitaria,2.9,4.9,4595,36-51,7.99,Combo marmitex pequena 450 g,29.90,,
+marmita,Mr. Piggy Marmitaria,2.9,4.9,4595,36-51,7.99,Combo marmitex média 750 g,32.90,,
+marmita,Mr. Piggy Marmitaria,2.9,4.9,4595,36-51,7.99,Combo duplo 2 marmitex,55.90,,
+marmita,Mr. Piggy Marmitaria,2.9,4.9,4595,36-51,7.99,Salada mix,27.90,,
+marmita,Dell'Iris Centro,1.3,4.9,,23-38,1.99 (promo),Frango grelhado,24.99,,licenciada
+marmita,Dell'Iris Centro,1.3,4.9,,23-38,1.99 (promo),Strogonoff de frango,24.99,,
+marmita,Dell'Iris Centro,1.3,4.9,,23-38,1.99 (promo),Frango grelhado com salada,33.99,,
+marmita,Dell'Iris Centro,1.3,4.9,,23-38,1.99 (promo),Faláfel vegetariano com salada,33.99,,
+marmita,Dell'Iris Centro,1.3,4.9,,23-38,1.99 (promo),Parmegiana de frango,41.99,,
+marmita,Dell'Iris Centro,1.3,4.9,,23-38,1.99 (promo),Combo 2 refeições,64.78,,
+marmita,Dell'Iris Centro,1.3,4.9,,23-38,1.99 (promo),Kit garfo e faca,1.49,,cobra talher
+marmita,Executivo Express (Alto da Glória),1.1,4.6,,19-29,,Executivo bife na chapa,26.90,,aberto 10h45-23h todo dia
+marmita,Executivo Express (Alto da Glória),1.1,4.6,,19-29,,Executivo frango na chapa,29.90,,
+marmita,Executivo Express (Alto da Glória),1.1,4.6,,19-29,,Executivo parmegiana de frango,31.90,,
+marmita,Executivo Express (Alto da Glória),1.1,4.6,,19-29,,Executivo parmegiana de bife,42.90,,
+fit/congelados,Liv Up (Rebouças),3.1,5.0,,25-40,,Estrogonofe de frango arroz,21.99,,porção individual
+fit/congelados,Liv Up (Rebouças),3.1,5.0,,25-40,,Almôndega com fusilli,23.99,,
+fit/congelados,Liv Up (Rebouças),3.1,5.0,,25-40,,Frango mostarda e mel,31.99,,
+fit/congelados,Liv Up (Rebouças),3.1,5.0,,25-40,,Yakisoba de frango,35.99,,
+fit/congelados,Liv Up (Rebouças),3.1,5.0,,25-40,,Combo 10 marmitas dia a dia,169.99,,R$17.00 cada
+fit/congelados,Liv Up (Rebouças),3.1,5.0,,25-40,,Combo 20 marmitas dia a dia,319.99,,R$16.00 cada
+fit/congelados,Liv Up (Rebouças),3.1,5.0,,25-40,,Combo 8 performance,199.99,,R$25.00 cada
+fit/congelados,Liv Up (Rebouças),3.1,5.0,,25-40,,Combo 6 gourmet,149.99,,R$25.00 cada
+fit/congelados,FAST GOOD (São Lourenço),2.4,5.0,,59-69,grátis,Combo 10 refeições congeladas,379.90,,R$37.99 cada; pedido mínimo R$174.90
+fit/congelados,FAST GOOD (São Lourenço),2.4,5.0,,59-69,grátis,Pacote mensal 30 refeições,959.90,,R$32.00 cada
+fit/congelados,FAST GOOD (São Lourenço),2.4,5.0,,59-69,grátis,Combo 10 vegetarianas,299.00,,R$29.90 cada
+fit/congelados,Semana Light CWB (Centro),1.4,novo,,,,Combo 5 massas prontas,69.90,,R$13.98 cada
+fit/congelados,Semana Light CWB (Centro),1.4,novo,,,,Combo 7 massas + sobremesa,97.86,,
+fit/congelados,Eat And Fit (Juvevê),1.7,4.8,,60-70,6.99,PF fit,19.90,,mesma cozinha e CNPJ da Viva Fit
+fit/congelados,Eat And Fit (Juvevê),1.7,4.8,,60-70,6.99,Patinho com batata-doce e legumes,31.90,,
+fit/congelados,Eat And Fit (Juvevê),1.7,4.8,,60-70,6.99,Executivo fit + bebida,28.90,,
+fit/congelados,Eat And Fit (Juvevê),1.7,4.8,,60-70,6.99,E&F Box 15 pratos congelados,299.00,,R$19.93 cada
+fit/congelados,Viva Fit (Juvevê),1.7,4.7,,55-65,6.99,Patinho com batata-doce e legumes,33.90,,mesmo prato mais caro que na Eat And Fit
+fit/congelados,Viva Fit (Juvevê),1.7,4.7,,55-65,6.99,Executivo fit + bebida,30.80,,
+fit/congelados,Viva Fit (Juvevê),1.7,4.7,,55-65,6.99,Viva Pack 5 congelados,119.00,,R$23.80 cada
+fit/congelados,Viva Fit (Juvevê),1.7,4.7,,55-65,6.99,Viva Pack 10 congelados,209.00,,R$20.90 cada
+fit/congelados,Viva Fit (Juvevê),1.7,4.7,,55-65,6.99,Viva Pack 15 congelados,299.00,,R$19.93 cada
+fit/congelados,Colorida Salad (Ahú),1.9,4.8,,30-40,6.99,Caesar de frango,36.90,,aberta 10h30-22h todo dia
+fit/congelados,Colorida Salad (Ahú),1.9,4.8,,30-40,6.99,Monte o seu prato fit,44.90,,
+fit/congelados,Colorida Salad (Ahú),1.9,4.8,,30-40,6.99,Tilápia grelhada,47.90,,
+fit/congelados,Colorida Salad (Ahú),1.9,4.8,,30-40,6.99,Parmegiana de frango zero lactose,65.90,,
+cafe da manha,Starbucks Mueller,0.3,4.9,,21-36,,Pão de queijo tradicional,10.99,,7h-21h45 todo dia
+cafe da manha,Starbucks Mueller,0.3,4.9,,21-36,,Croissant roll ovos e bacon,26.99,,
+cafe da manha,Starbucks Mueller,0.3,4.9,,21-36,,Combo bebida clássica + salgado,24.90,,
+cafe da manha,Starbucks Mueller,0.3,4.9,,21-36,,Combo clássicos para compartilhar,69.98,,
+cafe da manha,Starbucks Mueller,0.3,4.9,,21-36,,Combo menu completo para compartilhar,97.18,,
+cafe da manha,Mais1 Café (Centro),0.4,4.9,,17-32,,Cappuccino brasileiro,19.90,,abre 6h40
+cafe da manha,Mais1 Café (Centro),0.4,4.9,,17-32,,Pão de queijo,14.00,,
+cafe da manha,Mais1 Café (Centro),0.4,4.9,,17-32,,Cappuccino italiano + pão de queijo,29.70,,
+cafe da manha,Mais1 Café (Centro),0.4,4.9,,17-32,,Bebida + croissant,46.40,,
+cafe da manha,Mais1 Café (Centro),0.4,4.9,,17-32,,Combo 2 pessoas,104.90,,
+cafe da manha,Mais1 Café (Centro),0.4,4.9,,17-32,,Combo 3 pessoas,129.90,,R$43.30 por pessoa
+cafe da manha,The Coffee Reitoria,0.9,4.7,,10-25,1.99 (promo),Iced latte + pão de queijo,33.40,,
+cafe da manha,The Coffee Reitoria,0.9,4.7,,10-25,1.99 (promo),True White + misto quente,42.80,,
+cafe da manha,The Coffee Reitoria,0.9,4.7,,10-25,1.99 (promo),Croissant,17.90,,
+cafe da manha,The Coffee Reitoria,0.9,4.7,,10-25,1.99 (promo),Bolo do dia,26.90,,
+coffee break,Juistreet São Lourenço,3.6,4.7,,22-37,,"""Coffee Break"" (smoothie de café)",27.90,,não é coffee corporativo
+coffee break,Kaminski (fora do iFood),,,,,,Coffee break por pessoa,47.20,,do estudo anterior
+coffee break,ALEP licitação (referência),,,,,,Coffee break por pessoa,36.50,43.00,do estudo anterior
