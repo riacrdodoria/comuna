@@ -142,6 +142,8 @@ Leitura:
 - **Ninguém vende componentes em blocos** (proteína, arroz, legumes separados para montar). Todos vendem prato pronto. É a lacuna da nossa linha de blocos.
 - Liv Up é a régua de qualidade e tempo (5,0, 25–40 min a 3 km).
 
+Análise completa de congelados (formatos, porções, preço por refeição, horários): [`congelados-ifood-2026-12-07.md`](congelados-ifood-2026-12-07.md).
+
 ### Café da manhã
 
 | Loja | Dist. | Nota | Tempo | Itens de referência | Horário |
