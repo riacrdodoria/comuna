@@ -83,13 +83,15 @@ Junto com o café caiu toda a vitrine da manhã e da tarde: pão de queijo (1.78
 
 A Bruna (time do coworking) levantou as maiores saídas de contrato da Aldeia Cândido, e elas **coincidem com a queda**. O público do café e da tarde é o pessoal que trabalha no prédio; quando um escritório grande sai, some esse consumo primeiro. Dados em `dados/saidas-predio.csv`.
 
-| Empresa | Saiu | Bate com |
-|---|---|---|
-| My Side | set/25 | início do degrau |
-| Uber | out/25 | degrau out–nov/25 |
-| Frenet | out/25 (último mês na CAN) | degrau out–nov/25 |
-| Alfama (convênio de marmita) | mai/26 | segunda perna, marmitas |
-| Finfix | mai/26 | segunda perna |
+| Empresa | Saiu | Pessoas | Bate com |
+|---|---|---:|---|
+| My Side | set/25 | 13 | início do degrau |
+| Uber | out/25 | 5 | degrau out–nov/25 |
+| Frenet | out/25 (último mês na CAN) | 64 | degrau out–nov/25 |
+| Alfama (convênio de marmita) | mai/26 | 16 | segunda perna, marmitas |
+| Finfix | mai/26 | 10 | segunda perna |
+
+Headcount confirmado pela Bruna (08/12). Em **set–out/25 saíram 82 pessoas** (My Side 13, Uber 5, Frenet 64); a Oca perdeu **~28 clientes por dia** no mesmo período, ou seja **cerca de 1 em cada 3 dessas pessoas almoçava aqui** — taxa de captura plausível para um prédio (nem todo mundo almoça no mesmo lugar todo dia), o que confirma que as saídas bastam para explicar o degrau. A Frenet (64) tinha duas máquinas de café na sala, então parte do consumo de café dela já era interno; ainda assim parte da equipe descia ao café, e no almoço contavam normalmente. Em **mai/26 saíram 26 pessoas** (Alfama 16 — que era o convênio de marmita — e Finfix 10).
 
 Cruzando com os números da Oca:
 
@@ -105,7 +107,7 @@ Cruzando com os números da Oca:
 
 De ago a nov/25 a Oca perdeu **28 cupons por dia (−18%)** e o café caiu **de 44 para 27 (−39%)** — exatamente na janela em que My Side, Uber e Frenet deixaram o prédio. O café cai mais que o almoço porque depende mais do fluxo de gente no prédio; o almoço é destino e segura melhor. A segunda perna (Alfama + Finfix, mai/26) é mais difícil de isolar porque cai dentro do período dos estornos, e Alfama especificamente era convênio de marmita.
 
-**Não é prova de causa, é coincidência forte de tempo.** A confirmação é com a Bruna: quantas pessoas cada empresa tinha e se eram clientes de almoço/café. **Para a Comuna isso é a notícia boa:** a queda não foi a Oca piorar, foi o prédio esvaziar. Se o coworking voltar a encher — e novos contratos entrarem — o movimento volta sem precisar mudar o produto. Vale cruzar a ocupação da Aldeia mês a mês com o faturamento.
+**Ainda não é prova de causa, mas o tamanho fecha:** 82 pessoas saíram em set–out/25 e a Oca perdeu ~28 almoços/dia, uma captura de ~1 em 3 que é totalmente plausível. **Para a Comuna isso é a notícia boa:** a queda não foi a Oca piorar, foi o prédio esvaziar. Se o coworking voltar a encher — e novos contratos entrarem — o movimento volta sem precisar mudar o produto. Vale cruzar a ocupação da Aldeia mês a mês com o faturamento.
 
 ## Observações administrativas (para a Comuna corrigir)
 

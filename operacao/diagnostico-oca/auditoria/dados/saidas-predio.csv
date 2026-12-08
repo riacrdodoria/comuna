@@ -1,6 +1,6 @@
-empresa;mes_saida;tipo;observacao
-My Side;2025-09;office grande;uma das maiores saidas pelo tamanho do office
-Uber;2025-10;office grande;uma das maiores saidas pelo tamanho do office
-Frenet;2025-10;office;ultimo mes na CAN (Candido de Abreu); teria mudado de espaco em nov/25 (mensagem truncada)
-Alfama;2026-05;office grande + convenio marmita;era convenio de marmita da Oca
-Finfix;2026-05;office grande;uma das maiores saidas pelo tamanho do office
+empresa;mes_saida;pessoas;tipo;observacao
+My Side;2025-09;13;office;
+Uber;2025-10;5;office;
+Frenet;2025-10;64;office grande;tinha 2 maquinas de cafe na sala, mas parte da galera descia no cafe
+Alfama;2026-05;16;office + convenio marmita;era convenio de marmita da Oca
+Finfix;2026-05;10;office;
