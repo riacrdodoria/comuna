@@ -2,7 +2,7 @@
 
 Leitura do Cloudfy em 05–06/12/2026. Só números agregados; nenhum nome de cliente ou funcionário foi registrado. Painel com os gráficos: https://claude.ai/artifact/WnarmAFTkKGbJHPkPDYnhM (privado). Dados em `dados/`.
 
-> **Premissa desta versão.** Os estornos em lote de abr–mai/26 foram tratados como **venda real** (o dinheiro entrou, a comanda é que não foi fechada e foi estornada na manhã seguinte). Com isso, abril e maio deixam de ser meses de crise e voltam ao normal, e a queda do ano fica em **~23,5%** (e não 29%). Essa premissa ainda **precisa ser confirmada com o Ricardinho** — ver o registro em aberto abaixo. A conta pelo número registrado no sistema (queda de 29%) está no anexo, para comparação.
+> **Premissa confirmada pelo Ricardinho (08/12/2026).** Os estornos em lote de abr–mai/26 foram tratados como **venda real** (o dinheiro entrou, a comanda é que não foi fechada e foi estornada na manhã seguinte). O Ricardinho confirmou que esses lotes não eram estorno de verdade: o que foi excluído pode ser contado como venda naqueles meses. Para não exagerar, descontamos a **taxa normal de estorno** dos outros meses (~3,3% do bruto) e só o excesso entra como venda real. Com isso, abril e maio voltam ao normal (R$ 93,5 mil e R$ 87,5 mil) e a queda do ano fica em **~23,5%** (e não 29%). A conta pelo número registrado no sistema (queda de 29%) está no anexo, para comparação.
 
 ## Resumo
 
@@ -12,13 +12,13 @@ Leitura do Cloudfy em 05–06/12/2026. Só números agregados; nenhum nome de cl
 - **O que desabou foi o café e a tarde.** O café por dia caiu de ~45 para ~27 em nov/25 e nunca voltou; a tarde (15h–17h) perdeu mais de metade dos cupons. O almoço (11h–14h) segurou melhor e hoje é 90% do faturamento.
 - **Nenhum produto de café saiu do cardápio** (ver seção do café): todos os cafés continuam sendo vendidos, cada um em cerca de metade do volume. Foi o público da manhã e da tarde que encolheu, não a oferta.
 
-## Registro em aberto (precisa confirmar com o Ricardinho)
+## Confirmado pelo Ricardinho (08/12/2026)
 
 **Parte do faturamento de abr–mai/26 foi lançada e depois estornada em lote.** De 09/04 a 19/06/2026, R$ 70 mil em itens foram estornados: quase tudo pela manhã (6h–8h), nas comandas 1 e 2, pelo mesmo login (compartilhado por toda a equipe, deixado aberto), em lotes no mesmo minuto, com justificativa "ERR". Toda manhã o caixa do dia anterior era fechado, as comandas 1 e 2 eram zeradas e um caixa novo era aberto, em poucos minutos.
 
-Estamos tratando esse valor como **venda que entrou** (dinheiro recebido, comanda não fechada), e não como venda perdida, porque a venda bruta por dia de abril e maio era igual à de um mês normal, e houve duas entradas grandes em dinheiro no período (R$ 14,9 mil em 29/04 e R$ 22,2 mil em 11/05) compatíveis com esse recebimento.
+O Ricardinho confirmou que **esses lotes não foram estorno de verdade** — foi consumo que entrou mas ficou com a comanda aberta e foi zerado na manhã seguinte. Ou seja, o dinheiro entrou; só não ficou registrado como venda fechada. Isso bate com a venda bruta por dia de abril e maio ser igual à de um mês normal e com as duas entradas grandes em dinheiro no período (R$ 14,9 mil em 29/04 e R$ 22,2 mil em 11/05).
 
-**A pergunta para o Ricardinho:** esses lotes da manhã nas comandas 1 e 2 eram consumo que foi pago (dinheiro/cartão/PIX) mas ficou com a comanda aberta e foi estornado no fechamento do dia seguinte? Se sim, o dinheiro entrou e a venda é real — só não ficou registrada como venda fechada. A confirmação definitiva está fora do sistema: extratos das maquininhas, do banco e do PIX de abr–mai/26.
+**Como contamos.** O valor excluído volta como venda naqueles meses, descontada a taxa de estorno normal dos outros meses (~3,3% do bruto, média de dez/24 a nov/25 e mar/26), para não contar como venda o estorno legítimo que todo mês tem. Resultado: abr R$ 93,5 mil, mai R$ 87,5 mil, jun R$ 82,0 mil (acréscimo de R$ 33,2 / 30,8 / 4,5 mil sobre o registrado). Dados em `dados/faturamento_cenario_estorno.csv`.
 
 ## Ponte do faturamento (jan–nov, R$ mil)
 
@@ -38,7 +38,7 @@ Observação: com abr–mai tratados como venda real, os três meses atípicos d
 
 1. **Dez/24 a set/25:** de 150 a 185 cupons por dia útil. O quilo sobe 10% (R$ 78,45 → 86,50 em mai/25), e o volume aguenta.
 2. **Out–nov/25:** degrau para cerca de 130 cupons/dia, sem mudança de preço. Os cafés vendidos por dia caem de ~45 para 27. É aqui que o café e a tarde quebram.
-3. **Abr–mai/26:** venda registrada baixa por causa dos estornos em lote. Tratados como venda real, abril e maio voltam ao patamar normal (ver registro em aberto).
+3. **Abr–mai/26:** venda registrada baixa por causa dos estornos em lote. Confirmados como venda real pelo Ricardinho, abril e maio voltam ao patamar normal (ver seção "Confirmado pelo Ricardinho").
 4. **Jun–nov/26:** cerca de 130 cupons/dia. Os dias fracos de set/26 ficam em volta do feriado de 7/09.
 
 ## Teste do Mounjaro (jan–nov)
@@ -78,6 +78,8 @@ Junto com o café caiu toda a vitrine da manhã e da tarde: pão de queijo (1.78
 
 Essa é uma pergunta aberta para o Ricardinho: **o que mudou no café/na tarde em nov/2025** (pessoa, vitrine, máquina, horário).
 
+**Hipótese do Ricardinho (08/12): parte do café não é lançada no sistema.** Ele acredita que, no café, há vendas que a equipe cobra só na maquininha (ou em dinheiro) e não registra no PDV. Se for isso, o café **real** é maior do que o número do sistema, e parte da "queda" do café a partir de nov/25 pode ser venda que deixou de ser lançada, não cliente que deixou de vir. Isso não dá para medir pelo Cloudfy; a checagem é cruzar o total das maquininhas e do PIX do período com a venda de café registrada. Vale a pena porque, se confirmado, muda o tamanho da oportunidade do café e reforça a necessidade de integrar maquininha + PIX ao PDV desde a abertura da Comuna (ninguém cobra fora do sistema se a maquininha está integrada).
+
 ## Observações administrativas (para a Comuna corrigir)
 
 Não são conclusão sobre caixa; são falhas de controle que a Comuna deve evitar desde a abertura:
@@ -95,7 +97,8 @@ Não são conclusão sobre caixa; são falhas de controle que a Comuna deve evit
   - Os sábados fechados desde mai/25.
   - Os dias fracos de set/26 (feriado).
   - Preço, Mounjaro e mix não explicam a queda.
-  - Os estornos de abr–mai/26 **não** entram como queda nesta versão (tratados como venda real, a confirmar).
+  - Os estornos de abr–mai/26 **não** entram como queda (confirmado pelo Ricardinho: foi venda que entrou, só não ficou registrada).
+  - Parte da queda do café pode ser venda não lançada (hipótese do Ricardinho de cobrança só na maquininha) — a confirmar cruzando maquininha/PIX com a venda registrada.
 - **Financeiro:** a Oca roda a cerca de 120 cupons por dia útil e tíquete de R$ 35. O modelo da Comuna (PR #8) precisa de 182 almoços/dia nas premissas atuais — recalibrar.
 - **Estratégico:**
   - A demanda de almoço é fiel: o que se perdeu foi o público de periferia (café, tarde, sábado, eventos).
@@ -104,8 +107,8 @@ Não são conclusão sobre caixa; são falhas de controle que a Comuna deve evit
 
 ## Perguntas para o Ricardinho
 
-1. **(registro em aberto)** Os lotes estornados de manhã nas comandas 1 e 2 (abr–mai/26) eram consumo pago que ficou com a comanda aberta? O dinheiro entrou?
-2. O que mudou no café e na tarde em nov/2025 (barista, atendente, vitrine, máquina, horário)?
+1. ~~Os lotes estornados de manhã (abr–mai/26) eram consumo pago que ficou com a comanda aberta?~~ **Confirmado (08/12): sim, o dinheiro entrou.**
+2. O que mudou no café e na tarde em nov/2025 (barista, atendente, vitrine, máquina, horário)? E quanto do café é cobrado só na maquininha, fora do sistema?
 3. De onde vieram as entradas em dinheiro de 29/04 (R$ 14,9 mil) e 11/05 (R$ 22,2 mil)?
 4. Em qual conta cai o PIX por chave? Dá para ver o extrato de abr–mai/26?
 5. Por que os sábados pararam em mai/25? O que houve nos dias fracos de set/26 (a casa fechou de 7 a 9/09)?

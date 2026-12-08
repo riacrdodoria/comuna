@@ -41,6 +41,13 @@ Fonte: [diagnóstico do Cloudfy](../operacao/diagnostico-oca/diagnostico-oca-clo
 | Cenários de volume | ±20% | **Pessimista = Oca hoje; Base = Oca 2025; Otimista = perto do pico de mar/25** |
 | Sazonalidade | genérica | padrão da Oca em 2025 (março forte, dezembro fraco) |
 
+### Confirmações do Ricardinho (08/12/2026)
+
+Duas coisas foram confirmadas depois de ver os gráficos da auditoria, e ajustam a leitura (não os números do cenário Base, que já parte do nível de 2025):
+
+- **Estornos de abr–mai/26 = venda real.** O Ricardinho confirmou que os lotes estornados de manhã foram consumo que entrou e não ficou registrado. A queda real de 2025 para 2026 é de **~23,5%**, não 29% (ver auditoria). Isso não muda o Base — que já usa o volume de 2025 como meta —, mas reforça que o ponto de partida da Comuna é o nível de 2025 recuperável, e não o fundo de 2026.
+- **Café pode ser maior do que o sistema mostra (hipótese).** O Ricardinho acredita que parte das vendas de café é cobrada só na maquininha, sem lançamento no PDV. Se for verdade, o café real é maior do que os ~50/dia que o modelo usa, e a premissa de café está **conservadora** (é upside, não risco). Não dá para quantificar pelo Cloudfy; a checagem é cruzar maquininha/PIX com a venda de café registrada. **Consequência prática:** a Comuna precisa integrar maquininha + PIX ao PDV desde a abertura, para que esse dinheiro apareça no caixa — o que também melhora a margem contábil do modelo.
+
 ## O resultado: com os custos de hoje, a conta não fecha
 
 No cenário Base (voltar ao volume de 2025, mútuo com cláusula de anjo, Simples, marca sem taxa):
