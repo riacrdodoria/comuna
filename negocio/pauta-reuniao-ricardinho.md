@@ -43,9 +43,9 @@ A leitura do Cloudfy (diagnóstico e auditoria no PR #9, em `operacao/diagnostic
 
 Estes são os pontos mais importantes da reunião. **Como abordar:** são perguntas para entender, não acusações. Há explicações inocentes possíveis para quase tudo (comandas de convênio acertadas por fora, testes, erro de balança, falha de integração). O Ricardo informou que todos os funcionários usavam o mesmo login do gerente no sistema, então o nome do usuário nos registros não identifica quem fez cada operação. Ouvir a explicação primeiro e, se for o caso, confirmar depois com extratos.
 
-**Estornos de abril a junho de 2026**
+**Estornos de abril a junho de 2026** — ✅ *já confirmado pelo Ricardinho (08/12): foi consumo que entrou mas ficou com a comanda aberta e foi zerado na manhã seguinte; o dinheiro entrou. Contamos como venda real (queda do ano ~23,5%). Não precisa reabrir, só confirmar os extratos.*
 1. Entre 09/04 e 19/06/2026, cerca de 3 mil itens (por volta de R$ 70 mil) foram estornados nas comandas 1 e 2, quase todos entre 6h e 8h, antes de abrir, em lotes no mesmo minuto, com justificativa "ERR". O que eram as comandas 1 e 2 e o que aconteceu nesse período?
-2. Somando os estornos, a venda de abril e maio fica perto de um mês normal. Esses itens foram consumidos e pagos de outra forma, ou foram lançamentos de teste ou erro?
+2. ~~Esses itens foram consumidos e pagos de outra forma?~~ **Confirmado: sim.**
 3. De onde vieram as duas entradas grandes em dinheiro sem venda no dia: R$ 14,9 mil em 29/04 e R$ 22,2 mil em 11/05?
 4. Por que há dias abertos quase zerados (20/04, 30/04 e 08/05)?
 5. 📎 Se possível, extratos das maquininhas e do banco (incluindo PIX) de março a junho de 2026, para fechar a conta.
@@ -59,6 +59,7 @@ Estes são os pontos mais importantes da reunião. **Como abordar:** são pergun
 **Queda de clientes e do café**
 10. Em out a nov/2025 o restaurante caiu de cerca de 160 para 130 clientes por dia útil, sem mudança de preço. O que mudou: equipe, chef, cardápio, horário, obra no prédio, saída de empresas da Aldeia, concorrente novo?
 11. No mesmo período o café despencou (de cerca de 47 para 27 cafés por dia, e 15 em mai/26), junto com salgados e doces, e a tarde perdeu mais da metade dos clientes. O que aconteceu com o café: barista saiu, máquina quebrou, mudou o fornecedor, mudou o horário?
+    - 📎 **Hipótese do próprio Ricardinho (08/12):** parte das vendas de café é cobrada só na maquininha, sem lançar no PDV — então o café "registrado" pode estar abaixo do real. **Checar na reunião:** cruzar o total de maquininha/PIX do período com a venda de café lançada no sistema, para medir quanto do café ficou fora do caixa.
 12. Por que os sábados pararam em mai/2025? Quanto vendiam?
 13. Em set/2026 houve seis dias muito fracos. Foi o feriado de 7 de setembro e a emenda, ou outra coisa?
 14. Como os eventos eram cobrados (nota avulsa, boleto, transferência) e quanto renderam por mês? Por que não passavam pelo caixa?
