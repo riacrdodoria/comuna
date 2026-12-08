@@ -11,6 +11,7 @@ Leitura do Cloudfy em 05–06/12/2026. Só números agregados; nenhum nome de cl
 - **Mounjaro não explica.** O prato de quilo médio subiu (0,404 → 0,412 kg por cupom), o gasto por cupom no almoço subiu 2% (igual ao reajuste do quilo), e os doces por cliente subiram 17%.
 - **O que desabou foi o café e a tarde.** O café por dia caiu de ~45 para ~27 em nov/25 e nunca voltou; a tarde (15h–17h) perdeu mais de metade dos cupons. O almoço (11h–14h) segurou melhor e hoje é 90% do faturamento.
 - **Nenhum produto de café saiu do cardápio** (ver seção do café): todos os cafés continuam sendo vendidos, cada um em cerca de metade do volume. Foi o público da manhã e da tarde que encolheu, não a oferta.
+- **Provável causa do degrau: empresas saíram do prédio.** Os maiores escritórios que deixaram a Aldeia Cândido coincidem com a queda — My Side (set/25), Uber e Frenet (out/25) batem com o degrau de out–nov/25; Alfama (convênio de marmita) e Finfix (mai/26) vêm depois. Esvaziou o público cativo do dia, que é justamente o do café e da tarde.
 
 ## Confirmado pelo Ricardinho (08/12/2026)
 
@@ -37,7 +38,7 @@ Observação: com abr–mai tratados como venda real, os três meses atípicos d
 ## Linha do tempo
 
 1. **Dez/24 a set/25:** de 150 a 185 cupons por dia útil. O quilo sobe 10% (R$ 78,45 → 86,50 em mai/25), e o volume aguenta.
-2. **Out–nov/25:** degrau para cerca de 130 cupons/dia, sem mudança de preço. Os cafés vendidos por dia caem de ~45 para 27. É aqui que o café e a tarde quebram.
+2. **Out–nov/25:** degrau para cerca de 130 cupons/dia, sem mudança de preço. Os cafés vendidos por dia caem de ~45 para 27. É aqui que o café e a tarde quebram — **coincide com My Side (set/25), Uber e Frenet (out/25) saindo do prédio** (ver seção da causa).
 3. **Abr–mai/26:** venda registrada baixa por causa dos estornos em lote. Confirmados como venda real pelo Ricardinho, abril e maio voltam ao patamar normal (ver seção "Confirmado pelo Ricardinho").
 4. **Jun–nov/26:** cerca de 130 cupons/dia. Os dias fracos de set/26 ficam em volta do feriado de 7/09.
 
@@ -74,11 +75,37 @@ O café foi a maior quebra depois do almoço. Café vendido por dia: ~45 (mai–
 
 Junto com o café caiu toda a vitrine da manhã e da tarde: pão de queijo (1.783 → 845), coxinha (616 → 296), bolos e doces (todos perto de metade). O cardápio na verdade **cresceu** no período (entraram pizza, alguns pratos e cafés novos como o "affumicato") — ninguém tirou produto.
 
-**Leitura:** não é mix nem produto. É volume. Todo o consumo de café e de vitrine, da manhã e da tarde, caiu junto e de uma vez em nov/25 — o que some é o **público** desse horário, não a oferta. Causas prováveis estão dentro da casa ou do prédio: quem fazia o café (barista/atendente da tarde) saiu, a vitrine de salgados/doces mudou ou perdeu variedade/frescor, a máquina ou a qualidade mudou, ou o fluxo de gente no prédio caiu à tarde. **Ressalva:** a janela "depois" (nov–fev) é verão, quando bebida quente cai naturalmente — por isso o chocolate quente despencou mais (−89%). Mas a comparação mês a mês contra o mesmo mês de 2025 (ex.: fev/25 ~42 cafés/dia x fev/26 ~18) mostra que a queda é estrutural, não só sazonal.
-
-Essa é uma pergunta aberta para o Ricardinho: **o que mudou no café/na tarde em nov/2025** (pessoa, vitrine, máquina, horário).
+**Leitura:** não é mix nem produto. É volume. Todo o consumo de café e de vitrine, da manhã e da tarde, caiu junto e de uma vez em nov/25 — o que some é o **público** desse horário, não a oferta. **A explicação mais provável está fora da Oca: empresas saíram do prédio** (ver seção abaixo). Fatores dentro da casa (quem fazia o café saiu, a vitrine perdeu variedade/frescor, a máquina ou a qualidade mudaram) podem ter somado, mas o que coincide com o degrau é o esvaziamento do prédio. **Ressalva:** a janela "depois" (nov–fev) é verão, quando bebida quente cai naturalmente — por isso o chocolate quente despencou mais (−89%). Mas a comparação mês a mês contra o mesmo mês de 2025 (ex.: fev/25 ~42 cafés/dia x fev/26 ~18) mostra que a queda é estrutural, não só sazonal.
 
 **Hipótese do Ricardinho (08/12): parte do café não é lançada no sistema.** Ele acredita que, no café, há vendas que a equipe cobra só na maquininha (ou em dinheiro) e não registra no PDV. Se for isso, o café **real** é maior do que o número do sistema, e parte da "queda" do café a partir de nov/25 pode ser venda que deixou de ser lançada, não cliente que deixou de vir. Isso não dá para medir pelo Cloudfy; a checagem é cruzar o total das maquininhas e do PIX do período com a venda de café registrada. Vale a pena porque, se confirmado, muda o tamanho da oportunidade do café e reforça a necessidade de integrar maquininha + PIX ao PDV desde a abertura da Comuna (ninguém cobra fora do sistema se a maquininha está integrada).
+
+## A causa provável: empresas saíram do prédio
+
+A Bruna (time do coworking) levantou as maiores saídas de contrato da Aldeia Cândido, e elas **coincidem com a queda**. O público do café e da tarde é o pessoal que trabalha no prédio; quando um escritório grande sai, some esse consumo primeiro. Dados em `dados/saidas-predio.csv`.
+
+| Empresa | Saiu | Bate com |
+|---|---|---|
+| My Side | set/25 | início do degrau |
+| Uber | out/25 | degrau out–nov/25 |
+| Frenet | out/25 (último mês na CAN) | degrau out–nov/25 |
+| Alfama (convênio de marmita) | mai/26 | segunda perna, marmitas |
+| Finfix | mai/26 | segunda perna |
+
+Cruzando com os números da Oca:
+
+| Mês | Cupons/dia | Cafés/dia | Evento |
+|---|---:|---:|---|
+| ago/25 | 160 | 44 | — |
+| set/25 | 155 | 47 | My Side sai |
+| out/25 | 139 | 42 | Uber + Frenet saem |
+| nov/25 | 132 | 27 | café desaba |
+| ... | | | |
+| mai/26 | — | — | Alfama + Finfix saem (mês mascarado pelos estornos) |
+| jun/26 | 103 | 19 | — |
+
+De ago a nov/25 a Oca perdeu **28 cupons por dia (−18%)** e o café caiu **de 44 para 27 (−39%)** — exatamente na janela em que My Side, Uber e Frenet deixaram o prédio. O café cai mais que o almoço porque depende mais do fluxo de gente no prédio; o almoço é destino e segura melhor. A segunda perna (Alfama + Finfix, mai/26) é mais difícil de isolar porque cai dentro do período dos estornos, e Alfama especificamente era convênio de marmita.
+
+**Não é prova de causa, é coincidência forte de tempo.** A confirmação é com a Bruna: quantas pessoas cada empresa tinha e se eram clientes de almoço/café. **Para a Comuna isso é a notícia boa:** a queda não foi a Oca piorar, foi o prédio esvaziar. Se o coworking voltar a encher — e novos contratos entrarem — o movimento volta sem precisar mudar o produto. Vale cruzar a ocupação da Aldeia mês a mês com o faturamento.
 
 ## Observações administrativas (para a Comuna corrigir)
 
@@ -93,7 +120,7 @@ Não são conclusão sobre caixa; são falhas de controle que a Comuna deve evit
 ## Laudo
 
 - **Por que caiu (cenário ajustado):**
-  - O degrau de clientes em out–nov/25, junto com o colapso do café e da tarde.
+  - O degrau de clientes em out–nov/25, junto com o colapso do café e da tarde — **provavelmente puxado por empresas que saíram do prédio** (My Side, Uber, Frenet em set–out/25; Alfama e Finfix em mai/26).
   - Os sábados fechados desde mai/25.
   - Os dias fracos de set/26 (feriado).
   - Preço, Mounjaro e mix não explicam a queda.
@@ -102,13 +129,13 @@ Não são conclusão sobre caixa; são falhas de controle que a Comuna deve evit
 - **Financeiro:** a Oca roda a cerca de 120 cupons por dia útil e tíquete de R$ 35. O modelo da Comuna (PR #8) precisa de 182 almoços/dia nas premissas atuais — recalibrar.
 - **Estratégico:**
   - A demanda de almoço é fiel: o que se perdeu foi o público de periferia (café, tarde, sábado, eventos).
-  - O café e a tarde são a maior oportunidade de recuperar: a oferta está lá, faltou o público. Vale descobrir com o Ricardinho o que mudou em nov/25.
+  - O café e a tarde são a maior oportunidade de recuperar: a oferta está lá, faltou o público. Como a causa provável é o prédio ter esvaziado (e não a Oca ter piorado), o movimento tende a voltar conforme o coworking encha de novo — vale cruzar a ocupação da Aldeia com o faturamento mês a mês.
   - A Comuna deve abrir com estorno com dupla autorização, PIX integrado, conferência diária de caixa e eventos faturados pelo sistema.
 
 ## Perguntas para o Ricardinho
 
 1. ~~Os lotes estornados de manhã (abr–mai/26) eram consumo pago que ficou com a comanda aberta?~~ **Confirmado (08/12): sim, o dinheiro entrou.**
-2. O que mudou no café e na tarde em nov/2025 (barista, atendente, vitrine, máquina, horário)? E quanto do café é cobrado só na maquininha, fora do sistema?
+2. O que mudou no café e na tarde em nov/2025? **Provável resposta (Bruna): saída de empresas do prédio (My Side, Uber, Frenet).** Confirmar: quantas pessoas cada uma tinha e se eram clientes de almoço/café. E quanto do café é cobrado só na maquininha, fora do sistema?
 3. De onde vieram as entradas em dinheiro de 29/04 (R$ 14,9 mil) e 11/05 (R$ 22,2 mil)?
 4. Em qual conta cai o PIX por chave? Dá para ver o extrato de abr–mai/26?
 5. Por que os sábados pararam em mai/25? O que houve nos dias fracos de set/26 (a casa fechou de 7 a 9/09)?

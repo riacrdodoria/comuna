@@ -57,7 +57,7 @@ Estes são os pontos mais importantes da reunião. **Como abordar:** são pergun
 9. Desde quando o certificado digital está vencido? A Oca está emitindo nota fiscal?
 
 **Queda de clientes e do café**
-10. Em out a nov/2025 o restaurante caiu de cerca de 160 para 130 clientes por dia útil, sem mudança de preço. O que mudou: equipe, chef, cardápio, horário, obra no prédio, saída de empresas da Aldeia, concorrente novo?
+10. Em out a nov/2025 o restaurante caiu de cerca de 160 para 130 clientes por dia útil, sem mudança de preço. ✅ *A Bruna (coworking) levantou que coincide com saídas de empresas grandes do prédio: My Side (set/25), Uber e Frenet (out/25), depois Alfama (convênio de marmita) e Finfix (mai/26).* **Confirmar com ele/Bruna:** quantas pessoas cada empresa tinha e se almoçavam/tomavam café na Oca, e se há contratos novos entrando que devolvam esse público.
 11. No mesmo período o café despencou (de cerca de 47 para 27 cafés por dia, e 15 em mai/26), junto com salgados e doces, e a tarde perdeu mais da metade dos clientes. O que aconteceu com o café: barista saiu, máquina quebrou, mudou o fornecedor, mudou o horário?
     - 📎 **Hipótese do próprio Ricardinho (08/12):** parte das vendas de café é cobrada só na maquininha, sem lançar no PDV — então o café "registrado" pode estar abaixo do real. **Checar na reunião:** cruzar o total de maquininha/PIX do período com a venda de café lançada no sistema, para medir quanto do café ficou fora do caixa.
 12. Por que os sábados pararam em mai/2025? Quanto vendiam?
