@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Composição do faturamento</title>
+<meta name="claude:search" content="Simulador da composição do faturamento de um restaurante com café, buffet de almoço, marmitas, congelados e coffee break. A pessoa move os volumes de cada linha e edita preços, custos, pessoas a mais e equipamentos, e vê receita, lucro e payback de cada linha. Barras empilhadas em tons de terracota, oliva e mostarda sobre fundo creme. Também funciona como calculadora de metas, plano de receitas e análise de payback.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: conta de restaurante séria, clara, de quem decide investimento
+   IDEA: a lousa de metas da cozinha: cada linha é um pedido que soma para pagar a casa
+   PICTURE: duas barras grandes empilhadas (receita e margem) contra a linha dos custos e a meta de lucro
+   COLOUR and TYPE: cores da marca Comuna (creme, carvão, terracota, oliva, mostarda, madeira); Anton nos títulos, Work Sans no texto
+   LAYOUT: resultado e barras no topo, cenários, depois um cartão por linha com custos e payback, tabela-resumo no fim */
+:root{color-scheme:light dark;--bg:light-dark(#F1E6D2,#211e1b);--card:light-dark(#fbf5ea,#2B2724);--ink:light-dark(#2B2724,#F1E6D2);--mut:light-dark(#6d6259,#b9ab97);--line:light-dark(#dccdb3,#4a433d);--acc:#B8492B;--pos:light-dark(#4f5c25,#a9b96b);--neg:light-dark(#a23a1f,#f08a6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0;text-transform:uppercase;letter-spacing:.01em}
+h1{font-size:clamp(30px,4.4vw,48px)}h2{font-size:clamp(24px,3vw,32px);margin-bottom:14px}
+.sub{color:var(--mut);margin:10px 0 0;max-width:70ch}
+.top{background:var(--card);border-bottom:1px solid var(--line)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0}
+.kpi b{display:block;font-size:clamp(22px,3vw,34px);font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.kpi>span{color:var(--mut);font-size:14px}.kpi b .pos{color:var(--pos)}.kpi b .neg{color:var(--neg)}
+.bars{display:grid;gap:22px;margin-top:8px}
+.bar{position:relative}.bar.m .lab{margin-bottom:28px}.lab b{white-space:nowrap}.bar .lab{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--mut);margin-bottom:6px}
+.track{position:relative;height:56px;border-radius:6px;background:light-dark(#e9dcc5,#3a342f);overflow:visible}
+.segs{display:flex;height:100%;border-radius:6px;overflow:hidden}
+.seg{height:100%;transition:width .35s ease;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:600;overflow:hidden;white-space:nowrap}
+.mark{position:absolute;top:-8px;bottom:-8px;width:0;border-left:3px solid var(--ink);transition:left .35s}
+.mark.r i{transform:translateX(-100%)}.mark.l i{transform:none}.mark.d{border-left:3px dashed var(--acc)}
+.mark i{position:absolute;max-width:none;top:100%;margin-top:4px;font-style:normal;font-size:12px;white-space:nowrap;color:var(--ink);transform:translateX(-50%)}
+.mark.d i{top:auto;bottom:100%;margin:0 0 4px;color:var(--acc)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-top:30px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--c);margin-right:6px;vertical-align:-1px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
+button{font:inherit;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.on,button:hover{border-color:var(--acc);color:var(--acc)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+.card h3{margin:0 0 4px;font-size:19px;display:flex;align-items:center;gap:10px}
+.card h3::before{content:"";width:14px;height:14px;border-radius:3px;background:var(--c);flex:none}
+.card .why{color:var(--mut);font-size:14px;margin:0 0 10px}
+.vol{display:grid;grid-template-columns:1fr 92px;gap:10px;align-items:center}
+input[type=range]{width:100%;accent-color:var(--acc);height:44px}
+input[type=number],input[type=text],select{font:inherit;font-size:16px;width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:40px}
+input[type=number]{text-align:right;font-variant-numeric:tabular-nums}
+.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 14px;margin:12px 0;font-size:15px}
+.res div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dotted var(--line);padding:3px 0}
+.res b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.pb{font-size:15px;padding:10px 12px;border-radius:8px;background:light-dark(#efe3cd,#363029);margin-top:6px}
+.pb b{font-size:20px}
+details{margin-top:10px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--acc)}
+.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}
+.f label{font-size:13px;color:var(--mut);display:grid;gap:3px}
+.items{display:grid;gap:6px;margin:6px 0 12px}.items .it{display:grid;grid-template-columns:1fr 110px 44px;gap:6px}
+.items button{padding:0;min-height:40px}
+.sw{display:flex;align-items:center;gap:8px;font-size:14px;margin:4px 0 8px}.sw input{width:22px;height:22px;accent-color:var(--acc)}
+.pos{color:var(--pos)}.neg{color:var(--neg)}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}th{font-size:13px;color:var(--mut);font-weight:600}
+tfoot td{font-weight:700;border-top:2px solid var(--ink)}
+.note{font-size:14px;color:var(--mut);max-width:80ch}
+textarea{width:100%;min-height:90px;font:14px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px}
+pre,.scroll{overflow-x:auto}
+@media(max-width:700px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.seg{font-size:0}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;color:var(--mut)}.stack td:empty{display:none}.stack tfoot td{border:0}}
+@media(prefers-reduced-motion:reduce){.seg,.mark{transition:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;const t=c.closest('table');c.dataset.l=t.tHead?.rows[0]?.cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<section class="top"><div class="band">
+<h1 id="title">Composição do faturamento da Comuna</h1>
+<p class="sub" id="lede">Mova o volume de cada linha e veja quanto entra, quanto sobra e em quanto tempo cada ação nova se paga. Valores de um mês maduro; o histórico da Oca vem do Cloudfy (estornos de abr–mai/26 tratados como venda).</p>
+<div class="kpis" id="kpis"></div>
+<div class="bars" id="bars"></div>
+<div class="legend" id="legend"></div>
+</div></section>
+
+<section class="band">
+<h2>Cenários prontos</h2>
+<div class="presets" id="presets"></div>
+<p class="note">O cenário escolhido só muda volumes, quais linhas estão ligadas e quantas pessoas a mais cada uma tem. Preços, custos e equipamentos que você editou continuam como estão.</p>
+</section>
+
+<section class="band" style="padding-top:0">
+<h2>As linhas de receita</h2>
+<div class="grid" id="lines"></div>
+</section>
+
+<section class="band" style="padding-top:0">
+<h2>Base da casa</h2>
+<div class="card"><div class="f" id="basef"></div>
+<p class="note" style="margin-top:12px">Fixos da fase 1 vindos do modelo financeiro: folha de 10 pessoas, pró-labore, contas e cessão. O investimento de abertura (R$ 226 mil) é o do modelo, sem as linhas novas, que trazem o próprio equipamento.</p></div>
+</section>
+
+<section class="band" style="padding-top:0">
+<h2>Resumo e payback por linha</h2>
+<div class="card scroll"><table class="stack" id="sum"></table></div>
+<p class="note">Lucro a mais = margem do volume acima do que a Oca já vendia, menos as pessoas e custos novos da linha. Payback = equipamentos ÷ lucro a mais por mês, depois de maduro (sem contar os meses de rampa). "Empata" é o volume em que a linha paga as próprias pessoas e custos; "Paga em 12 meses" também devolve o equipamento em um ano.</p>
+</section>
+
+<section class="band" style="padding-top:0">
+<h2>Premissas e cenário</h2>
+<div class="card">
+<p class="note">Fontes: diagnóstico da Oca (Cloudfy, jun/24–nov/26), modelo financeiro v0.3, lista de CapEx (faixa "alvo", usados), estudo de delivery e pesquisa de concorrentes no iFood (07/12/2026). Imposto, CMV e folha são estimativas até o Ricardinho passar os números reais. As alterações ficam salvas só neste navegador; para mandar a alguém, copie o cenário.</p>
+<div class="presets"><button id="copy">Copiar cenário</button><button id="reset">Voltar ao padrão</button></div>
+<details><summary>Colar um cenário</summary><textarea id="paste" aria-label="Cenário em texto"></textarea><button id="load">Carregar</button> <span id="msg" class="note"></span></details>
+</div></section>
+
+<script>
+{
+const KEY='comuna-metas-v1';
+const brl=v=>(v<0?'−':'')+'R$ '+Math.round(Math.abs(v)).toLocaleString('pt-BR');
+const k=v=>(v<0?'−':'')+'R$ '+(Math.abs(v)/1000).toLocaleString('pt-BR',{maximumFractionDigits:1})+' mil';
+const num=v=>Math.round(v).toLocaleString('pt-BR');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const DEF={
+ g:{imp:10,cart:2.2,com:26.2,sc:3638,ces:'reneg',cesH:24500,cesR:17500,folha:39400,pro:7000,contas:16800,inv:226000,alvo:30000},
+ L:[
+ {id:'alm',n:'Almoço (buffet)',c:'#B8492B',u:'almoços/dia',max:220,vol:140,base:0,on:true,fixed:true,p:37,cmv:33,emb:0,app:0,mk:0,out:0,dias:21,staff:0,opex:[],capex:[],
+  why:'Base da casa. Oca 2025 ~113 por dia, hoje ~90, pico orgânico ~140. Tíquete ~R$ 37 com bebida.'},
+ {id:'cafe',n:'Café pra fora (entrada, praça, mercearia)',c:'#7A4F2E',u:'cafés/dia',max:200,vol:95,base:25,on:true,p:17,cmv:30,emb:0,app:0,mk:0,out:0,dias:21,staff:1,
+  opex:[['Divulgação na praça',800],['Energia e manutenção do balcão',300],['Licença de mesas na calçada',200]],
+  capex:[['Balcão do café (garimpo + marcenaria)',6000],['Vitrine refrigerada',3500],['Mesas e guarda-sóis da praça',5000],['Estantes da mercearia',2500],['Máquina de gelo',2400],['Banquetas, chapa, forno, filtro',3200],['Espresso e moedor (comodato com torrefação)',0]],
+  why:'Oca 2025 ~42 cafés/dia, hoje ~25. O que passar de 25 é o que a ação nova traz.'},
+ {id:'mar',n:'Marmitas do dia',c:'#E2A72E',u:'marmitas/dia',max:250,vol:90,base:6,on:true,p:28,cmv:36,emb:2.5,app:50,mk:15,out:0,dias:22,staff:1,
+  opex:[['Mensalidade iFood',150],['Anúncios no iFood',500],['Energia da geladeira',250]],
+  capex:[['Geladeira expositora na entrada',5000],['Seladora de marmitas',2000],['Embalagens e etiquetas iniciais',1500],['Fotos e cadastro no iFood',1000]],
+  why:'Oca vendia ~6 por dia a R$ 27,90 sem esforço. Metade no balcão/geladeira, metade no iFood com preço 15% maior.'},
+ {id:'fit',n:'Fit, congelados e blocos',c:'#5E6B32',u:'unidades/dia',max:200,vol:80,base:0,on:true,p:29,cmv:36,emb:3,app:50,mk:15,out:0,dias:30,staff:1,
+  opex:[['Energia do ultracongelador e freezers',700],['Loja própria no iFood',150],['Marketing e anúncios',1200],['Rótulos e tabela nutricional',400]],
+  capex:[['Ultracongelador (usado)',20000],['Freezer expositor na mercearia',16000],['Embaladora a vácuo',4000],['Freezer de estoque',3600],['Balança etiquetadora',2500],['Mesa inox e estante',1400],['Fotos, rótulos e identidade da linha',3000]],
+  why:'Vende todo dia (geladeira + iFood 8h–22h). Pacotes de 10 no iFood saem de R$ 17 a R$ 38 por unidade.'},
+ {id:'cb',n:'Coffee break',c:'#2B2724',cd:'#c9b48f',u:'pessoas/mês',max:1500,vol:800,base:120,on:true,p:38,cmv:35,emb:0,app:0,mk:0,out:8,dias:1,staff:1,
+  opex:[['Transporte e entregas',900],['Venda ativa (material, visitas, cadastro em licitações)',500]],
+  capex:[['Réchauds, garrafas térmicas e bandejas',4500],['Louça, toalhas e displays',2500],['Caixas térmicas de transporte',1500]],
+  why:'Oca fazia ~R$ 4,6 mil/mês (~120 pessoas), fora do caixa. ALEP paga R$ 36,50–43 por pessoa; Kaminski cobra R$ 47,20.'}
+ ]};
+const PRE={
+ 'Oca hoje (com custos da Comuna)':{alm:[90,0,true],cafe:[25,0,false],mar:[6,0,false],fit:[0,0,false],cb:[120,0,false],ces:'hoje'},
+ 'Empata':{alm:[130,0,true],cafe:[60,0,true],mar:[45,1,true],fit:[30,0,true],cb:[350,0,true]},
+ 'Bom negócio':{alm:[140,0,true],cafe:[95,1,true],mar:[90,1,true],fit:[80,1,true],cb:[800,1,true]},
+ 'Ótimo':{alm:[155,0,true],cafe:[120,1,true],mar:[130,2,true],fit:[100,2,true],cb:[1000,1,true]}};
+let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!S||!S.L)S=structuredClone(DEF);
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const dark=()=>matchMedia('(prefers-color-scheme: dark)').matches&&document.documentElement.dataset.theme!=='light'||document.documentElement.dataset.theme==='dark';
+const col=l=>l.cd&&dark()?l.cd:l.c;
+function unit(l){const g=S.g,i=g.imp/100,ca=g.cart/100,co=g.com/100,c=l.cmv/100,o=l.out/100,a=l.app/100,m=l.mk/100;
+ return (l.p*(1-i-ca-c-o)-l.emb)*(1-a)+(l.p*(1+m)*(1-i-co-c-o)-l.emb)*a}
+function calc(){const g=S.g;let rec=0,con=0,ext=0,cap=g.inv;const rows=S.L.map(l=>{
+ const u=unit(l),v=l.on?l.vol:l.base,r=v*l.dias*l.p*(1+l.app/100*l.mk/100),cm=v*l.dias*u;
+ const ox=l.on&&!l.fixed?l.staff*g.sc+l.opex.reduce((s,x)=>s+(+x[1]||0),0):0;
+ const cx=l.on&&!l.fixed?l.capex.reduce((s,x)=>s+(+x[1]||0),0):0;
+ const inc=l.fixed?null:(l.on?(l.vol-l.base)*l.dias*u-ox:0);
+ const be=l.fixed?null:l.base+ox/(u*l.dias),b12=l.fixed?null:l.base+(ox+cx/12)/(u*l.dias);
+ rec+=r;con+=cm;ext+=ox;cap+=cx;return{l,u,v,r,cm,ox,cx,inc,be,b12,pb:inc>0?cx/inc:null}});
+ const fix=(g.ces==='hoje'?g.cesH:g.cesR)+g.folha+g.pro+g.contas;
+ const eb=con-fix-ext;return{rows,rec,con,fix,ext,eb,cap,pbT:eb>0?cap/eb:null}}
+const pbTxt=m=>m==null?'não se paga':m<1?'menos de 1 mês':(m<36?num(Math.ceil(m))+' meses':'mais de 3 anos');
+function inp(id,v,step=1,w=''){return `<input type="number" id="${id}" value="${esc(v)}" step="${step}" ${w}>`}
+function renderLines(){document.getElementById('lines').innerHTML=S.L.map((l,ix)=>`
+ <article class="card" style="--c:${col(l)}" data-ix="${ix}">
+ <h3>${esc(l.n)}</h3><p class="why">${esc(l.why)}</p>
+ ${l.fixed?'':`<label class="sw"><input type="checkbox" data-k="on" ${l.on?'checked':''}> Ação ligada</label>`}
+ <div class="vol"><input type="range" min="0" max="${l.max}" step="${l.max>500?10:1}" value="${l.vol}" data-k="vol" aria-label="Volume de ${esc(l.n)}">${inp('v'+ix,l.vol,1,'data-k="vol" aria-label="Volume"')}</div>
+ <div class="note" style="margin-top:-4px">${esc(l.u)}${l.fixed?'':` · a Oca já fazia ${num(l.base)}`}</div>
+ <div class="res" data-res></div>
+ ${l.fixed?'':'<div class="pb" data-pb></div>'}
+ <details><summary>Preço, custos, pessoas e equipamentos</summary>
+ <div class="f">
+ <label>Preço (R$)${inp('',l.p,0.5,'data-k="p"')}</label><label>CMV (%)${inp('',l.cmv,1,'data-k="cmv"')}</label>
+ <label>Embalagem (R$/un)${inp('',l.emb,0.1,'data-k="emb"')}</label><label>Dias de venda/mês${inp('',l.dias,1,'data-k="dias"')}</label>
+ <label>% vendido no iFood${inp('',l.app,5,'data-k="app"')}</label><label>Preço no app (+%)${inp('',l.mk,1,'data-k="mk"')}</label>
+ ${l.fixed?'':`<label>Outros custos (% da venda)${inp('',l.out,1,'data-k="out"')}</label><label>Já vendia (base)${inp('',l.base,1,'data-k="base"')}</label>
+ <label>Pessoas a mais${inp('',l.staff,1,'data-k="staff"')}</label>`}
+ </div>
+ ${l.fixed?'':['opex','capex'].map(t=>`<p style="margin:14px 0 0;font-weight:600">${t==='opex'?'Custo operacional a mais (R$/mês)':'Equipamentos e implantação (R$, uma vez)'}</p>
+ <div class="items">${l[t].map((x,j)=>`<div class="it"><input type="text" value="${esc(x[0])}" data-t="${t}" data-j="${j}" data-f="0" aria-label="Item"><input type="number" value="${esc(x[1])}" step="100" data-t="${t}" data-j="${j}" data-f="1" aria-label="Valor"><button data-del="${t}" data-j="${j}" aria-label="Remover item">×</button></div>`).join('')}
+ <button data-add="${t}">+ item</button></div>`).join('')}
+ </details></article>`).join('')}
+function renderBase(){const g=S.g;const F=[['Cessão do térreo','ces'],['Cessão hoje (R$)','cesH'],['Cessão renegociada (R$)','cesR'],['Folha da fase 1 (R$)','folha'],['Pró-labore (R$)','pro'],['Contas e serviços (R$)','contas'],['Investimento de abertura (R$)','inv'],['Lucro que define um bom negócio (R$/mês)','alvo'],['Custo de cada pessoa a mais (R$)','sc'],['Imposto (%)','imp'],['Cartão/PIX/voucher (%)','cart'],['Comissão do iFood (%)','com']];
+ document.getElementById('basef').innerHTML=F.map(([t,id])=>id==='ces'?`<label>${t}<select data-g="ces"><option value="reneg" ${g.ces==='reneg'?'selected':''}>Renegociada</option><option value="hoje" ${g.ces==='hoje'?'selected':''}>Como está hoje</option></select></label>`:`<label>${t}${inp('',g[id],id==='imp'||id==='cart'||id==='com'?0.1:100,`data-g="${id}"`)}</label>`).join('')}
+function update(){const R=calc(),g=S.g;
+ document.getElementById('title').textContent=`${k(R.rec)} de receita, ${k(R.eb)} de lucro por mês`;
+ const pt=R.eb>=g.alvo?'acima':'abaixo';
+ document.getElementById('kpis').innerHTML=[[k(R.rec),'receita por mês'],[`<span class="${R.eb>=0?'pos':'neg'}">${k(R.eb)}</span>`,`lucro operacional (${R.rec?(R.eb/R.rec*100).toFixed(1).replace('.',',').replace('-','−'):0}%)`],[k(R.eb-g.alvo),`${pt} da meta de ${k(g.alvo)}`],[pbTxt(R.pbT),`payback de ${k(R.cap)} investidos`]].map(([a,b])=>`<div class="kpi"><b>${a}</b><span>${b}</span></div>`).join('');
+ const tgt=R.fix+R.ext+g.alvo,mx=Math.max(R.rec,tgt,R.fix+R.ext)*1.04;
+ const side=f=>f>.6?'r':f<.3?'l':'';const mx2=Math.max(R.con,tgt)*1.1;const segs=(key,M=mx)=>R.rows.map(r=>{const v=r[key],w=v/M*100;return w>0?`<div class="seg" style="width:${w}%;background:${col(r.l)}" title="${esc(r.l.n)}: ${brl(v)}">${w>7?k(v):''}</div>`:''}).join('');
+ document.getElementById('bars').innerHTML=`
+ <div class="bar"><div class="lab"><span>Receita</span><b>${brl(R.rec)}</b></div><div class="track"><div class="segs">${segs('r')}</div></div></div>
+ <div class="bar m"><div class="lab"><span>Margem que sobra depois de CMV, impostos, cartão e iFood</span><b>${brl(R.con)}</b></div><div class="track"><div class="segs">${segs('cm',mx2)}</div>
+ <div class="mark ${side((R.fix+R.ext)/mx2)}" style="left:${(R.fix+R.ext)/mx2*100}%"><i>custos fixos + pessoas novas ${k(R.fix+R.ext)}</i></div>
+ <div class="mark d ${side(tgt/mx2)}" style="left:${tgt/mx2*100}%"><i>+ meta de lucro ${k(tgt)}</i></div></div></div>`;
+ document.getElementById('legend').innerHTML=R.rows.map(r=>`<span style="--c:${col(r.l)}">${esc(r.l.n)}: ${num(r.v)} ${esc(r.l.u)}</span>`).join('');
+ document.querySelectorAll('#lines .card').forEach(c=>{const r=R.rows[+c.dataset.ix],l=r.l;
+  c.querySelector('[data-res]').innerHTML=[['Receita',brl(r.r)],['Margem/unidade',brl(r.u).replace(/R\$ (\d+)$/,'R$ $1')+(r.u<10?'':'')],['Margem do mês',brl(r.cm)],...(l.fixed?[['% da receita',(R.rec?r.r/R.rec*100:0).toFixed(0)+'%']]:[['Custo novo/mês',brl(r.ox)],['Equipamentos',brl(r.cx)],['Lucro a mais/mês',`<span class="${r.inc>=0?'pos':'neg'}">${brl(r.inc)}</span>`]])].map(([a,b])=>`<div><span>${a}</span><b>${b}</b></div>`).join('');
+  c.querySelector('[data-res] div:nth-child(2) b').textContent='R$ '+r.u.toFixed(2).replace('.',',');
+  const pb=c.querySelector('[data-pb]');if(pb)pb.innerHTML=l.on?`Payback: <b>${pbTxt(r.pb)}</b><br>Empata com ${num(Math.ceil(r.be))} ${esc(l.u)} · paga em 12 meses com ${num(Math.ceil(r.b12))}`:'Ação desligada: conta só o que a Oca já vendia.'});
+ const T=document.getElementById('sum');
+ T.innerHTML=`<thead><tr><th>Linha</th><th>Volume</th><th>Receita/mês</th><th>Lucro a mais/mês</th><th>Equipamentos</th><th>Payback</th><th>Empata</th><th>Paga em 12 meses</th></tr></thead><tbody>${R.rows.map(r=>`<tr><td>${esc(r.l.n)}</td><td>${num(r.v)}</td><td>${brl(r.r)}</td><td class="${r.inc==null?'':r.inc>=0?'pos':'neg'}">${r.inc==null?'base':brl(r.inc)}</td><td>${r.l.fixed?brl(g.inv):brl(r.cx)}</td><td>${r.l.fixed?'':r.l.on?pbTxt(r.pb):'desligada'}</td><td>${r.be==null||!r.l.on?'':num(Math.ceil(r.be))}</td><td>${r.b12==null||!r.l.on?'':num(Math.ceil(r.b12))}</td></tr>`).join('')}</tbody>
+ <tfoot><tr><td>Casa inteira</td><td></td><td>${brl(R.rec)}</td><td class="${R.eb>=0?'pos':'neg'}">${brl(R.eb)}</td><td>${brl(R.cap)}</td><td>${pbTxt(R.pbT)}</td><td></td><td></td></tr></tfoot>`;
+ document.querySelectorAll('#presets button').forEach(b=>b.classList.toggle('on',b.dataset.p===S.pre));save()}
+document.getElementById('presets').innerHTML=Object.keys(PRE).map(p=>`<button data-p="${esc(p)}">${esc(p)}</button>`).join('');
+document.getElementById('presets').addEventListener('click',e=>{const p=e.target.dataset.p;if(!p)return;const P=PRE[p];
+ S.L.forEach(l=>{const x=P[l.id];l.vol=x[0];l.staff=x[1];l.on=x[2]});S.g.ces=P.ces||'reneg';S.pre=p;renderLines();renderBase();update()});
+const L=document.getElementById('lines');
+L.addEventListener('input',e=>{const c=e.target.closest('.card');if(!c)return;const l=S.L[+c.dataset.ix],t=e.target;
+ if(t.dataset.k){const v=t.type==='checkbox'?t.checked:+t.value;l[t.dataset.k]=v;S.pre=null;
+  if(t.dataset.k==='vol')c.querySelectorAll('[data-k="vol"]').forEach(x=>{if(x!==t)x.value=v})}
+ else if(t.dataset.t){l[t.dataset.t][+t.dataset.j][+t.dataset.f]=t.dataset.f==='1'?+t.value:t.value}
+ update()});
+L.addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return;const l=S.L[+c.dataset.ix],t=e.target;
+ if(t.dataset.add){l[t.dataset.add].push(['Novo item',0])}else if(t.dataset.del){l[t.dataset.del].splice(+t.dataset.j,1)}else return;
+ const open=c.querySelector('details').open;renderLines();L.querySelector(`[data-ix="${c.dataset.ix}"] details`).open=open;update()});
+document.getElementById('basef').addEventListener('input',e=>{const t=e.target,id=t.dataset.g;if(!id)return;S.g[id]=id==='ces'?t.value:+t.value;update()});
+document.getElementById('copy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(JSON.stringify(S));e.target.textContent='Copiado'}catch(x){document.getElementById('paste').value=JSON.stringify(S);document.querySelector('details:last-of-type').open=true;e.target.textContent='Selecione o texto abaixo'}});
+document.getElementById('load').addEventListener('click',()=>{try{const x=JSON.parse(document.getElementById('paste').value);if(!x.L||!x.g)throw 0;S=x;renderLines();renderBase();update();document.getElementById('msg').textContent='Cenário carregado.'}catch(e){document.getElementById('msg').textContent='Texto não reconhecido.'}});
+document.getElementById('reset').addEventListener('click',()=>{S=structuredClone(DEF);S.pre='Bom negócio';renderLines();renderBase();update()});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{renderLines();update()});
+new MutationObserver(()=>{renderLines();update()}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+if(!S.pre&&S.pre!==null)S.pre='Bom negócio';
+renderLines();renderBase();update();
+}
+</script></body></html>
