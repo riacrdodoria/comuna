@@ -37,7 +37,7 @@ Observação: com abr–mai tratados como venda real, os três meses atípicos d
 
 ## Linha do tempo
 
-1. **Dez/24 a set/25:** de 150 a 185 cupons por dia útil. O quilo sobe 10% (R$ 78,45 → 86,50 em mai/25), e o volume aguenta.
+1. **Dez/24 a set/25:** de 150 a 185 cupons por dia útil. O quilo sobe 10% (R$ 78,45 → 86,50 em mai/25), e o volume aguenta. **O pico de mar/25 (R$ 150 mil) foi um evento**, não movimento orgânico: a Octagon (produtora do evento da Red Bull) ficou o mês todo em Curitiba e fechou os almoços de toda a equipe por ~3 semanas (café por conta deles também). Tirando o evento, março teria ficado em ~R$ 115 mil, como os meses em volta — ou seja, **~R$ 35 mil (¼ do mês) foi a Octagon** (Bruna, 08/12). Parte de abr/25 também teve o evento, mas não aparece no total (abr/25 ficou no nível normal).
 2. **Out–nov/25:** degrau para cerca de 130 cupons/dia, sem mudança de preço. Os cafés vendidos por dia caem de ~45 para 27. É aqui que o café e a tarde quebram — **coincide com My Side (set/25), Uber e Frenet (out/25) saindo do prédio** (ver seção da causa).
 3. **Abr–mai/26:** venda registrada baixa por causa dos estornos em lote. Confirmados como venda real pelo Ricardinho, abril e maio voltam ao patamar normal (ver seção "Confirmado pelo Ricardinho").
 4. **Jun–nov/26:** cerca de 130 cupons/dia. Os dias fracos de set/26 ficam em volta do feriado de 7/09.
