@@ -76,34 +76,51 @@ As cadeiras podem ser misturadas: cada ambiente do concept book ganha um modelo,
 
 ### Lote do Rebouças (visitado em 10/12 por Ricardo e Ricardinho)
 
-É o mesmo vendedor do anúncio nº 1 da lista abaixo ([OLX](https://www.olx.com.br/vi/1557498183)). É um terceiro desmobilizando o próprio restaurante, sem ligação com a Oca, então não traz risco de sucessão. Total pedido: **R$ 16.550**, mais a bancada de 1,90 m (preço a confirmar).
+Um único vendedor, desmobilizando o próprio restaurante, com três anúncios: [mesas, cadeiras e fornos](https://www.olx.com.br/vi/1557498183), [inox e refrigeração](https://www.olx.com.br/vi/1558959510) e [fogão, fritadeira e balcões](https://www.olx.com.br/vi/1557548017). Não tem ligação com a Oca, então não traz risco de sucessão.
 
-| Item do lote | Preço pedido | Cobre na planilha | Comparação com o garimpo | Avaliação |
+Duas correções em relação ao que foi anotado na visita:
+- A **"câmara fria" de R$ 3.200 é uma geladeira inox de 4 portas, 800 L, 220 V**. Ela cobre uma das duas geladeiras (C09), não a câmara. A câmara do ponto continua como "verificar".
+- A **"bancada de 1,90"** é uma mesa com **pia de 2 cubas**, inox, 1,90 x 0,80, por **R$ 1.200** (C13).
+
+| Item | Preço | Cobre na planilha | Comparação com o garimpo | Avaliação |
 |---|---:|---|---|---|
-| 22 mesas + 70 cadeiras | R$ 5.000 | S01 e S02 (Cantina inteira) e sobram 5 mesas | R$ 71 por lugar. Outros lotes vistos: R$ 166 a R$ 212 por lugar | Ótimo preço |
-| 3 bancadas inox 1,50 x 0,60 | R$ 2.000 | C12 (3 de 4) | Mesas inox avulsas de R$ 450 a R$ 1.450 | Justo |
-| Bancada inox 1,90 m | a confirmar | C12 (a 4ª) | | Confirmar preço |
-| Prateleira inox | R$ 500 | C14 (1 de 6) | Estantes de aço de R$ 225 a R$ 340; inox de R$ 1.000 a R$ 1.400 | Justo |
-| Forno elétrico de convecção | R$ 1.000 | C04 | Forno turbo a gás visto por R$ 5.410 | Bom. Conferir voltagem (trifásico?) |
-| Forno a gás (Venâncio guilhotina) | R$ 1.300 | C25 (novo) | Venâncio Roma visto por R$ 2.100 | Bom. Com os dois fornos, o combinado pode esperar |
-| Fogão | R$ 650 | C01 | Fogões industriais de R$ 300 a R$ 3.790 | Justo. Confirmar bocas e pressão |
-| Fritadeira elétrica | R$ 700 | C06 | R$ 350 a R$ 1.250 | Justo |
-| Freezer 150 L | R$ 900 | C10 (parcial) | Freezers de 2 portas e 400 a 550 L de R$ 1.000 a R$ 2.200 | Caro para o tamanho. Tirar do lote ou pedir R$ 500 |
-| Câmara fria | R$ 3.200 | C11 | Câmaras usadas de R$ 9 mil a R$ 16 mil | Muito barato. Medir, testar e somar desmontagem e montagem (C26, cerca de R$ 2 mil) |
-| Balcão de caixa inox | R$ 700 | S10 (novo) | | Útil na saída do buffet |
-| Balcão de apoio (micro-ondas) | R$ 600 | C24 (novo) | | Opcional |
+| 22 mesas + 70 cadeiras | R$ 5.000 | S01 e S02 (Cantina inteira) e sobram 5 mesas | R$ 71 por lugar. Outros lotes: R$ 166 a R$ 212 | Ótimo |
+| Geladeira inox 4 portas 800 L 220 V | R$ 3.200 | C09 (1 de 2) | R$ 2.100 a R$ 5.000 | Justo. Testar temperatura por 2 h |
+| 4 bancadas de serviço inox 1,50 | R$ 2.000 | C12 (todas) | Mesas inox avulsas de R$ 450 a R$ 1.450 | Bom. Um anúncio fala em 3 por R$ 1.500: confirmar |
+| Mesa com pia 2 cubas 1,90 x 0,80 | R$ 1.200 | C13 (1 de 2) | Pias industriais de R$ 520 a R$ 2.890 | Justo |
+| Forno a gás Venâncio guilhotina | R$ 1.300 | C25 | Venâncio Roma a R$ 2.100 | Bom |
+| Forno elétrico de convecção Progás | R$ 1.000 | C04 | Forno turbo a gás a R$ 5.410 | Bom. Conferir voltagem |
+| Fogão industrial 6 bocas | R$ 650 | C01 | R$ 300 a R$ 3.790 | Bom. Conferir pressão e gás |
+| Fritadeira elétrica água e óleo | R$ 700 | C06 | R$ 350 a R$ 1.250 | Justo |
+| Prateleira inox 5 níveis 0,80 | R$ 500 | C14 | Estantes inox de R$ 1.000 a R$ 1.400 | Bom |
+| Balcão de caixa inox com gaveta | R$ 700 | S10 | | Útil na saída do buffet |
+| Balcão de apoio inox (micro-ondas) | R$ 600 | C24 | | Opcional |
+| Freezer horizontal Midea 150 L (visto na visita, fora dos anúncios) | R$ 900 | C10 (parcial) | Freezers de 400 a 550 L de R$ 1.000 a R$ 2.200 | Parece quase novo, mas é pequeno para estoque. Serve no café; senão, tirar ou pedir R$ 600 |
+| **Itens que o Ricardo anotou + a pia** | **R$ 17.750** | | | |
+| Prateleira inox 4 níveis 2,00 x 1,80 | R$ 1.300 | C14 | | Vale levar: estoque seco |
+| Bancada inox 2 níveis 2,00 x 0,80 | R$ 800 | C12 (extra) | | Opcional |
+| Coifa inox 3,00 x 1,00 | R$ 2.000 | C08 | Coifa nova: R$ 8 mil a R$ 20 mil | Só se a coifa do ponto sair |
+| Coifa inox 1,50 | R$ 500 | C08 | | Pequena para a linha de cocção |
 
-O anúncio original também tinha **uma coifa inox de 1,50 m por R$ 500**, que não apareceu na lista da visita. Vale perguntar: se a coifa do ponto sair, ela resolve o item C08.
+**O que as fotos mostram** ([pasta de fotos](fotos-lote-reboucas/), 16 fotos de 10/12):
+- **Salão:** mesas quadradas de madeira escura com pé central e cadeiras de madeira com assento estofado cinza. Estão inteiras e com estilo uniforme, combinando com a paleta madeira da Cantina. Conferir o tecido dos assentos de perto: se estiver manchado, reestofar sai por cerca de R$ 40 a R$ 60 por cadeira.
+- **Inox:** bancadas, pia de 2 cubas e prateleiras em bom estado, sem amassados visíveis. Só precisam de limpeza pesada.
+- **Geladeira de 4 portas:** inox, inteira, com as portas alinhadas. Testar se segura 2 a 5 °C por 2 horas antes de pagar.
+- **Fogão de 6 bocas:** estrutura pintada (não é inox) e grelhas de ferro fundido. É robusto. Conferir se os registros abrem e fecham e se é de alta ou baixa pressão.
+- **Forno Venâncio de guilhotina:** usado, com gordura acumulada. Pedir para acender. Ao lado dele há um **fogareiro de 2 bocas** que não está nos anúncios: pedir para incluir (é o item C02).
+- **Forno de convecção Progás:** modelo de bancada, menor do que parece no anúncio. Serve para assados e gratinados, não substitui um combinado. Ele está apoiado num **carrinho esqueleteiro de assadeiras** que também vale pedir no lote.
+- **Itens nas fotos que não estão nos anúncios:** um balcão com vitrine de vidro e estrutura inox (foto 5570) e um armário inox com tampo de granito (foto 5568). Perguntar o preço: podem servir de vitrine e apoio no café.
+- **Coifa:** aparece instalada sobre a linha de cocção. Se for levar, a desmontagem e a remontagem com o duto precisam de serralheiro.
 
-**Negociação sugerida:** oferecer cerca de R$ 14 mil pelo lote inteiro, com pagamento à vista e retirada de tudo de uma vez, tirando o freezer de 150 L. Antes de pagar: ligar a câmara fria, o freezer e os fornos (seção 5).
+**Negociação sugerida:** levar os R$ 17.750 + a prateleira de 4 níveis (R$ 19.050 pedidos), sem o freezer de 150 L (R$ 18.150), e oferecer **cerca de R$ 15.500** à vista com retirada de tudo de uma vez. A coifa de 3 m fica reservada até a vistoria do ponto.
 
-**O que o lote não cobre:** ele resolve o salão da Cantina e cerca de metade da cozinha quente. Para o soft opening ainda faltam:
-- **Cozinha:** 2 geladeiras de 4 portas, 1 freezer grande, 2 pias industriais, chapa ou char broiler, caldeirões e fogareiro, processador, liquidificador, cubas GN, panelas e utensílios, estantes, conversão para gás natural e coifa (se a do ponto sair).
+**O que o lote não cobre** no soft opening:
+- **Cozinha:** 1 geladeira de 4 portas, 1 freezer grande, 1 pia, chapa ou char broiler, caldeirões e fogareiro, processador, liquidificador, cubas GN, panelas e utensílios, 4 estantes de aço e conversão para gás natural.
 - **Buffet inteiro:** 2 balcões quentes, 1 refrigerado, 1 de sobremesas, 2 balanças de self-service e louças.
-- **Salão:** cadeiras e mesas coletivas da Mesa Grande. As 5 mesas que sobram do lote ajudam.
+- **Salão:** cadeiras e mesas coletivas da Mesa Grande. As 5 mesas que sobram ajudam.
 - **Pátio e café**, se entrarem na abertura.
 
-Com o lote, o P0 a preço alvo fica em cerca de **R$ 105 mil** (R$ 94 mil sem o café externo). Ele entra acima do teto de R$ 100 mil porque agora inclui a montagem da câmara, o frete e os três itens novos. Para voltar ao teto, as alavancas da seção 3 continuam valendo.
+Com o lote, o P0 a preço alvo fica em cerca de **R$ 103 mil** (R$ 92 mil sem o café externo). Ricardinho disse que o lote "quase completa a cozinha". Na conta, ele cobre cerca de 60% da cozinha, mas nada do buffet. O buffet (cerca de R$ 30 mil) é agora a maior lacuna.
 
 ### 4.0 Garimpo em andamento (anúncios vistos em 05/12)
 
