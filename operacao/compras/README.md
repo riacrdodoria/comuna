@@ -74,6 +74,37 @@ As cadeiras podem ser misturadas: cada ambiente do concept book ganha um modelo,
 | Varanda | Lounge | 6 poltronas | Poltronas de brechó | Poltronas de imbuia restauradas (Guabirotuba) |
 | Casa | Área posterior, 47 m² | 12 a 16 | Estofadas, sala de reunião (P1) | A buscar |
 
+### Lote do Rebouças (visitado em 10/12 por Ricardo e Ricardinho)
+
+É o mesmo vendedor do anúncio nº 1 da lista abaixo ([OLX](https://www.olx.com.br/vi/1557498183)). É um terceiro desmobilizando o próprio restaurante, sem ligação com a Oca, então não traz risco de sucessão. Total pedido: **R$ 16.550**, mais a bancada de 1,90 m (preço a confirmar).
+
+| Item do lote | Preço pedido | Cobre na planilha | Comparação com o garimpo | Avaliação |
+|---|---:|---|---|---|
+| 22 mesas + 70 cadeiras | R$ 5.000 | S01 e S02 (Cantina inteira) e sobram 5 mesas | R$ 71 por lugar. Outros lotes vistos: R$ 166 a R$ 212 por lugar | Ótimo preço |
+| 3 bancadas inox 1,50 x 0,60 | R$ 2.000 | C12 (3 de 4) | Mesas inox avulsas de R$ 450 a R$ 1.450 | Justo |
+| Bancada inox 1,90 m | a confirmar | C12 (a 4ª) | | Confirmar preço |
+| Prateleira inox | R$ 500 | C14 (1 de 6) | Estantes de aço de R$ 225 a R$ 340; inox de R$ 1.000 a R$ 1.400 | Justo |
+| Forno elétrico de convecção | R$ 1.000 | C04 | Forno turbo a gás visto por R$ 5.410 | Bom. Conferir voltagem (trifásico?) |
+| Forno a gás (Venâncio guilhotina) | R$ 1.300 | C25 (novo) | Venâncio Roma visto por R$ 2.100 | Bom. Com os dois fornos, o combinado pode esperar |
+| Fogão | R$ 650 | C01 | Fogões industriais de R$ 300 a R$ 3.790 | Justo. Confirmar bocas e pressão |
+| Fritadeira elétrica | R$ 700 | C06 | R$ 350 a R$ 1.250 | Justo |
+| Freezer 150 L | R$ 900 | C10 (parcial) | Freezers de 2 portas e 400 a 550 L de R$ 1.000 a R$ 2.200 | Caro para o tamanho. Tirar do lote ou pedir R$ 500 |
+| Câmara fria | R$ 3.200 | C11 | Câmaras usadas de R$ 9 mil a R$ 16 mil | Muito barato. Medir, testar e somar desmontagem e montagem (C26, cerca de R$ 2 mil) |
+| Balcão de caixa inox | R$ 700 | S10 (novo) | | Útil na saída do buffet |
+| Balcão de apoio (micro-ondas) | R$ 600 | C24 (novo) | | Opcional |
+
+O anúncio original também tinha **uma coifa inox de 1,50 m por R$ 500**, que não apareceu na lista da visita. Vale perguntar: se a coifa do ponto sair, ela resolve o item C08.
+
+**Negociação sugerida:** oferecer cerca de R$ 14 mil pelo lote inteiro, com pagamento à vista e retirada de tudo de uma vez, tirando o freezer de 150 L. Antes de pagar: ligar a câmara fria, o freezer e os fornos (seção 5).
+
+**O que o lote não cobre:** ele resolve o salão da Cantina e cerca de metade da cozinha quente. Para o soft opening ainda faltam:
+- **Cozinha:** 2 geladeiras de 4 portas, 1 freezer grande, 2 pias industriais, chapa ou char broiler, caldeirões e fogareiro, processador, liquidificador, cubas GN, panelas e utensílios, estantes, conversão para gás natural e coifa (se a do ponto sair).
+- **Buffet inteiro:** 2 balcões quentes, 1 refrigerado, 1 de sobremesas, 2 balanças de self-service e louças.
+- **Salão:** cadeiras e mesas coletivas da Mesa Grande. As 5 mesas que sobram do lote ajudam.
+- **Pátio e café**, se entrarem na abertura.
+
+Com o lote, o P0 a preço alvo fica em cerca de **R$ 105 mil** (R$ 94 mil sem o café externo). Ele entra acima do teto de R$ 100 mil porque agora inclui a montagem da câmara, o frete e os três itens novos. Para voltar ao teto, as alavancas da seção 3 continuam valendo.
+
 ### 4.0 Garimpo em andamento (anúncios vistos em 05/12)
 
 Lista completa com 68 anúncios em [`garimpo-olx.csv`](garimpo-olx.csv) e na aba Garimpo OLX da planilha. Os primeiros contatos:
