@@ -1,18 +1,18 @@
 id;area;item;especificacao;qtd;prioridade;origem_preferida;usado_min_un;usado_max_un;preco_alvo_un;novo_ref_un;status;observacoes
-C01;Cozinha;Fogão industrial 6 bocas;Alta pressão, com forno, inox;1;P0;Inventário > usado;800;3800;1500;6900;Comprar;OLX Curitiba dez/26: R$ 800 a R$ 3.790 usado, R$ 6.900 novo. Conferir tipo de gás (GLP ou natural) e se a rede é alta ou baixa pressão
+C01;Cozinha;Fogão industrial 6 bocas;Alta pressão, com forno, inox;1;P0;Inventário > usado;800;3800;650;6900;Negociando (lote Rebouças);Lote do Rebouças: fogão industrial 6 bocas (R$ 650, anúncio 1557548017). Converter para gás natural se for o caso
 C02;Cozinha;Fogão auxiliar 2 a 4 bocas / fogareiro;Alta pressão, para caldeirões;1;P0;Inventário > usado;400;1500;300;2500;Comprar;Panelões de arroz e feijão do buffet
 C03;Cozinha;Forno combinado 6 a 10 GN;Gás ou elétrico trifásico;1;P1;Usado;7500;25000;9000;45000;Comprar;OLX Grande Curitiba dez/26: R$ 7.500 (SJP), R$ 10.900 (Hobart). Se não houver, abrir com forno turbo e comprar depois. Exige técnico para teste e ponto de água/esgoto
-C04;Cozinha;Forno turbo / convector (alternativa ao combinado);A gás, 4 a 5 assadeiras;1;P0;Usado;2000;6000;2500;9000;Comprar;Só se não houver combinado
+C04;Cozinha;Forno turbo / convector (alternativa ao combinado);A gás, 4 a 5 assadeiras;1;P0;Usado;2000;6000;1000;9000;Negociando (lote Rebouças);Lote do Rebouças visitado em 10/12: Forno elétrico de convecção (R$ 1.000). Conferir voltagem e se é trifásico
 C05;Cozinha;Chapa / char broiler;Gás, 80 a 100 cm;1;P0;Inventário > usado;800;2500;1500;4000;Comprar;Grelhados do buffet
-C06;Cozinha;Fritadeira 2 cubas;Gás ou elétrica;1;P0;Inventário > usado;800;2500;700;4000;Comprar;
+C06;Cozinha;Fritadeira 2 cubas;Gás ou elétrica;1;P0;Inventário > usado;800;2500;700;4000;Negociando (lote Rebouças);"Lote do Rebouças: fritadeira elétrica água e óleo (R$ 700). Aparece em dois anúncios do mesmo vendedor; é uma só"
 C07;Cozinha;Caldeirão / panela industrial 50 a 100 L;Inox, alumínio grosso;2;P0;Inventário > usado;600;2000;400;3500;Comprar;
-C08;Cozinha;Coifa e exaustor;Existente;1;P0;Manter + manutenção;1500;4000;1500;15000;Verificar (instalação fixa, pode ficar);Se a coifa for instalação do imóvel e ficar: limpeza, laudo e manutenção. Se sair: coifa inox usada sai de R$ 500 a R$ 1.750 na OLX, mais instalação e duto. Item crítico de licença
-C09;Cozinha;Geladeira industrial 4 portas;Inox;2;P0;Inventário > usado;3000;6000;2500;9500;Comprar;Teste de temperatura de 2 h antes de pagar
-C10;Cozinha;Freezer horizontal 2 portas;400 a 500 L;2;P0;Inventário > usado;1000;2500;1800;4000;Comprar;Leilões de supermercado costumam ter lotes
-C11;Cozinha;Câmara fria (resfriados e congelados);Existente;1;P0;Manter + manutenção;1000;3000;1500;25000;Verificar (instalação fixa, pode ficar);Se ficar: manutenção e gás. Se sair: câmaras usadas de R$ 9 mil a R$ 16 mil na OLX, ou substituir por geladeiras e freezers extras no início
-C12;Cozinha;Mesa de inox com prateleira;1,90 m, inox 304 de preferência;4;P0;Inventário > usado;500;1200;600;1800;Comprar;
-C13;Cozinha;Pia / cuba industrial inox;Cuba grande, com ducha de pré-lavagem;2;P0;Inventário > usado;600;1500;900;2500;Comprar;
-C14;Cozinha;Estantes de estoque;Aço ou aramado, 4 a 5 níveis;6;P0;Usado;300;900;250;1200;Comprar;Lojas de escritório e mercados fechando
+C08;Cozinha;Coifa e exaustor;Existente;1;P0;Manter + manutenção;1500;4000;2000;15000;Verificar (coifa do ponto pode ficar);"Lote do Rebouças tem duas coifas inox: 1,50 m (R$ 500) e 3,00 x 1,00 (R$ 2.000). Só comprar se a coifa do ponto sair; medir a área do fogão"
+C09;Cozinha;Geladeira industrial 4 portas;Inox;2;P0;Inventário > usado;3000;6000;2850.0;9500;Negociando (lote Rebouças);"Lote do Rebouças, anúncio 1558959510 (inox e refrigeração): 1 ""câmara fria"" de 800 L, inox, 4 portas, 220 V (R$ 3.200), que na verdade é uma geladeira de 4 portas. A 2ª geladeira ainda falta (R$ 2.500)"
+C10;Cozinha;Freezer horizontal 2 portas;400 a 500 L;2;P0;Inventário > usado;1000;2500;1350;4000;Negociando (lote Rebouças);Lote do Rebouças visitado em 10/12: 1 freezer de 150 L do lote (R$ 900, pequeno) + 1 freezer horizontal grande a comprar (R$ 1.800)
+C11;Cozinha;Câmara fria (resfriados e congelados);Existente;1;P0;Manter + manutenção;1000;3000;1500;25000;Verificar (instalação fixa, pode ficar);O item do lote chamado de câmara fria é uma geladeira de 4 portas (ver C09). Se a câmara do ponto sair, câmaras usadas custam de R$ 9 mil a R$ 16 mil na OLX
+C12;Cozinha;Mesa de inox com prateleira;1,90 m, inox 304 de preferência;4;P0;Inventário > usado;500;1200;500;1800;Negociando (lote Rebouças);"Lote do Rebouças (lista fechada na visita): bancada inox 1,90 + 3 bancadas inox 1,50 x 0,60 por R$ 2.000. Opcional: bancada inox 2 níveis 2,00 x 0,80 (R$ 800)"
+C13;Cozinha;Pia / cuba industrial inox;Cuba grande, com ducha de pré-lavagem;2;P0;Inventário > usado;600;1500;1050.0;2500;A buscar;Fora da lista fechada na visita. Opção: o mesmo vendedor do Rebouças tem mesa com pia de 2 cubas 1,90 x 0,80 por R$ 1.200 (anúncio 1558959510), vale pedir no lote. Outras: R$ 520 a R$ 880 no garimpo
+C14;Cozinha;Estantes de estoque;Aço ou aramado, 4 a 5 níveis;6;P0;Usado;300;900;466.67;1200;Negociando (lote Rebouças);Lote do Rebouças: prateleira inox 5 níveis 0,80 x 0,80 (R$ 500) + prateleira inox 4 níveis 2,00 x 1,80 x 0,60 (R$ 1.300) + 4 estantes de aço a comprar (R$ 250)
 C15;Cozinha;Lava-louças de capota;Industrial;1;P1;Usado;8000;20000;12000;35000;Comprar;Para 300 refeições/dia faz muita diferença. Precisa de ponto elétrico trifásico e água quente
 C16;Cozinha;Processador / cortador de legumes industrial;Com discos;1;P0;Usado;1500;4000;1500;6000;Comprar;
 C17;Cozinha;Liquidificador industrial;4 a 8 L;1;P0;Usado;600;1500;600;2500;Comprar;
@@ -28,8 +28,8 @@ B03;Buffet;Balcão neutro / sobremesas refrigerado;;1;P0;Inventário > usado;200
 B04;Buffet;Balança de self-service integrada ao PDV;Homologada pelo Inmetro, com selo do IPEM;2;P0;Novo;800;2000;2500;3500;Comprar;Comprar nova ou usada só com selo de verificação válido. Precisa conversar com o sistema que for contratado
 B05;Buffet;Aquecedor de pratos;;1;P1;Usado;1500;3000;2000;4500;Comprar;
 B06;Buffet;Louças, pratos, talheres e copos;Para 250 lugares + reposição;1;P0;Novo;8000;8000;8000;8000;"Comprar (louças sem confirmação; considerar reposição total)";Orçamento do concept book. O que ficar do anterior reduz
-S01;Salão · Cantina;Cadeiras da Cantina;Salão frontal (134 m², cerca de 68 lugares). Madeira ou bistrô, um modelo para o ambiente;68;P0;Lote usado;80;200;120;350;Verificar no inventário;Lote do Rebouças (70 cadeiras + 22 mesas) cobre a Cantina inteira
-S02;Salão · Cantina;Mesas da Cantina;2 e 4 lugares;17;P0;Lote usado;150;500;300;900;Verificar no inventário;Idem lote do Rebouças
+S01;Salão · Cantina;Cadeiras da Cantina;Salão frontal (134 m², cerca de 68 lugares). Madeira ou bistrô, um modelo para o ambiente;68;P0;Lote usado;80;200;51.47;350;Negociando (lote Rebouças);Lote do Rebouças visitado em 10/12: 70 cadeiras do lote (R$ 5.000 com as 22 mesas)
+S02;Salão · Cantina;Mesas da Cantina;2 e 4 lugares;17;P0;Lote usado;150;500;88.24;900;Negociando (lote Rebouças);Lote do Rebouças visitado em 10/12: 22 mesas do lote (5 sobram para a Mesa Grande)
 S07;Salão · Mesa Grande;Cadeiras ou bancos da Mesa Grande;Área intermediária (53 m², cerca de 40 lugares). Outro modelo, ex.: Tiffany de ferro ou madeira escura;40;P0;Lote usado;75;200;120;350;Verificar no inventário;Candidatos: 70 Tiffany de ferro (SJP) ou lote de madeira escura do Sítio Cercado
 S03;Salão · Mesa Grande;Mesas coletivas;3 a 4 m, madeira maciça ou de demolição (ou mesas comuns unidas no início);3;P0;Garimpo ou marcenaria;900;5000;2000;8000;Comprar;Mesa rústica maciça vista a R$ 2.600 (Pinheirinho)
 S04;Salão · Varanda;Poltronas e sofás (Varanda);Brechó;6;P1;Brechó / usado;200;800;400;2000;Comprar;
@@ -57,3 +57,7 @@ D03;Dark kitchen e marmitas;Freezer de estoque de congelados;Vertical ou horizon
 D04;Dark kitchen e marmitas;Balança etiquetadora;Com rótulo nutricional;1;P2;Novo;1500;3500;2500;3500;Comprar;Rotulagem obrigatória para marmita congelada vendida embalada
 D05;Dark kitchen e marmitas;Embaladora a vácuo;;1;P2;Usado;2000;6000;4000;8000;Comprar;
 D06;Dark kitchen e marmitas;Mesa inox e estante dedicadas;;2;P2;Usado;500;1200;700;1800;Comprar;
+C24;Cozinha;Balcão de apoio inox (micro-ondas);Do lote do Rebouças;1;P0;Lote usado;600;600;600;;Negociando (lote Rebouças);Lote do Rebouças visitado em 10/12
+C25;Cozinha;Forno a gás (segundo forno);Venâncio tipo guilhotina, do lote do Rebouças;1;P0;Lote usado;1300;1300;1300;;Negociando (lote Rebouças);Com o forno de convecção, cobre o forno do soft opening. O combinado (C03) pode ficar para depois
+S10;Salão · geral;Balcão de caixa inox;Do lote do Rebouças, para a saída do buffet;1;P0;Lote usado;700;700;700;;Negociando (lote Rebouças);Lote do Rebouças visitado em 10/12
+L01;Logística;Frete do lote do Rebouças;Caminhão e ajudantes, uma viagem;1;P0;Serviço;800;800;800;;Cotar;Estimativa

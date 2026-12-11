@@ -74,6 +74,54 @@ As cadeiras podem ser misturadas: cada ambiente do concept book ganha um modelo,
 | Varanda | Lounge | 6 poltronas | Poltronas de brechó | Poltronas de imbuia restauradas (Guabirotuba) |
 | Casa | Área posterior, 47 m² | 12 a 16 | Estofadas, sala de reunião (P1) | A buscar |
 
+### Lote do Rebouças (visitado em 10/12 por Ricardo e Ricardinho)
+
+Um único vendedor, desmobilizando o próprio restaurante, com três anúncios: [mesas, cadeiras e fornos](https://www.olx.com.br/vi/1557498183), [inox e refrigeração](https://www.olx.com.br/vi/1558959510) e [fogão, fritadeira e balcões](https://www.olx.com.br/vi/1557548017). Não tem ligação com a Oca, então não traz risco de sucessão.
+
+A base é a **lista que o Ricardo fechou na visita: R$ 16.550**. Ela inclui itens que não estão nos anúncios (o freezer, a bancada de 1,90), e os preços dela valem sobre os dos anúncios. Duas notas:
+- A **"câmara fria" de R$ 3.200**, pelo anúncio, é uma **geladeira inox de 4 portas, 800 L, 220 V**. Ela cobre uma das duas geladeiras (C09), não a câmara. A câmara do ponto continua como "verificar".
+- A **bancada inox de 1,90** é uma bancada (não a pia) e entra com as 3 bancadas de 1,50 x 0,60 por **R$ 2.000** no total (C12). A **mesa com pia de 2 cubas** (1,90 x 0,80, R$ 1.200) é outro item do mesmo vendedor, **fora da lista**: vale perguntar, porque a cozinha precisa de 2 pias (C13).
+
+| Item | Preço | Cobre na planilha | Comparação com o garimpo | Avaliação |
+|---|---:|---|---|---|
+| 22 mesas + 70 cadeiras | R$ 5.000 | S01 e S02 (Cantina inteira) e sobram 5 mesas | R$ 71 por lugar. Outros lotes: R$ 166 a R$ 212 | Ótimo |
+| Geladeira inox 4 portas 800 L 220 V | R$ 3.200 | C09 (1 de 2) | R$ 2.100 a R$ 5.000 | Justo. Testar temperatura por 2 h |
+| Bancada inox 1,90 + 3 bancadas inox 1,50 x 0,60 | R$ 2.000 | C12 (todas) | Mesas inox avulsas de R$ 450 a R$ 1.450 | Bom (R$ 500 por bancada) |
+| Forno a gás Venâncio guilhotina | R$ 1.300 | C25 | Venâncio Roma a R$ 2.100 | Bom |
+| Forno elétrico de convecção Progás | R$ 1.000 | C04 | Forno turbo a gás a R$ 5.410 | Bom. Conferir voltagem |
+| Fogão industrial 6 bocas | R$ 650 | C01 | R$ 300 a R$ 3.790 | Bom. Conferir pressão e gás |
+| Fritadeira elétrica água e óleo | R$ 700 | C06 | R$ 350 a R$ 1.250 | Justo |
+| Prateleira inox 5 níveis 0,80 | R$ 500 | C14 | Estantes inox de R$ 1.000 a R$ 1.400 | Bom |
+| Balcão de caixa inox com gaveta | R$ 700 | S10 | | Útil na saída do buffet |
+| Balcão de apoio inox (micro-ondas) | R$ 600 | C24 | | Opcional |
+| Freezer horizontal Midea 150 L (visto na visita, fora dos anúncios) | R$ 900 | C10 (parcial) | Freezers de 400 a 550 L de R$ 1.000 a R$ 2.200 | Parece quase novo, mas é pequeno para estoque. Serve no café; senão, tirar ou pedir R$ 600 |
+| **Lista fechada pelo Ricardo na visita** | **R$ 16.550** | | | |
+| Mesa com pia 2 cubas 1,90 x 0,80 (fora da lista) | R$ 1.200 | C13 (1 de 2) | Pias industriais de R$ 520 a R$ 2.890 | Justo. Vale incluir |
+| Prateleira inox 4 níveis 2,00 x 1,80 | R$ 1.300 | C14 | | Vale levar: estoque seco |
+| Bancada inox 2 níveis 2,00 x 0,80 | R$ 800 | C12 (extra) | | Opcional |
+| Coifa inox 3,00 x 1,00 | R$ 2.000 | C08 | Coifa nova: R$ 8 mil a R$ 20 mil | Só se a coifa do ponto sair |
+| Coifa inox 1,50 | R$ 500 | C08 | | Pequena para a linha de cocção |
+
+**O que as fotos mostram** ([pasta de fotos](fotos-lote-reboucas/), 16 fotos de 10/12):
+- **Salão:** mesas quadradas de madeira escura com pé central e cadeiras de madeira com assento estofado cinza. Estão inteiras e com estilo uniforme, combinando com a paleta madeira da Cantina. Conferir o tecido dos assentos de perto: se estiver manchado, reestofar sai por cerca de R$ 40 a R$ 60 por cadeira.
+- **Inox:** bancadas, prateleiras e a pia de 2 cubas em bom estado, sem amassados visíveis. Só precisam de limpeza pesada.
+- **Geladeira de 4 portas:** inox, inteira, com as portas alinhadas. Testar se segura 2 a 5 °C por 2 horas antes de pagar.
+- **Fogão de 6 bocas:** estrutura pintada (não é inox) e grelhas de ferro fundido. É robusto. Conferir se os registros abrem e fecham e se é de alta ou baixa pressão.
+- **Forno Venâncio de guilhotina:** usado, com gordura acumulada. Pedir para acender. Ao lado dele há um **fogareiro de 2 bocas** que não está nos anúncios: pedir para incluir (é o item C02).
+- **Forno de convecção Progás:** modelo de bancada, menor do que parece no anúncio. Serve para assados e gratinados, não substitui um combinado. Ele está apoiado num **carrinho esqueleteiro de assadeiras** que também vale pedir no lote.
+- **Itens nas fotos que não estão nos anúncios:** um balcão com vitrine de vidro e estrutura inox (foto 5570) e um armário inox com tampo de granito (foto 5568). Perguntar o preço: podem servir de vitrine e apoio no café.
+- **Coifa:** aparece instalada sobre a linha de cocção. Se for levar, a desmontagem e a remontagem com o duto precisam de serralheiro.
+
+**Negociação sugerida (Ricardo concorda em oferecer menos):** a lista de R$ 16.550 sem o freezer de 150 L dá R$ 15.650. Oferecer **cerca de R$ 13.500 à vista**, com retirada de tudo de uma vez, pedindo para incluir o fogareiro de 2 bocas e o carrinho esqueleteiro. Se ele topar colocar a pia de 2 cubas, subir até cerca de R$ 14.500. Teto: os R$ 15.650. A coifa de 3 m fica reservada até a vistoria do ponto.
+
+**O que o lote não cobre** no soft opening:
+- **Cozinha:** 1 geladeira de 4 portas, 1 freezer grande, 2 pias (ou 1, se a de 2 cubas entrar), chapa ou char broiler, caldeirões e fogareiro, processador, liquidificador, cubas GN, panelas e utensílios, 4 estantes de aço e conversão para gás natural.
+- **Buffet inteiro:** 2 balcões quentes, 1 refrigerado, 1 de sobremesas, 2 balanças de self-service e louças.
+- **Salão:** cadeiras e mesas coletivas da Mesa Grande. As 5 mesas que sobram ajudam.
+- **Pátio e café**, se entrarem na abertura.
+
+Com o lote, o P0 a preço alvo fica em cerca de **R$ 103 mil** (R$ 92 mil sem o café externo). Ricardinho disse que o lote "quase completa a cozinha". Na conta, ele cobre cerca de 60% da cozinha, mas nada do buffet. O buffet (cerca de R$ 30 mil) é agora a maior lacuna.
+
 ### 4.0 Garimpo em andamento (anúncios vistos em 05/12)
 
 Lista completa com 68 anúncios em [`garimpo-olx.csv`](garimpo-olx.csv) e na aba Garimpo OLX da planilha. Os primeiros contatos:
